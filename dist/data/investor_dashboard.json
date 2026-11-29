@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:03:02.043240+00:00",
+  "generated_at": "2026-11-29T11:37:46.270714+00:00",
   "as_of_date": "2026-11-13",
   "title": "India Auto Demand Monitor",
   "subtitle": "Official-first dashboard for listed Indian auto and auto-component investors.",
@@ -49988,7 +49988,7 @@
         "default_company": "Tata Motors",
         "source_meta": {
           "name": "World Bank Commodity Markets \u2014 Pink Sheet (Monthly Prices)",
-          "latest_release_date": "2026-11-28",
+          "latest_release_date": "2026-11-29",
           "url": "https://www.worldbank.org/en/research/commodity-markets",
           "note": "Monthly nominal USD commodity prices ingested from the local data/raw_material_pink_sheet.xlsx (World Bank CMO-Historical-Data-Monthly). Aluminum / Copper / Nickel / Lead are LME spot. Iron Ore is the 62% Fe CFR China benchmark. Natural Rubber is TSR20 USD/kg."
         },
@@ -122877,39 +122877,10 @@
     "recent_launches": {
       "available": true,
       "title": "Recent Launches",
-      "generated_at": "2026-11-28T22:02:44.592173+00:00",
+      "generated_at": "2026-11-29T11:37:25.212200+00:00",
       "window_days": 30,
-      "item_count": 4,
+      "item_count": 2,
       "items": [
-        {
-          "title": "Hyundai Ioniq P Sub 4m Electric SUV Will Debut On Jan 16",
-          "summary": "With its appealing design, premium features and lower operating costs, the Hyundai Ioniq P could emerge as a preferred choice for urban commuting The post Hyundai Ioniq P Sub 4m Electric SUV Will Debut On Jan 16 appeared first on RushLane .",
-          "url": "https://www.rushlane.com/hyundai-ioniq-p-sub-4m-electric-suv-will-debut-on-jan-16-12562273.html",
-          "source": "RushLane",
-          "published_at": "2026-11-28T03:35:03+00:00",
-          "published_display": "28 Nov 2026",
-          "company": "Hyundai Motor India",
-          "tone": "pv",
-          "scope": "listed",
-          "segment_tags": [
-            "Passenger Vehicles",
-            "EV"
-          ],
-          "image_url": "https://www.rushlane.com/wp-content/uploads/2026/04/new-hyundai-electric-suv-india-render-6.jpeg"
-        },
-        {
-          "title": "Royal Enfield Himalayan 750 India Launch Price Rs 4.89 Lakh \u2013 Bookings Open Dec 1",
-          "summary": "Bookings open across India on December 1, 2026, with early access for Motoverse attendees in Goa on November 28 and 29 The post Royal Enfield Himalayan 750 India Launch Price Rs 4.89 Lakh \u2013 Bookings Open Dec 1 appeared first on RushLane .",
-          "url": "https://www.rushlane.com/royal-enfield-himalayan-750-india-launch-price-rs-4-89-lakh-bookings-open-dec-1-12562270.html",
-          "source": "RushLane",
-          "published_at": "2026-11-27T15:17:59+00:00",
-          "published_display": "27 Nov 2026",
-          "company": "Eicher Motors",
-          "tone": "cv",
-          "scope": "listed",
-          "segment_tags": [],
-          "image_url": "https://www.rushlane.com/wp-content/uploads/2026/11/new-royal-enfield-himalayan-750-launch-price-22.jpg"
-        },
         {
           "title": "Toyota Launches Innova HyCross Flex Hybrid EV in India, Prices Start at \u20b919.99 Lakh",
           "summary": "The post Toyota Launches Innova HyCross Flex Hybrid EV in India, Prices Start at \u20b919.99 Lakh appeared first at EVreporter on EVreporter . Toyota Kirloskar Motor (TKM) has launched the All-New Innova HyCross Flex Hybrid Electric Vehicle in India, with prices starting at The post Toyota Launches Innova HyCross Flex Hybrid EV in India, Prices Start at \u20b919.99 Lakh appeared first at EVreporter on EVreporter .",
@@ -122945,22 +122916,6 @@
       ],
       "companies": [
         {
-          "company": "Hyundai Motor India",
-          "tone": "pv",
-          "scope": "listed",
-          "count": 1,
-          "latest_published_at": "2026-11-28T03:35:03+00:00",
-          "latest_title": "Hyundai Ioniq P Sub 4m Electric SUV Will Debut On Jan 16"
-        },
-        {
-          "company": "Eicher Motors",
-          "tone": "cv",
-          "scope": "listed",
-          "count": 1,
-          "latest_published_at": "2026-11-27T15:17:59+00:00",
-          "latest_title": "Royal Enfield Himalayan 750 India Launch Price Rs 4.89 Lakh \u2013 Bookings Open Dec 1"
-        },
-        {
           "company": "Toyota Kirloskar",
           "tone": "pv",
           "scope": "tracked",
@@ -122979,13 +122934,13 @@
       ],
       "source_meta": {
         "name": "RushLane / ET Auto / Autocar Pro / EVReporter",
-        "latest_release_date": "2026-11-28"
+        "latest_release_date": "2026-11-26"
       }
     }
   },
   "macro_indicators": {
     "available": true,
-    "as_of_date": "2026-11-28",
+    "as_of_date": "2026-11-29",
     "source_note": "Live updates: USD/INR via Yahoo Finance, fuel prices via Goodreturns. Repo rate manually updated on RBI MPC announcements.",
     "indicators": [
       {
@@ -133519,7 +133474,7 @@
             "close": 92.4499
           },
           {
-            "date": "2026-11-28",
+            "date": "2026-11-29",
             "close": 92.99
           }
         ]
@@ -133528,7 +133483,7 @@
   },
   "oem_stocks": {
     "available": true,
-    "as_of_date": "2026-11-28",
+    "as_of_date": "2026-11-29",
     "currency": "INR",
     "exchange": "NSE",
     "source_note": "Live closing prices from Yahoo Finance NSE feeds. 1D / 1W / 1M deltas computed from the daily candles (5 / 21 trading-day lookback).",
@@ -245965,7 +245920,7 @@
   },
   "earnings_calendar": {
     "available": true,
-    "as_of_date": "2026-11-28",
+    "as_of_date": "2026-11-29",
     "source_note": "Auto-extended by the NSE corporate-filings scraper (scripts/refresh_earnings_calendar.py). Hand-seeded fallbacks remain when NSE is unreachable.",
     "next_14_days": [],
     "upcoming_all": [],
@@ -247740,7 +247695,7 @@
   },
   "ev_oem_tracker": {
     "schema_version": 1,
-    "as_of_date": "2026-11-28",
+    "as_of_date": "2026-11-29",
     "source_note": "Per-segment monthly EV OEM leaderboards scraped from named trade-press articles. Refreshed by scripts/refresh_ev_oem_tracker.py on each CI tick; segments that fail to parse fall back to the last successful scrape so the dashboard never renders empty.",
     "datasets": [
       {
