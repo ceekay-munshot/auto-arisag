@@ -1,9 +1,24 @@
 {
   "available": true,
-  "generated_at": "2026-11-29T11:37:25.212200+00:00",
+  "generated_at": "2026-11-30T13:03:52.868353+00:00",
   "window_days": 30,
-  "item_count": 2,
+  "item_count": 3,
   "items": [
+    {
+      "title": "New Car Launches In Dec 2026 – Mahindra, Honda, VW, JSW",
+      "summary": "In the month of December 2026, there are four cars launching from OEMs like Honda, JSW Motors, Mahindra and Volkswagen The post New Car Launches In Dec 2026 – Mahindra, Honda, VW, JSW appeared first on RushLane .",
+      "url": "https://www.rushlane.com/new-car-launches-in-dec-2026-mahindra-honda-vw-jsw-12562389.html",
+      "source": "RushLane",
+      "published_at": "2026-11-30T06:53:19+00:00",
+      "published_display": "30 Nov 2026",
+      "company": "Mahindra & Mahindra",
+      "tone": "pv",
+      "scope": "listed",
+      "segment_tags": [
+        "Passenger Vehicles"
+      ],
+      "image_url": "https://www.rushlane.com/wp-content/uploads/2026/11/honda-alpha-electric-suv-india-exterior-interior-4.jpg"
+    },
     {
       "title": "Toyota Launches Innova HyCross Flex Hybrid EV in India, Prices Start at ₹19.99 Lakh",
       "summary": "The post Toyota Launches Innova HyCross Flex Hybrid EV in India, Prices Start at ₹19.99 Lakh appeared first at EVreporter on EVreporter . Toyota Kirloskar Motor (TKM) has launched the All-New Innova HyCross Flex Hybrid Electric Vehicle in India, with prices starting at The post Toyota Launches Innova HyCross Flex Hybrid EV in India, Prices Start at ₹19.99 Lakh appeared first at EVreporter on EVreporter .",
@@ -39,6 +54,14 @@
   ],
   "companies": [
     {
+      "company": "Mahindra & Mahindra",
+      "tone": "pv",
+      "scope": "listed",
+      "count": 1,
+      "latest_published_at": "2026-11-30T06:53:19+00:00",
+      "latest_title": "New Car Launches In Dec 2026 – Mahindra, Honda, VW, JSW"
+    },
+    {
       "company": "Toyota Kirloskar",
       "tone": "pv",
       "scope": "tracked",
@@ -57,6 +80,6 @@
   ],
   "audit": {
     "sources_attempted": 10,
-    "sources_live": 3
+    "sources_live": 4
   }
 }
