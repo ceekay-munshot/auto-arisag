@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:46:51.149793+00:00",
+  "generated_at": "2026-12-04T17:50:54.354171+00:00",
   "as_of_date": "2026-11-13",
   "title": "India Auto Demand Monitor",
   "subtitle": "Official-first dashboard for listed Indian auto and auto-component investors.",
@@ -122877,9 +122877,9 @@
     "recent_launches": {
       "available": true,
       "title": "Recent Launches",
-      "generated_at": "2026-12-04T08:46:29.586710+00:00",
+      "generated_at": "2026-12-04T17:50:39.393029+00:00",
       "window_days": 30,
-      "item_count": 3,
+      "item_count": 2,
       "items": [
         {
           "title": "Kawasaki KLE500 S Launch Price Rs 6.70 Lakh \u2013 52 PS, LCD Display",
@@ -122895,19 +122895,6 @@
             "Two-Wheelers"
           ],
           "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/2027-Kawasaki-KLE500-S-Launch-price-india-7.jpg"
-        },
-        {
-          "title": "2026 Toyota Legender Limited Edition Launch Price Rs 43.35 Lakh",
-          "summary": "Toyota Kirloskar Motor has launched the 2026 Legender Limited Edition at Rs 43,35,000 (ex-showroom). It comes in a single 4\u00d72 diesel automatic config The post 2026 Toyota Legender Limited Edition Launch Price Rs 43.35 Lakh appeared first on RushLane .",
-          "url": "https://www.rushlane.com/2026-toyota-legender-limited-edition-launch-price-rs-43-35-lakh-12562715.html",
-          "source": "RushLane",
-          "published_at": "2026-12-03T08:56:10+00:00",
-          "published_display": "03 Dec 2026",
-          "company": "Toyota Kirloskar",
-          "tone": "pv",
-          "scope": "tracked",
-          "segment_tags": [],
-          "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/2026-Toyota-Legender-Limited-Edition-1.jpg"
         },
         {
           "title": "Toyota Launches Innova HyCross Flex Hybrid EV in India, Prices Start at \u20b919.99 Lakh",
@@ -122938,9 +122925,9 @@
           "company": "Toyota Kirloskar",
           "tone": "pv",
           "scope": "tracked",
-          "count": 2,
-          "latest_published_at": "2026-12-03T08:56:10+00:00",
-          "latest_title": "2026 Toyota Legender Limited Edition Launch Price Rs 43.35 Lakh"
+          "count": 1,
+          "latest_published_at": "2026-11-26T05:21:22+00:00",
+          "latest_title": "Toyota Launches Innova HyCross Flex Hybrid EV in India, Prices Start at \u20b919.99 Lakh"
         }
       ],
       "source_meta": {
@@ -123067,10 +123054,10 @@
       {
         "id": "usd_inr",
         "label": "USD / INR",
-        "value": 92.99,
+        "value": 92.96,
         "unit": "\u20b9",
-        "delta_value": 0.0016,
-        "delta_label": "+0.58% in last week (Yahoo Finance)",
+        "delta_value": -0.0259,
+        "delta_label": "+0.55% in last week (Yahoo Finance)",
         "delta_tone": "negative",
         "context": "INR weakening = imported components (lithium cells, semiconductors, ECUs) get more expensive. Pressure on EV BOM and premium-PV margins.",
         "source_name": "Yahoo Finance \u2014 USDINR=X",
@@ -133482,7 +133469,7 @@
           },
           {
             "date": "2026-12-04",
-            "close": 92.9875
+            "close": 92.96
           }
         ]
       }
@@ -133497,10 +133484,10 @@
     "stocks": {
       "Maruti Suzuki": {
         "ticker": "MARUTI",
-        "price": 13490.0,
-        "change_1d_pct": -0.74,
-        "change_1w_pct": -2.0,
-        "change_1m_pct": 13.66,
+        "price": 13521.0,
+        "change_1d_pct": -0.51,
+        "change_1w_pct": -1.77,
+        "change_1m_pct": 13.92,
         "yahoo_url": "https://finance.yahoo.com/quote/MARUTI.NS/",
         "closes_30d": [
           11170.0,
@@ -133532,7 +133519,7 @@
           13600.0,
           13640.0,
           13590.0,
-          13490.0
+          13521.0
         ],
         "daily_closes": [
           {
@@ -143421,16 +143408,16 @@
           },
           {
             "date": "2026-12-04",
-            "close": 13490.0
+            "close": 13521.0
           }
         ]
       },
       "Mahindra & Mahindra": {
         "ticker": "M&M",
-        "price": 3381.4,
-        "change_1d_pct": -0.28,
-        "change_1w_pct": -1.99,
-        "change_1m_pct": 16.28,
+        "price": 3385.0,
+        "change_1d_pct": -0.18,
+        "change_1w_pct": -1.88,
+        "change_1m_pct": 16.4,
         "yahoo_url": "https://finance.yahoo.com/quote/M&M.NS/",
         "closes_30d": [
           2864.1,
@@ -143462,7 +143449,7 @@
           3422.0,
           3428.2,
           3391.0,
-          3381.4
+          3385.0
         ],
         "daily_closes": [
           {
@@ -153351,19 +153338,18 @@
           },
           {
             "date": "2026-12-04",
-            "close": 3381.4
+            "close": 3385.0
           }
         ]
       },
       "Hero MotoCorp": {
         "ticker": "HEROMOTOCO",
-        "price": 5335.0,
-        "change_1d_pct": -0.32,
-        "change_1w_pct": -7.84,
-        "change_1m_pct": 2.73,
+        "price": 5413.0,
+        "change_1d_pct": 0.99,
+        "change_1w_pct": -5.05,
+        "change_1m_pct": 2.13,
         "yahoo_url": "https://finance.yahoo.com/quote/HEROMOTOCO.NS/",
         "closes_30d": [
-          5153.5,
           5128.0,
           5047.0,
           5199.0,
@@ -153392,7 +153378,8 @@
           5732.0,
           5450.0,
           5352.0,
-          5335.0
+          5360.0,
+          5413.0
         ],
         "daily_closes": [
           {
@@ -163276,17 +163263,21 @@
             "close": 5352.0
           },
           {
+            "date": "2026-12-03",
+            "close": 5360.0
+          },
+          {
             "date": "2026-12-04",
-            "close": 5335.0
+            "close": 5413.0
           }
         ]
       },
       "TVS Motor": {
         "ticker": "TVSMOTOR",
-        "price": 4372.2,
-        "change_1d_pct": -0.41,
-        "change_1w_pct": -3.41,
-        "change_1m_pct": 1.6,
+        "price": 4375.0,
+        "change_1d_pct": -0.34,
+        "change_1w_pct": -3.35,
+        "change_1m_pct": 1.67,
         "yahoo_url": "https://finance.yahoo.com/quote/TVSMOTOR.NS/",
         "closes_30d": [
           3974.0,
@@ -163318,7 +163309,7 @@
           4371.0,
           4430.8,
           4390.0,
-          4372.2
+          4375.0
         ],
         "daily_closes": [
           {
@@ -173207,16 +173198,16 @@
           },
           {
             "date": "2026-12-04",
-            "close": 4372.2
+            "close": 4375.0
           }
         ]
       },
       "Bajaj Auto": {
         "ticker": "BAJAJ-AUTO",
-        "price": 9986.0,
-        "change_1d_pct": -1.81,
-        "change_1w_pct": -4.76,
-        "change_1m_pct": -5.26,
+        "price": 10027.0,
+        "change_1d_pct": -1.41,
+        "change_1w_pct": -4.37,
+        "change_1m_pct": -4.87,
         "yahoo_url": "https://finance.yahoo.com/quote/BAJAJ-AUTO.NS/",
         "closes_30d": [
           10155.0,
@@ -173248,7 +173239,7 @@
           10234.0,
           10293.0,
           10170.0,
-          9986.0
+          10027.0
         ],
         "daily_closes": [
           {
@@ -183137,16 +183128,16 @@
           },
           {
             "date": "2026-12-04",
-            "close": 9986.0
+            "close": 10027.0
           }
         ]
       },
       "Hyundai Motor India": {
         "ticker": "HYUNDAI",
-        "price": 1930.3,
-        "change_1d_pct": -1.72,
-        "change_1w_pct": -3.77,
-        "change_1m_pct": -4.91,
+        "price": 1930.0,
+        "change_1d_pct": -1.73,
+        "change_1w_pct": -3.79,
+        "change_1m_pct": -4.93,
         "yahoo_url": "https://finance.yahoo.com/quote/HYUNDAI.NS/",
         "closes_30d": [
           1895.5,
@@ -183178,7 +183169,7 @@
           1980.0,
           1958.0,
           1964.0,
-          1930.3
+          1930.0
         ],
         "daily_closes": [
           {
@@ -185279,19 +185270,18 @@
           },
           {
             "date": "2026-12-04",
-            "close": 1930.3
+            "close": 1930.0
           }
         ]
       },
       "Eicher Motors": {
         "ticker": "EICHERMOT",
-        "price": 8094.0,
-        "change_1d_pct": -0.07,
-        "change_1w_pct": -1.05,
-        "change_1m_pct": 12.21,
+        "price": 8100.0,
+        "change_1d_pct": -0.88,
+        "change_1w_pct": 1.21,
+        "change_1m_pct": 8.87,
         "yahoo_url": "https://finance.yahoo.com/quote/EICHERMOT.NS/",
         "closes_30d": [
-          7170.5,
           7084.5,
           7066.0,
           7099.5,
@@ -185320,7 +185310,8 @@
           8070.0,
           8070.0,
           8100.0,
-          8094.0
+          8172.0,
+          8100.0
         ],
         "daily_closes": [
           {
@@ -195204,17 +195195,21 @@
             "close": 8100.0
           },
           {
+            "date": "2026-12-03",
+            "close": 8172.0
+          },
+          {
             "date": "2026-12-04",
-            "close": 8094.0
+            "close": 8100.0
           }
         ]
       },
       "Tata Motors": {
         "ticker": "TMPV",
-        "price": 258.2,
-        "change_1d_pct": -0.73,
-        "change_1w_pct": 0.08,
-        "change_1m_pct": -6.69,
+        "price": 259.0,
+        "change_1d_pct": -0.42,
+        "change_1w_pct": 0.39,
+        "change_1m_pct": -6.4,
         "yahoo_url": "https://finance.yahoo.com/quote/TMPV.NS/",
         "note": "Renamed from TATAMOTORS to TMPV after the Oct 2025 demerger (passenger vehicles + JLR + EV).",
         "closes_30d": [
@@ -195247,7 +195242,7 @@
           269.85,
           262.85,
           260.1,
-          258.2
+          259.0
         ],
         "daily_closes": [
           {
@@ -205136,16 +205131,16 @@
           },
           {
             "date": "2026-12-04",
-            "close": 258.2
+            "close": 259.0
           }
         ]
       },
       "Tata Motors CV": {
         "ticker": "TMCV",
-        "price": 422.8,
-        "change_1d_pct": 2.39,
-        "change_1w_pct": -0.51,
-        "change_1m_pct": 4.6,
+        "price": 433.55,
+        "change_1d_pct": 4.99,
+        "change_1w_pct": 2.02,
+        "change_1m_pct": 7.26,
         "yahoo_url": "https://finance.yahoo.com/quote/TMCV.NS/",
         "note": "Tata Motors Commercial Vehicles \u2014 listed Nov 2025 as a separate entity post-demerger.",
         "closes_30d": [
@@ -205178,7 +205173,7 @@
           429.3,
           420.25,
           412.95,
-          422.8
+          433.55
         ],
         "daily_closes": [
           {
@@ -206231,16 +206226,16 @@
           },
           {
             "date": "2026-12-04",
-            "close": 422.8
+            "close": 433.55
           }
         ]
       },
       "Ashok Leyland": {
         "ticker": "ASHOKLEY",
-        "price": 147.76,
-        "change_1d_pct": -1.71,
-        "change_1w_pct": -2.42,
-        "change_1m_pct": -3.26,
+        "price": 148.48,
+        "change_1d_pct": -1.23,
+        "change_1w_pct": -1.94,
+        "change_1m_pct": -2.79,
         "yahoo_url": "https://finance.yahoo.com/quote/ASHOKLEY.NS/",
         "closes_30d": [
           146.03,
@@ -206272,7 +206267,7 @@
           148.1,
           151.78,
           150.33,
-          147.76
+          148.48
         ],
         "daily_closes": [
           {
@@ -216161,16 +216156,16 @@
           },
           {
             "date": "2026-12-04",
-            "close": 147.76
+            "close": 148.48
           }
         ]
       },
       "Escorts Kubota": {
         "ticker": "ESCORTS",
-        "price": 2582.0,
-        "change_1d_pct": -1.46,
-        "change_1w_pct": 0.22,
-        "change_1m_pct": 5.83,
+        "price": 2577.2,
+        "change_1d_pct": -1.64,
+        "change_1w_pct": 0.03,
+        "change_1m_pct": 5.64,
         "yahoo_url": "https://finance.yahoo.com/quote/ESCORTS.NS/",
         "closes_30d": [
           2636.9,
@@ -216202,7 +216197,7 @@
           2771.7,
           2699.5,
           2620.2,
-          2582.0
+          2577.2
         ],
         "daily_closes": [
           {
@@ -226091,16 +226086,16 @@
           },
           {
             "date": "2026-12-04",
-            "close": 2582.0
+            "close": 2577.2
           }
         ]
       },
       "Action Construction Equipment": {
         "ticker": "ACE",
-        "price": 1313.8,
-        "change_1d_pct": -0.64,
-        "change_1w_pct": -0.9,
-        "change_1m_pct": 25.06,
+        "price": 1320.7,
+        "change_1d_pct": -0.11,
+        "change_1w_pct": -0.38,
+        "change_1m_pct": 25.72,
         "yahoo_url": "https://finance.yahoo.com/quote/ACE.NS/",
         "closes_30d": [
           1053.4,
@@ -226132,7 +226127,7 @@
           1356.8,
           1335.0,
           1322.2,
-          1313.8
+          1320.7
         ],
         "daily_closes": [
           {
@@ -236021,16 +236016,16 @@
           },
           {
             "date": "2026-12-04",
-            "close": 1313.8
+            "close": 1320.7
           }
         ]
       },
       "Atul Auto": {
         "ticker": "ATULAUTO",
-        "price": 391.6,
-        "change_1d_pct": -1.05,
-        "change_1w_pct": -1.82,
-        "change_1m_pct": 1.32,
+        "price": 391.8,
+        "change_1d_pct": -1.0,
+        "change_1w_pct": -1.77,
+        "change_1m_pct": 1.37,
         "yahoo_url": "https://finance.yahoo.com/quote/ATULAUTO.NS/",
         "closes_30d": [
           400.6,
@@ -236062,7 +236057,7 @@
           397.25,
           393.8,
           395.75,
-          391.6
+          391.8
         ],
         "daily_closes": [
           {
@@ -245951,7 +245946,7 @@
           },
           {
             "date": "2026-12-04",
-            "close": 391.6
+            "close": 391.8
           }
         ]
       }
@@ -245959,7 +245954,7 @@
   },
   "earnings_calendar": {
     "available": true,
-    "as_of_date": "2026-12-02",
+    "as_of_date": "2026-12-04",
     "source_note": "Auto-extended by the NSE corporate-filings scraper (scripts/refresh_earnings_calendar.py). Hand-seeded fallbacks remain when NSE is unreachable.",
     "next_14_days": [],
     "upcoming_all": [],
@@ -247125,7 +247120,7 @@
   ],
   "news": {
     "available": true,
-    "generated_at": "2026-12-04T08:46:05.665133+00:00",
+    "generated_at": "2026-12-04T17:50:23.216957+00:00",
     "window_days": 45,
     "group_count": 6,
     "item_count": 28,
@@ -247134,21 +247129,6 @@
         "id": "pv",
         "label": "Passenger Vehicles",
         "items": [
-          {
-            "title": "Hyundai Crosses 1 Crore Car Sales \u2013 Bayon Marks Milestone, i10 Leads With 21.6 Lakh, Creta 15.4 Lakh",
-            "url": "https://www.rushlane.com/hyundai-1-crore-car-sales-bayon-becomes-milestone-car-i10-leads-overall-12562709.html",
-            "summary": "Hyundai Motor India has crossed 1 crore cumulative domestic sales, with the Bayon becoming the 10 millionth Hyundai sold in the country The post Hyundai Crosses 1 Crore Car Sales \u2013 Bayon Marks Milestone, i10 Leads With 21.6 Lakh, Creta 15.4 Lakh appeared first on RushLane .",
-            "source": "RushLane",
-            "published_at": "2026-12-03T07:55:38+00:00",
-            "published_display": "03 Dec 2026",
-            "importance_score": 7,
-            "segment_tags": [
-              "Passenger Vehicles"
-            ],
-            "signal_tags": [
-              "Monthly Sales / Demand"
-            ]
-          },
           {
             "title": "New Hyundai Bayon midsize SUV sells 3,449 units in first month",
             "url": "https://www.autocarpro.in/analysis-sales/new-hyundai-bayon-midsize-suv-sells-3449-units-in-first-month-135958",
@@ -247211,6 +247191,21 @@
             ],
             "signal_tags": [
               "Capacity / Capex"
+            ]
+          },
+          {
+            "title": "Novelis to Supply Recycled Aluminum Sheet For Hyundai Research Vehicle",
+            "url": "https://www.autocarpro.in/news/novelis-to-supply-recycled-aluminum-sheet-for-hyundai-research-vehicle-136318",
+            "summary": "Novelis announced that it has supplied aluminum sheet containing approximately 75 percent recycled content for the inner and outer hood panels of Hyundai Motor Group's Study Car 2.0 research vehicle. The Study Car 2.0 is a demonstration vehicle focused on material circularity, recycled material usage, and end-of-life disassembly and recovery for potential use in future vehicles.",
+            "source": "Autocar Professional Components",
+            "published_at": "2026-12-02T10:59:10+00:00",
+            "published_display": "02 Dec 2026",
+            "importance_score": 6,
+            "segment_tags": [
+              "Passenger Vehicles"
+            ],
+            "signal_tags": [
+              "Supply Chain / Components"
             ]
           }
         ]
@@ -247439,6 +247434,23 @@
             ]
           },
           {
+            "title": "India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026",
+            "url": "https://evreporter.com/india-ice-vs-ev-sales-for-top-2w-3w-4w-oems-in-november-2026",
+            "summary": "The post India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026 appeared first at EVreporter on EVreporter . In November 2026, EV penetration in the Indian two-wheeler market stood at 6.6%, while electric three-wheelers accounted for 57.5% of The post India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026 appeared first at EVreporter on EVreporter .",
+            "source": "EVReporter",
+            "published_at": "2026-12-03T10:09:35+00:00",
+            "published_display": "03 Dec 2026",
+            "importance_score": 7,
+            "segment_tags": [
+              "Two-Wheelers",
+              "Commercial Vehicles",
+              "EV"
+            ],
+            "signal_tags": [
+              "Supply Chain / Components"
+            ]
+          },
+          {
             "title": "EV Mobility Platform Baaz Raises $5 Million in First Close of Series B Round",
             "url": "https://evreporter.com/ev-mobility-platform-baaz-raises-5-million-in-first-close-of-series-b-round",
             "summary": "The post EV Mobility Platform Baaz Raises $5 Million in First Close of Series B Round appeared first at EVreporter on EVreporter . Baaz, a Gurugram-based electric mobility platform focused on the gig economy, has raised $5 million in the first close of The post EV Mobility Platform Baaz Raises $5 Million in First Close of Series B Round appeared first at EVreporter on EVreporter .",
@@ -247451,22 +247463,6 @@
             ],
             "signal_tags": [
               "Funding / M&A",
-              "Supply Chain / Components"
-            ]
-          },
-          {
-            "title": "Toyota Launches Innova HyCross Flex Hybrid EV in India, Prices Start at \u20b919.99 Lakh",
-            "url": "https://evreporter.com/toyota-launches-innova-hycross-flex-hybrid-ev-in-india-prices-start-at-%e2%82%b919-99-lakh",
-            "summary": "The post Toyota Launches Innova HyCross Flex Hybrid EV in India, Prices Start at \u20b919.99 Lakh appeared first at EVreporter on EVreporter . Toyota Kirloskar Motor (TKM) has launched the All-New Innova HyCross Flex Hybrid Electric Vehicle in India, with prices starting at The post Toyota Launches Innova HyCross Flex Hybrid EV in India, Prices Start at \u20b919.99 Lakh appeared first at EVreporter on EVreporter .",
-            "source": "EVReporter",
-            "published_at": "2026-11-26T05:21:22+00:00",
-            "published_display": "26 Nov 2026",
-            "importance_score": 7,
-            "segment_tags": [
-              "EV"
-            ],
-            "signal_tags": [
-              "Product / Launch",
               "Supply Chain / Components"
             ]
           }
@@ -247545,17 +247541,16 @@
             ]
           },
           {
-            "title": "India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026",
-            "url": "https://evreporter.com/india-ice-vs-ev-sales-for-top-2w-3w-4w-oems-in-november-2026",
-            "summary": "The post India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026 appeared first at EVreporter on EVreporter . In November 2026, EV penetration in the Indian two-wheeler market stood at 6.6%, while electric three-wheelers accounted for 57.5% of The post India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026 appeared first at EVreporter on EVreporter .",
+            "title": "From Scooter to Small Car: Can India Write the Standard for Frugal Software-Defined Vehicles?",
+            "url": "https://evreporter.com/from-scooter-to-small-car-can-india-write-the-standard-for-frugal-software-defined-vehicles",
+            "summary": "The post From Scooter to Small Car: Can India Write the Standard for Frugal Software-Defined Vehicles? appeared first at EVreporter on EVreporter .",
             "source": "EVReporter",
-            "published_at": "2026-12-03T10:09:35+00:00",
-            "published_display": "03 Dec 2026",
+            "published_at": "2026-12-04T12:01:10+00:00",
+            "published_display": "04 Dec 2026",
             "importance_score": 7,
             "segment_tags": [
-              "Two-Wheelers",
-              "Commercial Vehicles",
-              "EV"
+              "Passenger Vehicles",
+              "Two-Wheelers"
             ],
             "signal_tags": [
               "Supply Chain / Components"
@@ -247638,9 +247633,9 @@
         "Autocar Professional EV"
       ],
       "duplicates_removed": 0,
-      "unmapped_articles": 44,
-      "filtered_low_signal": 1,
-      "kept_articles": 66
+      "unmapped_articles": 46,
+      "filtered_low_signal": 2,
+      "kept_articles": 65
     }
   },
   "qa": [
