@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T17:50:54.354171+00:00",
+  "generated_at": "2026-12-05T11:38:38.694762+00:00",
   "as_of_date": "2026-11-13",
   "title": "India Auto Demand Monitor",
   "subtitle": "Official-first dashboard for listed Indian auto and auto-component investors.",
@@ -49988,7 +49988,7 @@
         "default_company": "Tata Motors",
         "source_meta": {
           "name": "World Bank Commodity Markets \u2014 Pink Sheet (Monthly Prices)",
-          "latest_release_date": "2026-12-04",
+          "latest_release_date": "2026-12-05",
           "url": "https://www.worldbank.org/en/research/commodity-markets",
           "note": "Monthly nominal USD commodity prices ingested from the local data/raw_material_pink_sheet.xlsx (World Bank CMO-Historical-Data-Monthly). Aluminum / Copper / Nickel / Lead are LME spot. Iron Ore is the 62% Fe CFR China benchmark. Natural Rubber is TSR20 USD/kg."
         },
@@ -122877,25 +122877,10 @@
     "recent_launches": {
       "available": true,
       "title": "Recent Launches",
-      "generated_at": "2026-12-04T17:50:39.393029+00:00",
+      "generated_at": "2026-12-05T11:38:20.363116+00:00",
       "window_days": 30,
-      "item_count": 2,
+      "item_count": 1,
       "items": [
-        {
-          "title": "Kawasaki KLE500 S Launch Price Rs 6.70 Lakh \u2013 52 PS, LCD Display",
-          "summary": "The new adventure motorcycle is available in Metallic Carbon Gray / Ebony and brings a 451cc parallel-twin engine, a 21-inch front spoked wheel and long-travel suspension The post Kawasaki KLE500 S Launch Price Rs 6.70 Lakh \u2013 52 PS, LCD Display appeared first on RushLane .",
-          "url": "https://www.rushlane.com/kawasaki-kle500-s-launch-price-rs-6-70-lakh-52-ps-lcd-display-12562728.html",
-          "source": "RushLane",
-          "published_at": "2026-12-03T11:25:42+00:00",
-          "published_display": "03 Dec 2026",
-          "company": "Audi India",
-          "tone": "pv",
-          "scope": "tracked",
-          "segment_tags": [
-            "Two-Wheelers"
-          ],
-          "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/2027-Kawasaki-KLE500-S-Launch-price-india-7.jpg"
-        },
         {
           "title": "Toyota Launches Innova HyCross Flex Hybrid EV in India, Prices Start at \u20b919.99 Lakh",
           "summary": "The post Toyota Launches Innova HyCross Flex Hybrid EV in India, Prices Start at \u20b919.99 Lakh appeared first at EVreporter on EVreporter . Toyota Kirloskar Motor (TKM) has launched the All-New Innova HyCross Flex Hybrid Electric Vehicle in India, with prices starting at The post Toyota Launches Innova HyCross Flex Hybrid EV in India, Prices Start at \u20b919.99 Lakh appeared first at EVreporter on EVreporter .",
@@ -122914,14 +122899,6 @@
       ],
       "companies": [
         {
-          "company": "Audi India",
-          "tone": "pv",
-          "scope": "tracked",
-          "count": 1,
-          "latest_published_at": "2026-12-03T11:25:42+00:00",
-          "latest_title": "Kawasaki KLE500 S Launch Price Rs 6.70 Lakh \u2013 52 PS, LCD Display"
-        },
-        {
           "company": "Toyota Kirloskar",
           "tone": "pv",
           "scope": "tracked",
@@ -122932,13 +122909,13 @@
       ],
       "source_meta": {
         "name": "RushLane / ET Auto / Autocar Pro / EVReporter",
-        "latest_release_date": "2026-12-03"
+        "latest_release_date": "2026-11-26"
       }
     }
   },
   "macro_indicators": {
     "available": true,
-    "as_of_date": "2026-12-04",
+    "as_of_date": "2026-12-05",
     "source_note": "Live updates: USD/INR via Yahoo Finance, fuel prices via Goodreturns. Repo rate manually updated on RBI MPC announcements.",
     "indicators": [
       {
@@ -123054,11 +123031,11 @@
       {
         "id": "usd_inr",
         "label": "USD / INR",
-        "value": 92.96,
+        "value": 92.98,
         "unit": "\u20b9",
-        "delta_value": -0.0259,
-        "delta_label": "+0.55% in last week (Yahoo Finance)",
-        "delta_tone": "negative",
+        "delta_value": 0.73,
+        "delta_label": "-0.01% in last week (Yahoo Finance)",
+        "delta_tone": "positive",
         "context": "INR weakening = imported components (lithium cells, semiconductors, ECUs) get more expensive. Pressure on EV BOM and premium-PV margins.",
         "source_name": "Yahoo Finance \u2014 USDINR=X",
         "source_url": "https://finance.yahoo.com/quote/USDINR%3DX/",
@@ -133469,7 +133446,11 @@
           },
           {
             "date": "2026-12-04",
-            "close": 92.96
+            "close": 92.25
+          },
+          {
+            "date": "2026-12-05",
+            "close": 92.98
           }
         ]
       }
@@ -133477,7 +133458,7 @@
   },
   "oem_stocks": {
     "available": true,
-    "as_of_date": "2026-12-04",
+    "as_of_date": "2026-12-05",
     "currency": "INR",
     "exchange": "NSE",
     "source_note": "Live closing prices from Yahoo Finance NSE feeds. 1D / 1W / 1M deltas computed from the daily candles (5 / 21 trading-day lookback).",
@@ -245954,7 +245935,7 @@
   },
   "earnings_calendar": {
     "available": true,
-    "as_of_date": "2026-12-04",
+    "as_of_date": "2026-12-05",
     "source_note": "Auto-extended by the NSE corporate-filings scraper (scripts/refresh_earnings_calendar.py). Hand-seeded fallbacks remain when NSE is unreachable.",
     "next_14_days": [],
     "upcoming_all": [],
@@ -247120,10 +247101,10 @@
   ],
   "news": {
     "available": true,
-    "generated_at": "2026-12-04T17:50:23.216957+00:00",
+    "generated_at": "2026-12-05T11:37:58.701752+00:00",
     "window_days": 45,
     "group_count": 6,
-    "item_count": 28,
+    "item_count": 30,
     "groups": [
       {
         "id": "pv",
@@ -247147,50 +247128,35 @@
             ]
           },
           {
-            "title": "Mahindra clocks its highest electric SUV sales in October",
-            "url": "https://www.autocarpro.in/analysis-sales/mahindra-clocks-its-highest-electric-suv-sales-in-october-135699",
-            "summary": "Customer demand for zero-emission electric cars, SUVs and MPVs continued their high double-digit growth in October and surpassed the 30,000 monthly retail sales for the fifth month in a row. At 36,911 units, deliveries of electric passenger vehicles rose 76% YoY (October 2025: 20,954 units) and marked the second highest monthly total for this EV segment, down 4% on the record 38,355 units sold in super September (...",
-            "source": "Autocar Professional Sales",
-            "published_at": "2026-11-04T03:20:21+00:00",
-            "published_display": "04 Nov 2026",
-            "importance_score": 7,
-            "segment_tags": [
-              "Passenger Vehicles",
-              "EV"
-            ],
-            "signal_tags": [
-              "Monthly Sales / Demand"
-            ]
-          },
-          {
-            "title": "JSW Combat PHEV Launch Price Rs 40.99 L \u2013 359 HP, 89 Km EV Range",
-            "url": "https://www.rushlane.com/jsw-combat-phev-launch-price-rs-40-99-l-359-hp-89-km-ev-range-12562744.html",
-            "summary": "China's Chery Jetour T2 based JSW Combat SUV has been launched in India. Deliveries are scheduled to begin in mid-January 2027. The post JSW Combat PHEV Launch Price Rs 40.99 L \u2013 359 HP, 89 Km EV Range appeared first on RushLane .",
+            "title": "New Honda Avancier Hybrid 7 Seater India Launch 2027 \u2013 Report",
+            "url": "https://www.rushlane.com/new-honda-avancier-hybrid-7-seater-india-launch-2027-report-12562872.html",
+            "summary": "In 2027, Honda Avancier is expected to be launched in India via the CBU route as a full import alongside Prelude sports car The post New Honda Avancier Hybrid 7 Seater India Launch 2027 \u2013 Report appeared first on RushLane .",
             "source": "RushLane",
-            "published_at": "2026-12-03T16:13:22+00:00",
-            "published_display": "03 Dec 2026",
+            "published_at": "2026-12-05T09:08:41+00:00",
+            "published_display": "05 Dec 2026",
             "importance_score": 6,
             "segment_tags": [
-              "Passenger Vehicles",
-              "EV"
+              "Passenger Vehicles"
             ],
             "signal_tags": [
               "Product / Launch"
             ]
           },
           {
-            "title": "Honda Alpha Production Starts \u2013 Arrives In Dealer Showroom By Mid Dec",
-            "url": "https://www.rushlane.com/honda-alpha-production-starts-arrives-in-dealer-showroom-by-mid-dec-12562714.html",
-            "summary": "Designed at the Honda Design Centre in Japan, the Alpha goes on sale in India first. Tapukara will serve as the SUV\u2019s global manufacturing base The post Honda Alpha Production Starts \u2013 Arrives In Dealer Showroom By Mid Dec appeared first on RushLane .",
-            "source": "RushLane",
-            "published_at": "2026-12-03T10:56:10+00:00",
-            "published_display": "03 Dec 2026",
+            "title": "JK Tyre and HPCL Partner to Offer Tyres and Services at Fuel Outlets",
+            "url": "https://www.autocarpro.in/news/jk-tyre-and-hpcl-partner-to-offer-tyres-and-services-at-fuel-outlets-136376",
+            "summary": "JK Tyre & Industries announced that it has entered into a partnership with Hindustan Petroleum Corporation Limited (HPCL) to make its tyres and tyre-care services available at more than 100 HPCL retail outlets across India. The arrangement will cover passenger car and commercial vehicle tyres for retail drivers and fleet operators.",
+            "source": "Autocar Professional Components",
+            "published_at": "2026-12-04T10:13:59+00:00",
+            "published_display": "04 Dec 2026",
             "importance_score": 6,
             "segment_tags": [
-              "Passenger Vehicles"
+              "Passenger Vehicles",
+              "Commercial Vehicles",
+              "Components"
             ],
             "signal_tags": [
-              "Capacity / Capex"
+              "Supply Chain / Components"
             ]
           },
           {
@@ -247206,6 +247172,22 @@
             ],
             "signal_tags": [
               "Supply Chain / Components"
+            ]
+          },
+          {
+            "title": "Seltos is Kia's First Made-in-India SUV to Surpass 700,000 Sales",
+            "url": "https://www.autocarpro.in/analysis-sales/exclusive-seltos-is-first-made-in-india-suv-to-surpass-700000-sales-milestone-135890",
+            "summary": "The Seltos, Kia\u2019s first made-in-India vehicle, has driven past 700,000 cumulative sales in the domestic market. Launched on August 22, 2019 , Kia India\u2019s first locally manufactured vehicle continues to spearhead the Korean car and SUV manufacturer\u2019s growth story in India.",
+            "source": "Autocar Professional Sales",
+            "published_at": "2026-11-13T03:33:39+00:00",
+            "published_display": "13 Nov 2026",
+            "importance_score": 6,
+            "segment_tags": [
+              "Passenger Vehicles"
+            ],
+            "signal_tags": [
+              "Product / Launch",
+              "Monthly Sales / Demand"
             ]
           }
         ]
@@ -247263,12 +247245,12 @@
             ]
           },
           {
-            "title": "Kawasaki KLE500 S Launch Price Rs 6.70 Lakh \u2013 52 PS, LCD Display",
-            "url": "https://www.rushlane.com/kawasaki-kle500-s-launch-price-rs-6-70-lakh-52-ps-lcd-display-12562728.html",
-            "summary": "The new adventure motorcycle is available in Metallic Carbon Gray / Ebony and brings a 451cc parallel-twin engine, a 21-inch front spoked wheel and long-travel suspension The post Kawasaki KLE500 S Launch Price Rs 6.70 Lakh \u2013 52 PS, LCD Display appeared first on RushLane .",
+            "title": "Italjet Scooters India Launch Price Rs 5.99 Lakh Onwards",
+            "url": "https://www.rushlane.com/italjet-scooters-india-launch-price-rs-5-99-lakh-onwards-12562828.html",
+            "summary": "Targeted at young riders, the Italjet Dragster range is known for its superior performance, advanced engineering and radical design The post Italjet Scooters India Launch Price Rs 5.99 Lakh Onwards appeared first on RushLane .",
             "source": "RushLane",
-            "published_at": "2026-12-03T11:25:42+00:00",
-            "published_display": "03 Dec 2026",
+            "published_at": "2026-12-05T03:35:18+00:00",
+            "published_display": "05 Dec 2026",
             "importance_score": 5,
             "segment_tags": [
               "Two-Wheelers"
@@ -247298,23 +247280,6 @@
         "id": "cv",
         "label": "Commercial Vehicles",
         "items": [
-          {
-            "title": "SKF Vertevo Begins Trading on Nasdaq Stockholm After SKF Split",
-            "url": "https://www.autocarpro.in/news/skf-vertevo-begins-trading-on-nasdaq-stockholm-after-skf-split-136296",
-            "summary": "SKF Vertevo AB commenced trading on Nasdaq Stockholm on December 1, 2026, completing its separation from parent company SKF and beginning operations as an independent automotive-focused company. Headquartered in Gothenburg, Sweden, SKF Vertevo manufactures customised automotive bearings and related products for passenger vehicles, commercial vehicles, two- and three-wheelers, high-performance vehicle applications...",
-            "source": "Autocar Professional Components",
-            "published_at": "2026-12-02T06:09:12+00:00",
-            "published_display": "02 Dec 2026",
-            "importance_score": 6,
-            "segment_tags": [
-              "Passenger Vehicles",
-              "Commercial Vehicles",
-              "Components"
-            ],
-            "signal_tags": [
-              "Supply Chain / Components"
-            ]
-          },
           {
             "title": "E-Rickshaws Lose Ground as L5 Electric Auto Sales Surge in India",
             "url": "https://evreporter.com/e-rickshaws-lose-ground-as-l5-electric-auto-sales-surge-in-india",
@@ -247367,6 +247332,21 @@
             "summary": "Three-wheeler retail sales in India rose 3.97% YoY to 1,41,420 units in October 2026, according to FADA. Retails were up 6.68% from 1,32,570 units in September.",
             "source": "Autocar Professional Sales",
             "published_at": "2026-11-06T04:40:53+00:00",
+            "published_display": "06 Nov 2026",
+            "importance_score": 5,
+            "segment_tags": [
+              "Commercial Vehicles"
+            ],
+            "signal_tags": [
+              "Monthly Sales / Demand"
+            ]
+          },
+          {
+            "title": "Commercial Vehicle Retail Sales Rise 2.29% To 1.15 Lakh In October: FADA",
+            "url": "https://www.autocarpro.in/analysis-sales/commercial-vehicle-retail-sales-rise-229-percent-to-115-lakh-in-october-fada-135777",
+            "summary": "Commercial vehicle retail sales in India rose 2.29% YoY to 1,15,140 units in October 2026, according to FADA. Retails were up 11.19 percent from 1,03,557 units in September.",
+            "source": "Autocar Professional Sales",
+            "published_at": "2026-11-06T04:32:10+00:00",
             "published_display": "06 Nov 2026",
             "importance_score": 5,
             "segment_tags": [
@@ -247563,6 +247543,40 @@
         "label": "Policy / Regulation",
         "items": [
           {
+            "title": "Varroc Completes 45% Stake Acquisition in Forsee Power India for Rs 47.94 Crore",
+            "url": "https://www.autocarpro.in/news/varroc-completes-45-percent-stake-acquisition-in-forsee-power-india-for-rs-4794-crore-136380",
+            "summary": "Varroc Engineering announced that it has completed the acquisition and subscription of securities in Forsee Power India on Friday, following the fulfilment of conditions precedent under the transaction agreements, according to a regulatory filing submitted to the stock exchanges. The deal covers 2,95,398 equity shares representing a 45 percent equity stake, along with 40,190 Optionally Convertible Redeemable Prefe...",
+            "source": "Autocar Professional Components",
+            "published_at": "2026-12-04T13:14:41+00:00",
+            "published_display": "04 Dec 2026",
+            "importance_score": 6,
+            "segment_tags": [
+              "General"
+            ],
+            "signal_tags": [
+              "Policy / Regulation",
+              "Funding / M&A",
+              "Supply Chain / Components"
+            ]
+          },
+          {
+            "title": "Emmforce Autotech Approves Merger With Emmbros Automotives",
+            "url": "https://www.autocarpro.in/news/emmforce-autotech-approves-merger-with-emmbros-automotives-136379",
+            "summary": "The board of directors of Emmforce Autotech has approved a scheme of amalgamation to merge Emmbros Automotives Pvt. Limited into the company, according to a regulatory filing submitted to the stock exchanges.",
+            "source": "Autocar Professional Components",
+            "published_at": "2026-12-04T13:07:53+00:00",
+            "published_display": "04 Dec 2026",
+            "importance_score": 6,
+            "segment_tags": [
+              "General"
+            ],
+            "signal_tags": [
+              "Policy / Regulation",
+              "Funding / M&A",
+              "Supply Chain / Components"
+            ]
+          },
+          {
             "title": "Varroc Revises Terms for 45% Stake Purchase in Forsee Power India",
             "url": "https://www.autocarpro.in/news/varroc-revises-terms-for-45-percent-stake-purchase-in-forsee-power-india-136360",
             "summary": "Varroc Engineering has executed an amendment agreement to its October 26, 2026, securities subscription and purchase agreement to clarify the consideration payable for its proposed investment in Forsee Power India Private Limited, according to a regulatory filing to the stock exchanges. The cash transaction is expected to close on or before December 31, 2026, subject to conditions precedent, and requires no govern...",
@@ -247633,7 +247647,7 @@
         "Autocar Professional EV"
       ],
       "duplicates_removed": 0,
-      "unmapped_articles": 46,
+      "unmapped_articles": 44,
       "filtered_low_signal": 2,
       "kept_articles": 65
     }
@@ -247685,7 +247699,7 @@
   },
   "ev_oem_tracker": {
     "schema_version": 1,
-    "as_of_date": "2026-12-04",
+    "as_of_date": "2026-12-05",
     "source_note": "Per-segment monthly EV OEM leaderboards scraped from named trade-press articles. Refreshed by scripts/refresh_ev_oem_tracker.py on each CI tick; segments that fail to parse fall back to the last successful scrape so the dashboard never renders empty.",
     "datasets": [
       {
