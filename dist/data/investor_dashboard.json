@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:50:18.662437+00:00",
+  "generated_at": "2026-12-11T19:07:40.854868+00:00",
   "as_of_date": "2026-12-07",
   "title": "India Auto Demand Monitor",
   "subtitle": "Official-first dashboard for listed Indian auto and auto-component investors.",
@@ -50311,7 +50311,7 @@
         "default_company": "Tata Motors",
         "source_meta": {
           "name": "World Bank Commodity Markets \u2014 Pink Sheet (Monthly Prices)",
-          "latest_release_date": "2026-12-10",
+          "latest_release_date": "2026-12-11",
           "url": "https://www.worldbank.org/en/research/commodity-markets",
           "note": "Monthly nominal USD commodity prices ingested from the local data/raw_material_pink_sheet.xlsx (World Bank CMO-Historical-Data-Monthly). Aluminum / Copper / Nickel / Lead are LME spot. Iron Ore is the 62% Fe CFR China benchmark. Natural Rubber is TSR20 USD/kg."
         },
@@ -123318,10 +123318,39 @@
     "recent_launches": {
       "available": true,
       "title": "Recent Launches",
-      "generated_at": "2026-12-10T17:49:56.588901+00:00",
+      "generated_at": "2026-12-11T19:07:22.174713+00:00",
       "window_days": 30,
-      "item_count": 1,
+      "item_count": 3,
       "items": [
+        {
+          "title": "New Volkswagen Virtus Facelift Revealed \u2013 Bookings Open At Rs 11k, Gets ADAS, 8AT",
+          "summary": "Volkswagen Virtus facelift brings Level 2 ADAS, rear seat massage function, 360-degree camera and a new 8-speed automatic gearbox \u2013 Deliveries to start in January 2027 The post New Volkswagen Virtus Facelift Revealed \u2013 Bookings Open At Rs 11k, Gets ADAS, 8AT appeared first on RushLane .",
+          "url": "https://www.rushlane.com/new-volkswagen-virtus-facelift-revealed-bookings-open-adas-8at-12563264.html",
+          "source": "RushLane",
+          "published_at": "2026-12-11T07:27:16+00:00",
+          "published_display": "11 Dec 2026",
+          "company": "Volkswagen India",
+          "tone": "pv",
+          "scope": "tracked",
+          "segment_tags": [],
+          "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/new-vw-virtus-india-launch-price-specs-features-1.jpg"
+        },
+        {
+          "title": "Hyundai Genesis G90 Facelift Debuts \u2013 More Luxury, Size, Features",
+          "summary": "While the exterior and interior of Genesis G90 facelift have been revealed, the powertrain options will be confirmed at a later date The post Hyundai Genesis G90 Facelift Debuts \u2013 More Luxury, Size, Features appeared first on RushLane .",
+          "url": "https://www.rushlane.com/hyundai-genesis-g90-facelift-debuts-more-luxury-size-features-12563242.html",
+          "source": "RushLane",
+          "published_at": "2026-12-11T04:13:46+00:00",
+          "published_display": "11 Dec 2026",
+          "company": "Hyundai Motor India",
+          "tone": "pv",
+          "scope": "listed",
+          "segment_tags": [
+            "Components",
+            "Luxury"
+          ],
+          "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/new-hyundai-genesis-g90-facelift-debuts-4.jpg"
+        },
         {
           "title": "Toyota Launches Innova HyCross Flex Hybrid EV in India, Prices Start at \u20b919.99 Lakh",
           "summary": "The post Toyota Launches Innova HyCross Flex Hybrid EV in India, Prices Start at \u20b919.99 Lakh appeared first at EVreporter on EVreporter . Toyota Kirloskar Motor (TKM) has launched the All-New Innova HyCross Flex Hybrid Electric Vehicle in India, with prices starting at The post Toyota Launches Innova HyCross Flex Hybrid EV in India, Prices Start at \u20b919.99 Lakh appeared first at EVreporter on EVreporter .",
@@ -123340,6 +123369,22 @@
       ],
       "companies": [
         {
+          "company": "Volkswagen India",
+          "tone": "pv",
+          "scope": "tracked",
+          "count": 1,
+          "latest_published_at": "2026-12-11T07:27:16+00:00",
+          "latest_title": "New Volkswagen Virtus Facelift Revealed \u2013 Bookings Open At Rs 11k, Gets ADAS, 8AT"
+        },
+        {
+          "company": "Hyundai Motor India",
+          "tone": "pv",
+          "scope": "listed",
+          "count": 1,
+          "latest_published_at": "2026-12-11T04:13:46+00:00",
+          "latest_title": "Hyundai Genesis G90 Facelift Debuts \u2013 More Luxury, Size, Features"
+        },
+        {
           "company": "Toyota Kirloskar",
           "tone": "pv",
           "scope": "tracked",
@@ -123350,13 +123395,13 @@
       ],
       "source_meta": {
         "name": "RushLane / ET Auto / Autocar Pro / EVReporter",
-        "latest_release_date": "2026-11-26"
+        "latest_release_date": "2026-12-11"
       }
     }
   },
   "macro_indicators": {
     "available": true,
-    "as_of_date": "2026-12-10",
+    "as_of_date": "2026-12-11",
     "source_note": "Live updates: USD/INR via Yahoo Finance, fuel prices via Goodreturns. Repo rate manually updated on RBI MPC announcements.",
     "indicators": [
       {
@@ -123472,11 +123517,11 @@
       {
         "id": "usd_inr",
         "label": "USD / INR",
-        "value": 92.66,
+        "value": 92.32,
         "unit": "\u20b9",
-        "delta_value": 0.1147,
-        "delta_label": "-0.35% in last week (Yahoo Finance)",
-        "delta_tone": "positive",
+        "delta_value": -0.1796,
+        "delta_label": "+0.07% in last week (Yahoo Finance)",
+        "delta_tone": "negative",
         "context": "INR weakening = imported components (lithium cells, semiconductors, ECUs) get more expensive. Pressure on EV BOM and premium-PV margins.",
         "source_name": "Yahoo Finance \u2014 USDINR=X",
         "source_url": "https://finance.yahoo.com/quote/USDINR%3DX/",
@@ -133883,7 +133928,11 @@
           },
           {
             "date": "2026-12-10",
-            "close": 92.657
+            "close": 92.4976
+          },
+          {
+            "date": "2026-12-11",
+            "close": 92.318
           }
         ]
       }
@@ -133891,7 +133940,7 @@
   },
   "oem_stocks": {
     "available": true,
-    "as_of_date": "2026-12-10",
+    "as_of_date": "2026-12-11",
     "currency": "INR",
     "exchange": "NSE",
     "source_note": "Live closing prices from Yahoo Finance NSE feeds. 1D / 1W / 1M deltas computed from the daily candles (5 / 21 trading-day lookback).",
@@ -246356,7 +246405,7 @@
   },
   "earnings_calendar": {
     "available": true,
-    "as_of_date": "2026-12-10",
+    "as_of_date": "2026-12-11",
     "source_note": "Auto-extended by the NSE corporate-filings scraper (scripts/refresh_earnings_calendar.py). Hand-seeded fallbacks remain when NSE is unreachable.",
     "next_14_days": [],
     "upcoming_all": [],
@@ -247522,10 +247571,10 @@
   ],
   "news": {
     "available": true,
-    "generated_at": "2026-12-10T17:49:32.864927+00:00",
+    "generated_at": "2026-12-11T19:06:59.928531+00:00",
     "window_days": 45,
     "group_count": 6,
-    "item_count": 30,
+    "item_count": 29,
     "groups": [
       {
         "id": "pv",
@@ -247565,18 +247614,33 @@
             ]
           },
           {
-            "title": "Tata Targets 1 Lakh Car Production Per Month \u2013 Punch 28k",
-            "url": "https://www.rushlane.com/tata-targets-1-lakh-car-production-per-month-punch-28k-12563178.html",
-            "summary": "Bookings for Tata cars have already reached around 1 lakh units in recent months, making capacity expansion a priority The post Tata Targets 1 Lakh Car Production Per Month \u2013 Punch 28k appeared first on RushLane .",
+            "title": "10 Reasons The Hyundai Bayon Stands Out Among Mid-Size SUVs",
+            "url": "https://www.rushlane.com/10-reasons-the-hyundai-bayon-stands-out-among-mid-size-suvs-12563308.html",
+            "summary": "Bayon HX2 petrol manual starts at Rs 9,99,900, which is Rs 50,000 below the Maruti Suzuki Victoris LXi petrol manual at Rs 10,49,900 The post 10 Reasons The Hyundai Bayon Stands Out Among Mid-Size SUVs appeared first on RushLane .",
             "source": "RushLane",
-            "published_at": "2026-12-10T03:27:45+00:00",
-            "published_display": "10 Dec 2026",
+            "published_at": "2026-12-11T11:37:49+00:00",
+            "published_display": "11 Dec 2026",
             "importance_score": 6,
             "segment_tags": [
               "Passenger Vehicles"
             ],
             "signal_tags": [
-              "Capacity / Capex"
+              "General"
+            ]
+          },
+          {
+            "title": "Car Sales Nov 2026 \u2013 Maruti, Tata, Mahindra, Hyundai, Kia, Toyota, MG, Honda, Skoda, Renault, Nissan, VW",
+            "url": "https://www.rushlane.com/car-sales-nov-2026-maruti-tata-mahindra-hyundai-kia-toyota-12563259.html",
+            "summary": "Maruti Suzuki led November 2026 car sales, followed by Tata Motors and Mahindra while MG recorded highest YoY growth The post Car Sales Nov 2026 \u2013 Maruti, Tata, Mahindra, Hyundai, Kia, Toyota, MG, Honda, Skoda, Renault, Nissan, VW appeared first on RushLane .",
+            "source": "RushLane",
+            "published_at": "2026-12-11T11:21:31+00:00",
+            "published_display": "11 Dec 2026",
+            "importance_score": 6,
+            "segment_tags": [
+              "Passenger Vehicles"
+            ],
+            "signal_tags": [
+              "General"
             ]
           },
           {
@@ -247589,24 +247653,6 @@
             "importance_score": 6,
             "segment_tags": [
               "Passenger Vehicles",
-              "Components"
-            ],
-            "signal_tags": [
-              "Supply Chain / Components"
-            ]
-          },
-          {
-            "title": "Valeo Eyes Data Centre Cooling Market, Two- and Three-Wheeler Segments for Growth",
-            "url": "https://www.autocarpro.in/news/valeo-eyes-data-centre-cooling-market-two-and-three-wheeler-segments-for-growth-136426",
-            "summary": "French automotive technology supplier Valeo is looking to tap into emerging opportunities in India's data centre infrastructure and two-wheeler and three-wheeler markets, a senior company official said on Monday. The company is seeking to expand its presence in India beyond its traditional passenger vehicle business.",
-            "source": "Autocar Professional Components",
-            "published_at": "2026-12-07T12:17:27+00:00",
-            "published_display": "07 Dec 2026",
-            "importance_score": 6,
-            "segment_tags": [
-              "Passenger Vehicles",
-              "Two-Wheelers",
-              "Commercial Vehicles",
               "Components"
             ],
             "signal_tags": [
@@ -247671,34 +247717,36 @@
             ]
           },
           {
-            "title": "Bgauss e-scooters cross 100,000 cumulative sales, 42% of them in CY2026",
-            "url": "https://www.autocarpro.in/analysis-sales/bgauss-e-scooters-cross-100000-cumulative-sales-42-percent-of-them-in-cy2026-135862",
-            "summary": "Bgauss Auto has surpassed cumulative retail sales of 100,000 units. From market entry in August 2022 till November 9, 2026, the Mumbai-based electric 2-wheeler startup has delivered 100,595 units.",
-            "source": "Autocar Professional Sales",
-            "published_at": "2026-11-12T03:10:18+00:00",
-            "published_display": "12 Nov 2026",
+            "title": "Tromox MC10 Electric Dirt Bike Launch Price Rs 2.5 Lakh \u2013 90 Kmph Top Speed",
+            "url": "https://www.rushlane.com/tromox-mc10-electric-dirt-bike-launch-price-rs-2-5-lakh-12563318.html",
+            "summary": "New Tromox MC10 electric motorcycle gets removable batteries, 320 Nm of wheel torque and an optional fully adjustable suspension package The post Tromox MC10 Electric Dirt Bike Launch Price Rs 2.5 Lakh \u2013 90 Kmph Top Speed appeared first on RushLane .",
+            "source": "RushLane",
+            "published_at": "2026-12-11T13:34:02+00:00",
+            "published_display": "11 Dec 2026",
             "importance_score": 6,
             "segment_tags": [
               "Two-Wheelers",
               "EV"
             ],
             "signal_tags": [
-              "Monthly Sales / Demand"
+              "Product / Launch"
             ]
           },
           {
-            "title": "Hero Vida e-scooter sales soar to new high in October, cross 200,000 for the first time in CY2026",
-            "url": "https://www.autocarpro.in/analysis-sales/hero-vida-e-scooter-sales-soar-to-new-high-in-october-cross-200000-for-the-first-time-in-cy2026-135566",
-            "summary": "Even as October draws to a close in two days, Hero MotoCorp has already registered its highest monthly retail sales and has also crossed cumulative year-to-date sales of 200,000 units for the first time in a calendar year. In the first 29 days of this month, 27,435 Vida e-scooters have been delivered to customers, marking strong 66% YoY growth (October 2025: 16,499 units).",
-            "source": "Autocar Professional Sales",
-            "published_at": "2026-10-30T03:14:51+00:00",
-            "published_display": "30 Oct 2026",
-            "importance_score": 5,
+            "title": "India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026",
+            "url": "https://evreporter.com/india-ice-vs-ev-sales-for-top-2w-3w-4w-oems-in-november-2026",
+            "summary": "The post India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026 appeared first at EVreporter on EVreporter . In November 2026, EV penetration in the Indian two-wheeler market stood at 6.6%, while electric three-wheelers accounted for 57.5% of The post India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026 appeared first at EVreporter on EVreporter .",
+            "source": "EVReporter",
+            "published_at": "2026-12-03T10:09:35+00:00",
+            "published_display": "03 Dec 2026",
+            "importance_score": 6,
             "segment_tags": [
-              "Two-Wheelers"
+              "Two-Wheelers",
+              "Commercial Vehicles",
+              "EV"
             ],
             "signal_tags": [
-              "Monthly Sales / Demand"
+              "Supply Chain / Components"
             ]
           }
         ]
@@ -247707,21 +247755,6 @@
         "id": "cv",
         "label": "Commercial Vehicles",
         "items": [
-          {
-            "title": "CV Retail Sales Nov 2026 \u2013 Tata, Mahindra, Ashok Leyland, VECV, Maruti, Daimler, Force",
-            "url": "https://www.rushlane.com/cv-retail-sales-nov-2026-tata-mahindra-ashok-leyland-12562981.html",
-            "summary": "The HCV segment drives commercial vehicle sales to record best-November performance The post CV Retail Sales Nov 2026 \u2013 Tata, Mahindra, Ashok Leyland, VECV, Maruti, Daimler, Force appeared first on RushLane .",
-            "source": "RushLane",
-            "published_at": "2026-12-10T06:33:15+00:00",
-            "published_display": "10 Dec 2026",
-            "importance_score": 8,
-            "segment_tags": [
-              "Commercial Vehicles"
-            ],
-            "signal_tags": [
-              "Monthly Sales / Demand"
-            ]
-          },
           {
             "title": "Emmforce Group Named Exclusive Tier-1 Axle Shaft Supplier for TVS Four-Wheeler",
             "url": "https://www.autocarpro.in/news/emmforce-group-named-exclusive-tier-1-axle-shaft-supplier-for-tvs-four-wheeler-136483",
@@ -247739,19 +247772,34 @@
             ]
           },
           {
-            "title": "JK Tyre Unveils Three OTR Tyres for Mining at IMME 2026",
-            "url": "https://www.autocarpro.in/news/jk-tyre-unveils-three-otr-tyres-for-mining-at-imme-2026-136429",
-            "summary": "JK Tyre & Industries announced that it has introduced three off-the-road (OTR) tyres for surface and underground mining applications at the 18th International Mining and Machinery Exhibition (IMME) 2026 in Kolkata on Monday. The new range pairs bias and radial constructions for rigid dump trucks, low profile dump trucks, wheel loaders, and dozers across coal, iron ore, and underground mining operations.",
-            "source": "Autocar Professional Components",
-            "published_at": "2026-12-07T12:46:42+00:00",
-            "published_display": "07 Dec 2026",
+            "title": "Fixing EV Resale \u2013 Identifying Problems and What India Needs to Build",
+            "url": "https://evreporter.com/fixing-ev-resale-identifying-problems-and-what-india-needs-to-build",
+            "summary": "The post Fixing EV Resale \u2013 Identifying Problems and What India Needs to Build appeared first at EVreporter on EVreporter . Repossessed electric three-wheelers in India recover less than half of what ICE vehicles do, and that gap now limits how The post Fixing EV Resale \u2013 Identifying Problems and What India Needs to Build appeared first at EVreporter on EVreporter .",
+            "source": "EVReporter",
+            "published_at": "2026-12-09T07:47:13+00:00",
+            "published_display": "09 Dec 2026",
             "importance_score": 7,
             "segment_tags": [
               "Commercial Vehicles",
-              "Components"
+              "EV"
             ],
             "signal_tags": [
-              "Product / Launch",
+              "Supply Chain / Components"
+            ]
+          },
+          {
+            "title": "Decoupling the Tractor and Trailer: The Operational Payoff for Electric Fleet Operations",
+            "url": "https://evreporter.com/decoupling-the-tractor-and-trailer-the-operational-payoff-for-electric-fleet-operations",
+            "summary": "The post Decoupling the Tractor and Trailer: The Operational Payoff for Electric Fleet Operations appeared first at EVreporter on EVreporter . Electric trucks cost far more upfront than diesel trucks, so how they are used matters as much as the technology. The post Decoupling the Tractor and Trailer: The Operational Payoff for Electric Fleet Operations appeared first at EVreporter on EVreporter .",
+            "source": "EVReporter",
+            "published_at": "2026-12-08T05:23:02+00:00",
+            "published_display": "08 Dec 2026",
+            "importance_score": 7,
+            "segment_tags": [
+              "Commercial Vehicles",
+              "EV"
+            ],
+            "signal_tags": [
               "Supply Chain / Components"
             ]
           },
@@ -247794,6 +247842,23 @@
         "label": "EV / Transition",
         "items": [
           {
+            "title": "JSW Motors Launches Combat Plug-in Hybrid Electric SUV in India, Prices Start at \u20b940.99 Lakh",
+            "url": "https://evreporter.com/jsw-motors-launches-combat-plug-in-hybrid-electric-suv-in-india-prices-start-at-%e2%82%b940-99-lakh",
+            "summary": "The post JSW Motors Launches Combat Plug-in Hybrid Electric SUV in India, Prices Start at \u20b940.99 Lakh appeared first at EVreporter on EVreporter . JSW Motors, part of the JSW Group, has entered the Indian passenger vehicle market with the launch of its first The post JSW Motors Launches Combat Plug-in Hybrid Electric SUV in India, Prices Start at \u20b940.99 Lakh appeared first at EVreporter on EVreporter .",
+            "source": "EVReporter",
+            "published_at": "2026-12-04T05:33:27+00:00",
+            "published_display": "04 Dec 2026",
+            "importance_score": 8,
+            "segment_tags": [
+              "Passenger Vehicles",
+              "EV"
+            ],
+            "signal_tags": [
+              "Product / Launch",
+              "Supply Chain / Components"
+            ]
+          },
+          {
             "title": "Bajaj Chetak Becomes Third Indian Electric Scooter OEM to Cross 10 Lakh Sales",
             "url": "https://www.autocarpro.in/analysis-sales/exclusive-bajaj-chetak-becomes-third-indian-electric-scooter-oem-to-cross-10-lakh-sales-135774",
             "summary": "Bajaj Auto has become the third Indian electric two-wheeler manufacturer, after Ola Electric and TVS Motor Co to achieve the one-million (10 lakh) retail sales milestone in India. Since launch in January 2020, the Pune-based manufacturer of the Chetak e-scooter has delivered 10,01,135 units to its customers in the domestic market (see data table below).",
@@ -247811,6 +247876,37 @@
             ]
           },
           {
+            "title": "Charger Uptime Is the Real Promise | Amara Raja\u2019s Strategy for Supporting the CPOs",
+            "url": "https://evreporter.com/charger-uptime-is-the-real-promise-amara-rajas-strategy-for-cpos",
+            "summary": "The post Charger Uptime Is the Real Promise | Amara Raja\u2019s Strategy for Supporting the CPOs appeared first at EVreporter on EVreporter . India\u2019s EV charging market has moved beyond counting charging points to asking whether those points actually earn money. For charger The post Charger Uptime Is the Real Promise | Amara Raja\u2019s Strategy for Supporting the CPOs appeared first at EVreporter on EVreporter .",
+            "source": "EVReporter",
+            "published_at": "2026-12-11T05:54:28+00:00",
+            "published_display": "11 Dec 2026",
+            "importance_score": 7,
+            "segment_tags": [
+              "EV"
+            ],
+            "signal_tags": [
+              "Supply Chain / Components"
+            ]
+          },
+          {
+            "title": "Motherson Dissolves Inactive Abu Dhabi EV Subsidiary",
+            "url": "https://www.autocarpro.in/news/motherson-dissolves-inactive-abu-dhabi-ev-subsidiary-136505",
+            "summary": "Samvardhana Motherson International Limited has informed stock exchanges that its indirect wholly owned subsidiary in the United Arab Emirates, Samvardhana Motherson Electric Vehicles, has been voluntarily dissolved following the completion of liquidation. According to the disclosure, SMEV was incorporated in Abu Dhabi on October 12, 2023, and was not carrying out any business or operations.",
+            "source": "Autocar Professional Components",
+            "published_at": "2026-12-10T15:23:27+00:00",
+            "published_display": "10 Dec 2026",
+            "importance_score": 7,
+            "segment_tags": [
+              "EV"
+            ],
+            "signal_tags": [
+              "Filing / Disclosure",
+              "Supply Chain / Components"
+            ]
+          },
+          {
             "title": "Best Practices in Lithium-Ion Battery Fire Risk Management and Containment",
             "url": "https://evreporter.com/best-practices-in-lithium-ion-battery-fire-risk-management-and-containment",
             "summary": "The post Best Practices in Lithium-Ion Battery Fire Risk Management and Containment appeared first at EVreporter on EVreporter . From prevention and containment to contamination control, recovery and accountability Introduction: A changing fire safety challenge Lithium-ion batteries have become The post Best Practices in Lithium-Ion Battery Fire Risk Management and Containment appeared first at EVreporter on EVrep...",
@@ -247825,55 +247921,6 @@
               "Supply Chain / Components",
               "Input Costs / Commodities"
             ]
-          },
-          {
-            "title": "Fixing EV Resale \u2013 Identifying Problems and What India Needs to Build",
-            "url": "https://evreporter.com/fixing-ev-resale-identifying-problems-and-what-india-needs-to-build",
-            "summary": "The post Fixing EV Resale \u2013 Identifying Problems and What India Needs to Build appeared first at EVreporter on EVreporter . Repossessed electric three-wheelers in India recover less than half of what ICE vehicles do, and that gap now limits how The post Fixing EV Resale \u2013 Identifying Problems and What India Needs to Build appeared first at EVreporter on EVreporter .",
-            "source": "EVReporter",
-            "published_at": "2026-12-09T07:47:13+00:00",
-            "published_display": "09 Dec 2026",
-            "importance_score": 7,
-            "segment_tags": [
-              "Commercial Vehicles",
-              "EV"
-            ],
-            "signal_tags": [
-              "Supply Chain / Components"
-            ]
-          },
-          {
-            "title": "Decoupling the Tractor and Trailer: The Operational Payoff for Electric Fleet Operations",
-            "url": "https://evreporter.com/decoupling-the-tractor-and-trailer-the-operational-payoff-for-electric-fleet-operations",
-            "summary": "The post Decoupling the Tractor and Trailer: The Operational Payoff for Electric Fleet Operations appeared first at EVreporter on EVreporter . Electric trucks cost far more upfront than diesel trucks, so how they are used matters as much as the technology. The post Decoupling the Tractor and Trailer: The Operational Payoff for Electric Fleet Operations appeared first at EVreporter on EVreporter .",
-            "source": "EVReporter",
-            "published_at": "2026-12-08T05:23:02+00:00",
-            "published_display": "08 Dec 2026",
-            "importance_score": 7,
-            "segment_tags": [
-              "Commercial Vehicles",
-              "EV"
-            ],
-            "signal_tags": [
-              "Supply Chain / Components"
-            ]
-          },
-          {
-            "title": "India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026",
-            "url": "https://evreporter.com/india-ice-vs-ev-sales-for-top-2w-3w-4w-oems-in-november-2026",
-            "summary": "The post India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026 appeared first at EVreporter on EVreporter . In November 2026, EV penetration in the Indian two-wheeler market stood at 6.6%, while electric three-wheelers accounted for 57.5% of The post India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026 appeared first at EVreporter on EVreporter .",
-            "source": "EVReporter",
-            "published_at": "2026-12-03T10:09:35+00:00",
-            "published_display": "03 Dec 2026",
-            "importance_score": 7,
-            "segment_tags": [
-              "Two-Wheelers",
-              "Commercial Vehicles",
-              "EV"
-            ],
-            "signal_tags": [
-              "Supply Chain / Components"
-            ]
           }
         ]
       },
@@ -247882,21 +247929,36 @@
         "label": "Components",
         "items": [
           {
-            "title": "Endurance Technologies Approves Rs 242.10 Crore Capex for Chennai Brake Plant",
-            "url": "https://www.autocarpro.in/news/endurance-technologies-approves-rs-24210-crore-capex-for-chennai-brake-plant-136435",
-            "summary": "Endurance Technologies has approved capital expenditure of Rs 242.10 crore for a greenfield manufacturing facility to produce two-wheeler braking system assemblies and brake discs in the Kancheepuram district near Chennai, Tamil Nadu, according toa regulatory filing to the stock exchanges. The filing follows an earlier disclosure dated September 12, 2025, and covers the acquisition of an approximately 9-acre land...",
-            "source": "Autocar Professional Components",
-            "published_at": "2026-12-07T15:17:49+00:00",
-            "published_display": "07 Dec 2026",
+            "title": "Hyundai Genesis G90 Facelift Debuts \u2013 More Luxury, Size, Features",
+            "url": "https://www.rushlane.com/hyundai-genesis-g90-facelift-debuts-more-luxury-size-features-12563242.html",
+            "summary": "While the exterior and interior of Genesis G90 facelift have been revealed, the powertrain options will be confirmed at a later date The post Hyundai Genesis G90 Facelift Debuts \u2013 More Luxury, Size, Features appeared first on RushLane .",
+            "source": "RushLane",
+            "published_at": "2026-12-11T04:13:46+00:00",
+            "published_display": "11 Dec 2026",
             "importance_score": 9,
             "segment_tags": [
-              "Two-Wheelers"
+              "Components",
+              "Luxury"
+            ],
+            "signal_tags": [
+              "Product / Launch",
+              "Supply Chain / Components"
+            ]
+          },
+          {
+            "title": "Endurance Technologies to Expand Front Fork Capacity at Kolar Plant",
+            "url": "https://www.autocarpro.in/news/endurance-technologies-to-expand-front-fork-capacity-at-kolar-plant-136501",
+            "summary": "Endurance Technologies has approved a capacity expansion for suspension components at its manufacturing facility in Kolar, Karnataka, according to a regulatory filing to the stock exchanges. The expansion involves adding 5.0 lakh sets per month of front fork assemblies at an investment of Rs 43 crore, which will be funded through internal accruals.",
+            "source": "Autocar Professional Components",
+            "published_at": "2026-12-10T14:08:14+00:00",
+            "published_display": "10 Dec 2026",
+            "importance_score": 9,
+            "segment_tags": [
+              "Components"
             ],
             "signal_tags": [
               "Capacity / Capex",
               "Policy / Regulation",
-              "Filing / Disclosure",
-              "Funding / M&A",
               "Supply Chain / Components"
             ]
           },
@@ -247918,6 +247980,24 @@
             ]
           },
           {
+            "title": "Minda Corp Clears Rs 97 Crore for Two New Component Plants",
+            "url": "https://www.autocarpro.in/news/minda-corp-clears-rs-97-crore-for-two-new-component-plants-136495",
+            "summary": "Minda Corporation Limited's board of directors approved two new manufacturing facilities and an additional joint venture investment during a meeting on Thursday, according to a regulatory filing to the stock exchanges. The approvals cover a wiring harness plant in Pithampur, Madhya Pradesh, a connecting systems facility in Greater Noida, Uttar Pradesh, and further equity funding in Spark Minda Toyodenso India.",
+            "source": "Autocar Professional Components",
+            "published_at": "2026-12-10T12:13:41+00:00",
+            "published_display": "10 Dec 2026",
+            "importance_score": 8,
+            "segment_tags": [
+              "Components"
+            ],
+            "signal_tags": [
+              "Capacity / Capex",
+              "Policy / Regulation",
+              "Funding / M&A",
+              "Supply Chain / Components"
+            ]
+          },
+          {
             "title": "What Battery Voltage Reveals After Charging Stops",
             "url": "https://evreporter.com/what-battery-voltage-reveals-after-charging-stops",
             "summary": "The post What Battery Voltage Reveals After Charging Stops appeared first at EVreporter on EVreporter . Stefan Louis helped establish lithium-ion battery pack manufacturing in India through Nexcharge and went on to work on domestic cell The post What Battery Voltage Reveals After Charging Stops appeared first at EVreporter on EVreporter .",
@@ -247933,40 +248013,6 @@
               "Supply Chain / Components",
               "Input Costs / Commodities"
             ]
-          },
-          {
-            "title": "LG Electronics India Enters Automotive Telematics, Targets 2028 Output",
-            "url": "https://www.autocarpro.in/news/lg-electronics-india-enters-automotive-telematics-targets-2028-output-136416",
-            "summary": "LG Electronics India has announced its entry into the automotive Vehicle Solutions business, laying out operational and commercial plans for the venture, starting with telematics control units (TCUs) to be produced at a dedicated facility within its Sri City plant in Andhra Pradesh ahead of commercial sales in 2028. While the company first flagged the entry alongside its Q2 FY27 results on November 5, 2026, the la...",
-            "source": "Autocar Professional Components",
-            "published_at": "2026-12-07T10:43:42+00:00",
-            "published_display": "07 Dec 2026",
-            "importance_score": 8,
-            "segment_tags": [
-              "Components"
-            ],
-            "signal_tags": [
-              "Capacity / Capex",
-              "Filing / Disclosure",
-              "Supply Chain / Components"
-            ]
-          },
-          {
-            "title": "JSW Motors Launches Combat Plug-in Hybrid Electric SUV in India, Prices Start at \u20b940.99 Lakh",
-            "url": "https://evreporter.com/jsw-motors-launches-combat-plug-in-hybrid-electric-suv-in-india-prices-start-at-%e2%82%b940-99-lakh",
-            "summary": "The post JSW Motors Launches Combat Plug-in Hybrid Electric SUV in India, Prices Start at \u20b940.99 Lakh appeared first at EVreporter on EVreporter . JSW Motors, part of the JSW Group, has entered the Indian passenger vehicle market with the launch of its first The post JSW Motors Launches Combat Plug-in Hybrid Electric SUV in India, Prices Start at \u20b940.99 Lakh appeared first at EVreporter on EVreporter .",
-            "source": "EVReporter",
-            "published_at": "2026-12-04T05:33:27+00:00",
-            "published_display": "04 Dec 2026",
-            "importance_score": 8,
-            "segment_tags": [
-              "Passenger Vehicles",
-              "EV"
-            ],
-            "signal_tags": [
-              "Product / Launch",
-              "Supply Chain / Components"
-            ]
           }
         ]
       },
@@ -247975,18 +248021,34 @@
         "label": "Policy / Regulation",
         "items": [
           {
-            "title": "Talbros Automotive Incorporates Subsidiary to Manufacture Auto Components",
-            "url": "https://www.autocarpro.in/news/talbros-automotive-incorporates-subsidiary-to-manufacture-auto-components-136418",
-            "summary": "Talbros Automotive Components announced that it has incorporated a wholly owned subsidiary, Talbros Enterprises Private Limited, in India for the manufacturing of auto components, according to a regulatory filing to the stock exchanges. The company received the Certificate of Incorporation from the Central Registration Centre, Registrar of Companies, on Monday.",
+            "title": "OBSC Perfection Secures Rs 5.2 Crore Order From US-Based Manufacturer",
+            "url": "https://www.autocarpro.in/news/obsc-perfection-secures-rs-52-crore-order-from-us-based-manufacturer-136513",
+            "summary": "OBSC Perfection Limited has secured an order worth Rs 5.2 crore from a US-based industrial equipment manufacturer for the manufacturing and supply of machined power tool parts. The order marks the company's first contract from a US-based customer, according to a regulatory filing dated December 11, 2026.",
             "source": "Autocar Professional Components",
-            "published_at": "2026-12-07T10:56:53+00:00",
-            "published_display": "07 Dec 2026",
-            "importance_score": 7,
+            "published_at": "2026-12-11T05:39:55+00:00",
+            "published_display": "11 Dec 2026",
+            "importance_score": 6,
             "segment_tags": [
-              "Components"
+              "General"
             ],
             "signal_tags": [
               "Capacity / Capex",
+              "Policy / Regulation",
+              "Supply Chain / Components"
+            ]
+          },
+          {
+            "title": "JBM Auto Sets Up New Subsidiary for Skill Development Activities",
+            "url": "https://www.autocarpro.in/news/jbm-auto-sets-up-new-subsidiary-for-skill-development-activities-136489",
+            "summary": "JBM Auto Limited has incorporated a new step-down subsidiary, JBM Electric Vehicles Skills and Technology Private Limited (JBM EVSTPL), through its wholly owned subsidiary JBM Electric Vehicles Private Limited (JBM EV). The new entity was incorporated on December 9, 2026, with JBM Auto receiving the Certificate of Incorporation on December 10, 2026, according to a regulatory filing with the stock exchanges.",
+            "source": "Autocar Professional Components",
+            "published_at": "2026-12-10T06:30:26+00:00",
+            "published_display": "10 Dec 2026",
+            "importance_score": 6,
+            "segment_tags": [
+              "EV"
+            ],
+            "signal_tags": [
               "Policy / Regulation",
               "Supply Chain / Components"
             ]
@@ -248005,37 +248067,6 @@
             "signal_tags": [
               "Policy / Regulation",
               "Funding / M&A",
-              "Supply Chain / Components"
-            ]
-          },
-          {
-            "title": "Maruti Arena Dec 2026 Discounts Up to Rs. 1.90 L \u2013 Swift, Dzire, Brezza, Victoris",
-            "url": "https://www.rushlane.com/maruti-arena-dec-2026-discounts-up-to-rs-1-90-l-swift-dzire-brezza-victoris-12563031.html",
-            "summary": "Biggest benefits are on Victoris Strong Hybrid, while Wagon R, Alto K10, Celerio, Swift, Eeco and S-Presso are also a part of the scheme The post Maruti Arena Dec 2026 Discounts Up to Rs. 1.90 L \u2013 Swift, Dzire, Brezza, Victoris appeared first on RushLane .",
-            "source": "RushLane",
-            "published_at": "2026-12-10T05:06:43+00:00",
-            "published_display": "10 Dec 2026",
-            "importance_score": 5,
-            "segment_tags": [
-              "General"
-            ],
-            "signal_tags": [
-              "Policy / Regulation"
-            ]
-          },
-          {
-            "title": "Sterling Tools Gets ICRA AA- And A1+ Ratings on Rs 291.19 Crore Limits",
-            "url": "https://www.autocarpro.in/news/sterling-tools-gets-icra-aa-and-a1-ratings-on-rs-29119-crore-limits-136425",
-            "summary": "Sterling Tools has disclosed credit rating actions from ICRA covering Rs 291.19 crore in bank facilities and limits, according to regulatory filling to the stock exchanges. The rating committee actions followed a rating assigned on December 1, 2026, and were communicated via an ICRA letter dated December 7, 2026.",
-            "source": "Autocar Professional Components",
-            "published_at": "2026-12-07T12:06:36+00:00",
-            "published_display": "07 Dec 2026",
-            "importance_score": 5,
-            "segment_tags": [
-              "General"
-            ],
-            "signal_tags": [
-              "Policy / Regulation",
               "Supply Chain / Components"
             ]
           },
@@ -248076,7 +248107,7 @@
         "Autocar Professional EV"
       ],
       "duplicates_removed": 0,
-      "unmapped_articles": 46,
+      "unmapped_articles": 43,
       "filtered_low_signal": 0,
       "kept_articles": 67
     }
@@ -248128,7 +248159,7 @@
   },
   "ev_oem_tracker": {
     "schema_version": 1,
-    "as_of_date": "2026-12-10",
+    "as_of_date": "2026-12-11",
     "source_note": "Per-segment monthly EV OEM leaderboards scraped from named trade-press articles. Refreshed by scripts/refresh_ev_oem_tracker.py on each CI tick; segments that fail to parse fall back to the last successful scrape so the dashboard never renders empty.",
     "datasets": [
       {
