@@ -14,7 +14,6 @@
 const SCENARIO_PAGES = new Set(["costs", "forecast"]);
 const LIVE_REFRESH_PAGES = new Set(["bromine", "salt", "trade", "price-history"]);
 const LOCAL_REFRESH_HOST_RE = /^(localhost|127\.0\.0\.1|0\.0\.0\.0|10\.\d+\.\d+\.\d+|192\.168\.\d+\.\d+|172\.(1[6-9]|2\d|3[0-1])\.\d+\.\d+)$/;
-const FIRECRAWL_API_KEY = window.__FIRECRAWL_API_KEY__ || "fc-203d41c5b1984cdabee2a7564572efea";
 
 const state = { d: null, page: "overview", scenario: "base", selectedEventId: null, selectedMixPeriod: null, overrides: resetOverrides(), priceInputs: null, charts: new Map(), pending: [], sources: new Map(), refreshingLive: false };
 const dom = {
@@ -668,19 +667,14 @@ async function fetchMirrorText(url) {
   return response.text();
 }
 
+// Firecrawl needs an API key, and a key must never ship in browser code. The
+// live market refresh therefore runs server-side only: serve_local.py's
+// POST /api/refresh-event re-runs scripts/build_dashboard.py --refresh-live,
+// which reads FIRECRAWL_API_KEY from the environment. When that endpoint is
+// not available this browser fallback stops here and the page keeps the last
+// built data.
 async function fetchFirecrawlMarkdown(url, kind) {
-  const response = await fetch("https://api.firecrawl.dev/v1/scrape", {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${FIRECRAWL_API_KEY}`,
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({ url, formats: kind === "equity" ? ["markdown"] : ["markdown", "html"] }),
-  });
-  if (!response.ok) throw new Error(`Firecrawl refresh failed with ${response.status}.`);
-  const payload = await response.json();
-  const data = payload?.data || {};
-  return [data.markdown, data.html].filter(Boolean).join("\n");
+  throw new Error("live market data refreshes only through the local dashboard server (python serve_local.py with FIRECRAWL_API_KEY set). Showing the last built data.");
 }
 
 function parseSunSirsRows(text, commodityLabel) {

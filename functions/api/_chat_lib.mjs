@@ -286,6 +286,7 @@ export function buildContext(data, options = {}) {
 export function normalizeWebResults(payload, cap = 6) {
   const rows = [];
   const arr =
+    (payload && payload.data && Array.isArray(payload.data.web) && payload.data.web) ||
     (payload && Array.isArray(payload.data) && payload.data) ||
     (payload && Array.isArray(payload.results) && payload.results) ||
     (Array.isArray(payload) ? payload : []);
