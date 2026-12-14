@@ -57,7 +57,7 @@ SALT_LIVE_URL = "https://www.sunsirs.com/uk/prodetail-1520.html"
 INVESTING_BRENT_URL = "https://www.investing.com/commodities/brent-oil-historical-data"
 INVESTING_ARCHEAN_URL = "https://www.investing.com/equities/archean-chemical-industries-historical-data"
 INVESTING_AU_COMMODITIES_NEWS_URL = "https://au.investing.com/news/commodities-news"
-FIRECRAWL_API_KEY = os.getenv("FIRECRAWL_API_KEY", "fc-203d41c5b1984cdabee2a7564572efea")
+FIRECRAWL_API_KEY = os.getenv("FIRECRAWL_API_KEY", "")
 BROMINE_MANUAL_SUPPLEMENT = [
     ("2026-04-02", 938458),
     ("2026-04-03", 936721),
@@ -701,12 +701,12 @@ def fetch_latest_sunsirs_row(url: str, commodity_label: str) -> dict[str, Any] |
 
     try:
         response = session.post(
-            "https://api.firecrawl.dev/v1/scrape",
+            "https://api.firecrawl.dev/v2/scrape",
             headers={
                 "Authorization": f"Bearer {FIRECRAWL_API_KEY}",
                 "Content-Type": "application/json",
             },
-            json={"url": url, "formats": ["markdown", "html"]},
+            json={"url": url, "formats": ["markdown", "html"], "maxAge": 0},
             timeout=30,
         )
         response.raise_for_status()
@@ -838,12 +838,12 @@ def fetch_investing_history(url: str, kind: str) -> tuple[list[dict[str, Any]], 
     for _ in range(2):
         try:
             response = session.post(
-                "https://api.firecrawl.dev/v1/scrape",
+                "https://api.firecrawl.dev/v2/scrape",
                 headers={
                     "Authorization": f"Bearer {FIRECRAWL_API_KEY}",
                     "Content-Type": "application/json",
                 },
-                json={"url": url, "formats": firecrawl_formats},
+                json={"url": url, "formats": firecrawl_formats, "maxAge": 0},
                 timeout=45,
             )
             response.raise_for_status()
@@ -873,12 +873,12 @@ def fetch_au_investing_war_headlines(limit: int = 4) -> tuple[list[dict[str, Any
     session = requests.Session()
     try:
         response = session.post(
-            "https://api.firecrawl.dev/v1/scrape",
+            "https://api.firecrawl.dev/v2/scrape",
             headers={
                 "Authorization": f"Bearer {FIRECRAWL_API_KEY}",
                 "Content-Type": "application/json",
             },
-            json={"url": INVESTING_AU_COMMODITIES_NEWS_URL, "formats": ["markdown"]},
+            json={"url": INVESTING_AU_COMMODITIES_NEWS_URL, "formats": ["markdown"], "maxAge": 0},
             timeout=45,
         )
         response.raise_for_status()

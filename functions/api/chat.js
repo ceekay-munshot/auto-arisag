@@ -77,7 +77,7 @@ async function webSearch(env, query) {
   const key = env && env.FIRECRAWL_API_KEY;
   if (!key || !query) return [];
   try {
-    const resp = await fetch("https://api.firecrawl.dev/v1/search", {
+    const resp = await fetch("https://api.firecrawl.dev/v2/search", {
       method: "POST",
       headers: {
         Authorization: `Bearer ${key}`,
