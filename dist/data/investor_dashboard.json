@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:33:49.114861+00:00",
+  "generated_at": "2026-12-18T09:16:35.611217+00:00",
   "as_of_date": "2026-12-07",
   "title": "India Auto Demand Monitor",
   "subtitle": "Official-first dashboard for listed Indian auto and auto-component investors.",
@@ -50311,7 +50311,7 @@
         "default_company": "Tata Motors",
         "source_meta": {
           "name": "World Bank Commodity Markets \u2014 Pink Sheet (Monthly Prices)",
-          "latest_release_date": "2026-12-17",
+          "latest_release_date": "2026-12-18",
           "url": "https://www.worldbank.org/en/research/commodity-markets",
           "note": "Monthly nominal USD commodity prices ingested from the local data/raw_material_pink_sheet.xlsx (World Bank CMO-Historical-Data-Monthly). Aluminum / Copper / Nickel / Lead are LME spot. Iron Ore is the 62% Fe CFR China benchmark. Natural Rubber is TSR20 USD/kg."
         },
@@ -123354,7 +123354,7 @@
   },
   "macro_indicators": {
     "available": true,
-    "as_of_date": "2026-12-17",
+    "as_of_date": "2026-12-18",
     "source_note": "Live updates: USD/INR via Yahoo Finance, fuel prices via Goodreturns. Repo rate manually updated on RBI MPC announcements.",
     "indicators": [
       {
@@ -123470,10 +123470,10 @@
       {
         "id": "usd_inr",
         "label": "USD / INR",
-        "value": 92.28,
+        "value": 92.47,
         "unit": "\u20b9",
-        "delta_value": 0.273,
-        "delta_label": "-0.23% in last week (Yahoo Finance)",
+        "delta_value": 0.3698,
+        "delta_label": "-0.30% in last week (Yahoo Finance)",
         "delta_tone": "positive",
         "context": "INR weakening = imported components (lithium cells, semiconductors, ECUs) get more expensive. Pressure on EV BOM and premium-PV margins.",
         "source_name": "Yahoo Finance \u2014 USDINR=X",
@@ -133881,7 +133881,11 @@
           },
           {
             "date": "2026-12-17",
-            "close": 92.283
+            "close": 92.0952
+          },
+          {
+            "date": "2026-12-18",
+            "close": 92.465
           }
         ]
       }
@@ -133889,21 +133893,19 @@
   },
   "oem_stocks": {
     "available": true,
-    "as_of_date": "2026-12-17",
+    "as_of_date": "2026-12-18",
     "currency": "INR",
     "exchange": "NSE",
     "source_note": "Live closing prices from Yahoo Finance NSE feeds. 1D / 1W / 1M deltas computed from the daily candles (5 / 21 trading-day lookback).",
     "stocks": {
       "Maruti Suzuki": {
         "ticker": "MARUTI",
-        "price": 13600.0,
-        "change_1d_pct": -0.39,
-        "change_1w_pct": 0.74,
-        "change_1m_pct": 8.19,
+        "price": 13527.0,
+        "change_1d_pct": 0.15,
+        "change_1w_pct": -1.62,
+        "change_1m_pct": 7.09,
         "yahoo_url": "https://finance.yahoo.com/quote/MARUTI.NS/",
         "closes_30d": [
-          11869.0,
-          11995.0,
           12652.0,
           12750.0,
           12928.0,
@@ -133931,7 +133933,9 @@
           13750.0,
           13655.0,
           13653.0,
-          13600.0
+          13600.0,
+          13507.0,
+          13527.0
         ],
         "daily_closes": [
           {
@@ -143813,19 +143817,25 @@
           {
             "date": "2026-12-16",
             "close": 13600.0
+          },
+          {
+            "date": "2026-12-17",
+            "close": 13507.0
+          },
+          {
+            "date": "2026-12-18",
+            "close": 13527.0
           }
         ]
       },
       "Mahindra & Mahindra": {
         "ticker": "M&M",
-        "price": 3489.2,
-        "change_1d_pct": -0.97,
-        "change_1w_pct": 3.66,
-        "change_1m_pct": 4.5,
+        "price": 3461.7,
+        "change_1d_pct": -0.88,
+        "change_1w_pct": -0.53,
+        "change_1m_pct": 3.05,
         "yahoo_url": "https://finance.yahoo.com/quote/M&M.NS/",
         "closes_30d": [
-          2908.0,
-          2961.9,
           3127.5,
           3287.2,
           3290.6,
@@ -143853,7 +143863,9 @@
           3480.0,
           3525.0,
           3523.2,
-          3489.2
+          3489.2,
+          3492.4,
+          3461.7
         ],
         "daily_closes": [
           {
@@ -153735,19 +153747,25 @@
           {
             "date": "2026-12-16",
             "close": 3489.2
+          },
+          {
+            "date": "2026-12-17",
+            "close": 3492.4
+          },
+          {
+            "date": "2026-12-18",
+            "close": 3461.7
           }
         ]
       },
       "Hero MotoCorp": {
         "ticker": "HEROMOTOCO",
-        "price": 5273.5,
-        "change_1d_pct": -1.47,
-        "change_1w_pct": -2.97,
-        "change_1m_pct": -1.6,
+        "price": 5296.5,
+        "change_1d_pct": 0.83,
+        "change_1w_pct": -3.74,
+        "change_1m_pct": 0.83,
         "yahoo_url": "https://finance.yahoo.com/quote/HEROMOTOCO.NS/",
         "closes_30d": [
-          5300.0,
-          5399.5,
           5514.0,
           5513.0,
           5410.5,
@@ -153775,7 +153793,9 @@
           5502.5,
           5257.5,
           5352.0,
-          5273.5
+          5273.5,
+          5253.0,
+          5296.5
         ],
         "daily_closes": [
           {
@@ -163657,19 +163677,25 @@
           {
             "date": "2026-12-16",
             "close": 5273.5
+          },
+          {
+            "date": "2026-12-17",
+            "close": 5253.0
+          },
+          {
+            "date": "2026-12-18",
+            "close": 5296.5
           }
         ]
       },
       "TVS Motor": {
         "ticker": "TVSMOTOR",
-        "price": 4340.0,
-        "change_1d_pct": -3.02,
-        "change_1w_pct": -1.46,
-        "change_1m_pct": -2.54,
+        "price": 4324.5,
+        "change_1d_pct": -0.47,
+        "change_1w_pct": -3.47,
+        "change_1m_pct": -1.02,
         "yahoo_url": "https://finance.yahoo.com/quote/TVSMOTOR.NS/",
         "closes_30d": [
-          4303.2,
-          4331.2,
           4450.0,
           4491.7,
           4505.9,
@@ -163697,7 +163723,9 @@
           4480.0,
           4390.0,
           4475.2,
-          4340.0
+          4340.0,
+          4345.0,
+          4324.5
         ],
         "daily_closes": [
           {
@@ -173579,19 +173607,25 @@
           {
             "date": "2026-12-16",
             "close": 4340.0
+          },
+          {
+            "date": "2026-12-17",
+            "close": 4345.0
+          },
+          {
+            "date": "2026-12-18",
+            "close": 4324.5
           }
         ]
       },
       "Bajaj Auto": {
         "ticker": "BAJAJ-AUTO",
-        "price": 10480.0,
-        "change_1d_pct": -2.63,
-        "change_1w_pct": 1.71,
-        "change_1m_pct": -2.37,
+        "price": 10393.0,
+        "change_1d_pct": 0.8,
+        "change_1w_pct": -0.55,
+        "change_1m_pct": -1.67,
         "yahoo_url": "https://finance.yahoo.com/quote/BAJAJ-AUTO.NS/",
         "closes_30d": [
-          10540.0,
-          10608.0,
           10758.0,
           10900.0,
           10979.0,
@@ -173619,7 +173653,9 @@
           10450.0,
           10633.0,
           10763.0,
-          10480.0
+          10480.0,
+          10311.0,
+          10393.0
         ],
         "daily_closes": [
           {
@@ -183501,19 +183537,25 @@
           {
             "date": "2026-12-16",
             "close": 10480.0
+          },
+          {
+            "date": "2026-12-17",
+            "close": 10311.0
+          },
+          {
+            "date": "2026-12-18",
+            "close": 10393.0
           }
         ]
       },
       "Hyundai Motor India": {
         "ticker": "HYUNDAI",
-        "price": 1931.0,
-        "change_1d_pct": -1.89,
-        "change_1w_pct": -0.58,
-        "change_1m_pct": -7.34,
+        "price": 1878.5,
+        "change_1d_pct": -1.13,
+        "change_1w_pct": -3.27,
+        "change_1m_pct": -10.44,
         "yahoo_url": "https://finance.yahoo.com/quote/HYUNDAI.NS/",
         "closes_30d": [
-          2030.0,
-          2063.0,
           2121.0,
           2130.0,
           2110.0,
@@ -183541,7 +183583,9 @@
           1942.0,
           1964.2,
           1968.2,
-          1931.0
+          1931.0,
+          1900.0,
+          1878.5
         ],
         "daily_closes": [
           {
@@ -185675,19 +185719,25 @@
           {
             "date": "2026-12-16",
             "close": 1931.0
+          },
+          {
+            "date": "2026-12-17",
+            "close": 1900.0
+          },
+          {
+            "date": "2026-12-18",
+            "close": 1878.5
           }
         ]
       },
       "Eicher Motors": {
         "ticker": "EICHERMOT",
-        "price": 8430.0,
-        "change_1d_pct": -0.35,
-        "change_1w_pct": 2.44,
-        "change_1m_pct": 10.94,
+        "price": 8441.0,
+        "change_1d_pct": 1.02,
+        "change_1w_pct": 1.69,
+        "change_1m_pct": 9.62,
         "yahoo_url": "https://finance.yahoo.com/quote/EICHERMOT.NS/",
         "closes_30d": [
-          7440.0,
-          7420.0,
           7713.0,
           7669.5,
           7629.0,
@@ -185715,7 +185765,9 @@
           8301.0,
           8328.0,
           8460.0,
-          8430.0
+          8430.0,
+          8356.0,
+          8441.0
         ],
         "daily_closes": [
           {
@@ -195597,20 +195649,26 @@
           {
             "date": "2026-12-16",
             "close": 8430.0
+          },
+          {
+            "date": "2026-12-17",
+            "close": 8356.0
+          },
+          {
+            "date": "2026-12-18",
+            "close": 8441.0
           }
         ]
       },
       "Tata Motors": {
         "ticker": "TMPV",
-        "price": 257.45,
-        "change_1d_pct": -1.59,
-        "change_1w_pct": -1.27,
-        "change_1m_pct": -1.89,
+        "price": 254.9,
+        "change_1d_pct": 0.35,
+        "change_1w_pct": -4.41,
+        "change_1m_pct": 0.93,
         "yahoo_url": "https://finance.yahoo.com/quote/TMPV.NS/",
         "note": "Renamed from TATAMOTORS to TMPV after the Oct 2025 demerger (passenger vehicles + JLR + EV).",
         "closes_30d": [
-          276.7,
-          278.5,
           293.7,
           292.0,
           295.0,
@@ -195638,7 +195696,9 @@
           266.65,
           262.8,
           261.6,
-          257.45
+          257.45,
+          254.0,
+          254.9
         ],
         "daily_closes": [
           {
@@ -205520,20 +205580,26 @@
           {
             "date": "2026-12-16",
             "close": 257.45
+          },
+          {
+            "date": "2026-12-17",
+            "close": 254.0
+          },
+          {
+            "date": "2026-12-18",
+            "close": 254.9
           }
         ]
       },
       "Tata Motors CV": {
         "ticker": "TMCV",
-        "price": 413.8,
-        "change_1d_pct": 0.85,
-        "change_1w_pct": -1.85,
-        "change_1m_pct": -3.37,
+        "price": 423.45,
+        "change_1d_pct": 0.91,
+        "change_1w_pct": -0.69,
+        "change_1m_pct": -4.59,
         "yahoo_url": "https://finance.yahoo.com/quote/TMCV.NS/",
         "note": "Tata Motors Commercial Vehicles \u2014 listed Nov 2025 as a separate entity post-demerger.",
         "closes_30d": [
-          404.2,
-          402.8,
           429.05,
           425.5,
           436.65,
@@ -205561,7 +205627,9 @@
           426.4,
           413.0,
           410.3,
-          413.8
+          413.8,
+          419.65,
+          423.45
         ],
         "daily_closes": [
           {
@@ -206647,19 +206715,25 @@
           {
             "date": "2026-12-16",
             "close": 413.8
+          },
+          {
+            "date": "2026-12-17",
+            "close": 419.65
+          },
+          {
+            "date": "2026-12-18",
+            "close": 423.45
           }
         ]
       },
       "Ashok Leyland": {
         "ticker": "ASHOKLEY",
-        "price": 149.35,
-        "change_1d_pct": -1.62,
-        "change_1w_pct": -0.38,
-        "change_1m_pct": -10.83,
+        "price": 147.46,
+        "change_1d_pct": -0.15,
+        "change_1w_pct": -3.18,
+        "change_1m_pct": -9.23,
         "yahoo_url": "https://finance.yahoo.com/quote/ASHOKLEY.NS/",
         "closes_30d": [
-          152.74,
-          154.03,
           170.21,
           172.09,
           174.86,
@@ -206687,7 +206761,9 @@
           152.3,
           150.93,
           151.81,
-          149.35
+          149.35,
+          147.68,
+          147.46
         ],
         "daily_closes": [
           {
@@ -216569,19 +216645,25 @@
           {
             "date": "2026-12-16",
             "close": 149.35
+          },
+          {
+            "date": "2026-12-17",
+            "close": 147.68
+          },
+          {
+            "date": "2026-12-18",
+            "close": 147.46
           }
         ]
       },
       "Escorts Kubota": {
         "ticker": "ESCORTS",
-        "price": 2470.0,
-        "change_1d_pct": -0.02,
-        "change_1w_pct": -3.66,
-        "change_1m_pct": 2.75,
+        "price": 2409.0,
+        "change_1d_pct": -1.47,
+        "change_1w_pct": -6.41,
+        "change_1m_pct": 0.35,
         "yahoo_url": "https://finance.yahoo.com/quote/ESCORTS.NS/",
         "closes_30d": [
-          2439.7,
-          2468.5,
           2459.9,
           2443.4,
           2433.3,
@@ -216609,7 +216691,9 @@
           2574.0,
           2516.4,
           2470.4,
-          2470.0
+          2470.0,
+          2445.0,
+          2409.0
         ],
         "daily_closes": [
           {
@@ -226491,19 +226575,25 @@
           {
             "date": "2026-12-16",
             "close": 2470.0
+          },
+          {
+            "date": "2026-12-17",
+            "close": 2445.0
+          },
+          {
+            "date": "2026-12-18",
+            "close": 2409.0
           }
         ]
       },
       "Action Construction Equipment": {
         "ticker": "ACE",
-        "price": 1321.8,
-        "change_1d_pct": -0.56,
-        "change_1w_pct": -0.78,
-        "change_1m_pct": 12.37,
+        "price": 1380.1,
+        "change_1d_pct": 2.79,
+        "change_1w_pct": 3.83,
+        "change_1m_pct": 16.05,
         "yahoo_url": "https://finance.yahoo.com/quote/ACE.NS/",
         "closes_30d": [
-          1050.55,
-          1104.75,
           1127.65,
           1167.7,
           1166.65,
@@ -226531,7 +226621,9 @@
           1329.2,
           1336.4,
           1329.2,
-          1321.8
+          1321.8,
+          1342.6,
+          1380.1
         ],
         "daily_closes": [
           {
@@ -236413,19 +236505,25 @@
           {
             "date": "2026-12-16",
             "close": 1321.8
+          },
+          {
+            "date": "2026-12-17",
+            "close": 1342.6
+          },
+          {
+            "date": "2026-12-18",
+            "close": 1380.1
           }
         ]
       },
       "Atul Auto": {
         "ticker": "ATULAUTO",
-        "price": 378.95,
-        "change_1d_pct": -1.84,
-        "change_1w_pct": -1.94,
-        "change_1m_pct": -3.77,
+        "price": 361.8,
+        "change_1d_pct": -3.11,
+        "change_1w_pct": -6.9,
+        "change_1m_pct": -7.61,
         "yahoo_url": "https://finance.yahoo.com/quote/ATULAUTO.NS/",
         "closes_30d": [
-          386.5,
-          390.5,
           400.9,
           399.4,
           399.95,
@@ -236453,7 +236551,9 @@
           388.6,
           384.25,
           386.05,
-          378.95
+          378.95,
+          373.4,
+          361.8
         ],
         "daily_closes": [
           {
@@ -246335,6 +246435,14 @@
           {
             "date": "2026-12-16",
             "close": 378.95
+          },
+          {
+            "date": "2026-12-17",
+            "close": 373.4
+          },
+          {
+            "date": "2026-12-18",
+            "close": 361.8
           }
         ]
       }
@@ -246342,7 +246450,7 @@
   },
   "earnings_calendar": {
     "available": true,
-    "as_of_date": "2026-12-17",
+    "as_of_date": "2026-12-18",
     "source_note": "Auto-extended by the NSE corporate-filings scraper (scripts/refresh_earnings_calendar.py). Hand-seeded fallbacks remain when NSE is unreachable.",
     "next_14_days": [],
     "upcoming_all": [],
@@ -247508,29 +247616,29 @@
   ],
   "news": {
     "available": true,
-    "generated_at": "2026-12-17T19:33:01.621888+00:00",
+    "generated_at": "2026-12-18T09:15:56.560234+00:00",
     "window_days": 45,
     "group_count": 6,
-    "item_count": 27,
+    "item_count": 28,
     "groups": [
       {
         "id": "pv",
         "label": "Passenger Vehicles",
         "items": [
           {
-            "title": "UNO Minda Launches Car Floor Mats Priced From Rs 5,700 to Rs 10,550",
-            "url": "https://www.autocarpro.in/news/uno-minda-launches-car-floor-mats-priced-from-rs-5700-to-rs-10550-136577",
-            "summary": "Auto components maker UNO Minda has launched a range of car floor mats for passenger vehicles, the company said on 14 December 2026. The mats are made of thermoplastic polyurethane (TPU) and will be sold through offline automotive retailers and online platforms.",
+            "title": "US, EU, Canada FTAs Offer Auto Component Gains and Premium Car Access: Crisil",
+            "url": "https://www.autocarpro.in/news/us-eu-canada-ftas-offer-auto-component-gains-and-premium-car-access-crisil-136648",
+            "summary": "India's trade engagements with the United States, the European Union and Canada are at different stages and carry distinct implications for Indian manufacturing, including auto components and imported automobiles, according to a report by Crisil Intelligence. Together, the three markets account for about 44% of global merchandise imports and about 38% of India's merchandise exports, while India's share in their im...",
             "source": "Autocar Professional Components",
-            "published_at": "2026-12-15T08:11:34+00:00",
-            "published_display": "15 Dec 2026",
+            "published_at": "2026-12-17T10:23:21+00:00",
+            "published_display": "17 Dec 2026",
             "importance_score": 7,
             "segment_tags": [
               "Passenger Vehicles",
               "Components"
             ],
             "signal_tags": [
-              "Product / Launch",
+              "Capacity / Capex",
               "Supply Chain / Components"
             ]
           },
@@ -247552,23 +247660,6 @@
             ]
           },
           {
-            "title": "New Hyundai Bayon midsize SUV sells 3,449 units in first month",
-            "url": "https://www.autocarpro.in/analysis-sales/new-hyundai-bayon-midsize-suv-sells-3449-units-in-first-month-135958",
-            "summary": "Hyundai Motor India\u2019s recently launched Bayon midsize SUV opened its domestic market sales account with factory dispatches (wholesales) of 3,449 units in October. In the process, the newest Hyundai SUV in town contributed 5% to the company\u2019s highest-ever passenger vehicle wholesales of 62,799 units, up 17% YoY, and 8% to dispatches of 43,689 utility vehicles, up 16% YoY.",
-            "source": "Autocar Professional Sales",
-            "published_at": "2026-11-17T03:51:22+00:00",
-            "published_display": "17 Nov 2026",
-            "importance_score": 7,
-            "segment_tags": [
-              "Passenger Vehicles"
-            ],
-            "signal_tags": [
-              "Capacity / Capex",
-              "Product / Launch",
-              "Monthly Sales / Demand"
-            ]
-          },
-          {
             "title": "Honda Cars Price Hike In January 2027",
             "url": "https://www.rushlane.com/honda-cars-price-hike-india-2027-12563588.html",
             "summary": "Honda Cars India is expected to increase car prices from January 1, 2027. Rising commodity prices, raw material expenses, supply-chain costs and operational expenditure are among the factors behind the proposed revision. Model-wise price changes are yet to be announced. The post Honda Cars Price Hike In January 2027 appeared first on RushLane .",
@@ -247584,18 +247675,36 @@
             ]
           },
           {
-            "title": "New Maruti Y43 SUV Spied Before Launch In 2027 \u2013 Tata Punch Rival",
-            "url": "https://www.rushlane.com/new-maruti-y43-suv-spied-before-launch-in-2027-tata-punch-rival-12563563.html",
-            "summary": "New spy shots show projector headlamps, 16-inch alloys and a camera beneath the wing mirror of Maruti\u2019s upcoming entry-level SUV. The post New Maruti Y43 SUV Spied Before Launch In 2027 \u2013 Tata Punch Rival appeared first on RushLane .",
-            "source": "RushLane",
-            "published_at": "2026-12-16T15:32:21+00:00",
-            "published_display": "16 Dec 2026",
+            "title": "From Scooter to Small Car: Can India Write the Standard for Frugal Software-Defined Vehicles?",
+            "url": "https://evreporter.com/from-scooter-to-small-car-can-india-write-the-standard-for-frugal-software-defined-vehicles",
+            "summary": "The post From Scooter to Small Car: Can India Write the Standard for Frugal Software-Defined Vehicles? appeared first at EVreporter on EVreporter .",
+            "source": "EVReporter",
+            "published_at": "2026-12-04T12:01:10+00:00",
+            "published_display": "04 Dec 2026",
+            "importance_score": 6,
+            "segment_tags": [
+              "Passenger Vehicles",
+              "Two-Wheelers"
+            ],
+            "signal_tags": [
+              "Supply Chain / Components"
+            ]
+          },
+          {
+            "title": "New Hyundai Bayon midsize SUV sells 3,449 units in first month",
+            "url": "https://www.autocarpro.in/analysis-sales/new-hyundai-bayon-midsize-suv-sells-3449-units-in-first-month-135958",
+            "summary": "Hyundai Motor India\u2019s recently launched Bayon midsize SUV opened its domestic market sales account with factory dispatches (wholesales) of 3,449 units in October. In the process, the newest Hyundai SUV in town contributed 5% to the company\u2019s highest-ever passenger vehicle wholesales of 62,799 units, up 17% YoY, and 8% to dispatches of 43,689 utility vehicles, up 16% YoY.",
+            "source": "Autocar Professional Sales",
+            "published_at": "2026-11-17T03:51:22+00:00",
+            "published_display": "17 Nov 2026",
             "importance_score": 6,
             "segment_tags": [
               "Passenger Vehicles"
             ],
             "signal_tags": [
-              "Product / Launch"
+              "Capacity / Capex",
+              "Product / Launch",
+              "Monthly Sales / Demand"
             ]
           }
         ]
@@ -247656,26 +247765,26 @@
             ]
           },
           {
-            "title": "Top 10 Scooters Nov 2026 \u2013 Activa, Jupiter, Access, Chetak, iQube, Ntorq, Burgman",
-            "url": "https://www.rushlane.com/top-10-scooters-nov-2026-activa-jupiter-access-chetak-iqube-ntorq-burgman-12563600.html",
-            "summary": "Domestic scooter sales rose 14.21% in November. Chetak, iQube and Vida accounted for just over half of the volume growth among the top 10 models. The post Top 10 Scooters Nov 2026 \u2013 Activa, Jupiter, Access, Chetak, iQube, Ntorq, Burgman appeared first on RushLane .",
+            "title": "New Bajaj ADV Close To Production \u2013 Spied In Brazil Before Launch",
+            "url": "https://www.rushlane.com/new-bajaj-adv-close-to-production-spied-in-brazil-before-launch-12563606.html",
+            "summary": "According to an earlier communication, the Bajaj ADV bike could be launched in Brazil by the end of this year, likely around Christmas The post New Bajaj ADV Close To Production \u2013 Spied In Brazil Before Launch appeared first on RushLane .",
             "source": "RushLane",
-            "published_at": "2026-12-17T15:17:54+00:00",
-            "published_display": "17 Dec 2026",
+            "published_at": "2026-12-18T04:19:50+00:00",
+            "published_display": "18 Dec 2026",
             "importance_score": 6,
             "segment_tags": [
               "Two-Wheelers"
             ],
             "signal_tags": [
-              "General"
+              "Product / Launch"
             ]
           },
           {
-            "title": "Top 10 Motorcycles Nov 2026 \u2013 Splendor, Shine, Pulsar, Deluxe, Apache, Classic, Unicorn",
-            "url": "https://www.rushlane.com/top-10-motorcycles-nov-2026-splendor-shine-pulsar-deluxe-12563593.html",
-            "summary": "Domestic motorcycle sales fell 9.52% in November, while exports grew 7.69%. Honda Unicorn posted the biggest year-on-year gain among the top 10. The post Top 10 Motorcycles Nov 2026 \u2013 Splendor, Shine, Pulsar, Deluxe, Apache, Classic, Unicorn appeared first on RushLane .",
+            "title": "Top 10 Scooters Nov 2026 \u2013 Activa, Jupiter, Access, Chetak, iQube, Ntorq, Burgman",
+            "url": "https://www.rushlane.com/top-10-scooters-nov-2026-activa-jupiter-access-chetak-iqube-ntorq-burgman-12563600.html",
+            "summary": "Domestic scooter sales rose 14.21% in November. Chetak, iQube and Vida accounted for just over half of the volume growth among the top 10 models. The post Top 10 Scooters Nov 2026 \u2013 Activa, Jupiter, Access, Chetak, iQube, Ntorq, Burgman appeared first on RushLane .",
             "source": "RushLane",
-            "published_at": "2026-12-17T10:35:36+00:00",
+            "published_at": "2026-12-17T15:17:54+00:00",
             "published_display": "17 Dec 2026",
             "importance_score": 6,
             "segment_tags": [
@@ -247829,35 +247938,34 @@
             ]
           },
           {
-            "title": "Top 10 Electric Scooters Nov 2026 \u2013 Chetak, iQube, Vida, Rizta, Orbiter, Magnus, Indie, Konarc",
-            "url": "https://www.rushlane.com/top-10-electric-scooters-nov-2026-chetak-iqube-vida-rizta-orbiter-12563557.html",
-            "summary": "Electric scooters accounted for nearly seven out of every ten additional scooters sold compared with November last year. The post Top 10 Electric Scooters Nov 2026 \u2013 Chetak, iQube, Vida, Rizta, Orbiter, Magnus, Indie, Konarc appeared first on RushLane .",
-            "source": "RushLane",
-            "published_at": "2026-12-16T14:55:31+00:00",
-            "published_display": "16 Dec 2026",
+            "title": "EU Battery Passport 2027: which cell-supplier data an Indian LMT maker has to collect before exporting to the EU",
+            "url": "https://evreporter.com/eu-battery-passport-2027-which-cell-supplier-data-an-indian-lmt-maker-has-to-collect-before-exporting-to-the-eu",
+            "summary": "The post EU Battery Passport 2027: which cell-supplier data an Indian LMT maker has to collect before exporting to the EU appeared first at EVreporter on EVreporter . From 18 February 2027, every battery for light means of transport (LMT) placed on the EU market needs a battery The post EU Battery Passport 2027: which cell-supplier data an Indian LMT maker has to collect before exporting to the EU appeared first a...",
+            "source": "EVReporter",
+            "published_at": "2026-12-14T07:37:22+00:00",
+            "published_display": "14 Dec 2026",
             "importance_score": 7,
             "segment_tags": [
-              "Two-Wheelers",
-              "EV"
+              "EV",
+              "Components"
             ],
             "signal_tags": [
-              "General"
+              "Supply Chain / Components"
             ]
           },
           {
-            "title": "Honda QC3 Electric Scooter Reach Showroom \u2013 Deliveries Soon",
-            "url": "https://www.rushlane.com/honda-qc3-electric-scooter-reach-showroom-deliveries-soon-12563539.html",
-            "summary": "Honda QC3 electric scooter has been reaching showrooms after its launch in the country and deliveries are set to start soon The post Honda QC3 Electric Scooter Reach Showroom \u2013 Deliveries Soon appeared first on RushLane .",
-            "source": "RushLane",
-            "published_at": "2026-12-16T11:57:16+00:00",
-            "published_display": "16 Dec 2026",
+            "title": "Charger Uptime Is the Real Promise | Amara Raja\u2019s Strategy for Supporting the CPOs",
+            "url": "https://evreporter.com/charger-uptime-is-the-real-promise-amara-rajas-strategy-for-cpos",
+            "summary": "The post Charger Uptime Is the Real Promise | Amara Raja\u2019s Strategy for Supporting the CPOs appeared first at EVreporter on EVreporter . India\u2019s EV charging market has moved beyond counting charging points to asking whether those points actually earn money. For charger The post Charger Uptime Is the Real Promise | Amara Raja\u2019s Strategy for Supporting the CPOs appeared first at EVreporter on EVreporter .",
+            "source": "EVReporter",
+            "published_at": "2026-12-11T05:54:28+00:00",
+            "published_display": "11 Dec 2026",
             "importance_score": 7,
             "segment_tags": [
-              "Two-Wheelers",
               "EV"
             ],
             "signal_tags": [
-              "Product / Launch"
+              "Supply Chain / Components"
             ]
           }
         ]
@@ -247935,20 +248043,19 @@
             ]
           },
           {
-            "title": "What Battery Voltage Reveals After Charging Stops",
-            "url": "https://evreporter.com/what-battery-voltage-reveals-after-charging-stops",
-            "summary": "The post What Battery Voltage Reveals After Charging Stops appeared first at EVreporter on EVreporter . Stefan Louis helped establish lithium-ion battery pack manufacturing in India through Nexcharge and went on to work on domestic cell The post What Battery Voltage Reveals After Charging Stops appeared first at EVreporter on EVreporter .",
-            "source": "EVReporter",
-            "published_at": "2026-12-10T06:20:00+00:00",
-            "published_display": "10 Dec 2026",
-            "importance_score": 8,
+            "title": "Maruti Y43 Spied Charging \u2013 Sub 4m Punch EV Rival?",
+            "url": "https://www.rushlane.com/maruti-y43-spied-charging-sub-4m-punch-ev-rival-12563622.html",
+            "summary": "Maruti Suzuki is working on a smaller electric car, to be positioned below eVitara and could be sold via the Arena showroom The post Maruti Y43 Spied Charging \u2013 Sub 4m Punch EV Rival? appeared first on RushLane .",
+            "source": "RushLane",
+            "published_at": "2026-12-18T07:19:32+00:00",
+            "published_display": "18 Dec 2026",
+            "importance_score": 7,
             "segment_tags": [
+              "Passenger Vehicles",
               "EV"
             ],
             "signal_tags": [
-              "Capacity / Capex",
-              "Supply Chain / Components",
-              "Input Costs / Commodities"
+              "Supply Chain / Components"
             ]
           }
         ]
@@ -247957,6 +248064,22 @@
         "id": "policy",
         "label": "Policy / Regulation",
         "items": [
+          {
+            "title": "MoRTH Draft Rules Set Standards for Heavy Vehicle CNG Retrofits",
+            "url": "https://www.autocarpro.in/news/morth-draft-rules-set-standards-for-heavy-vehicle-cng-retrofits-136646",
+            "summary": "The Ministry of Road Transport and Highways (MoRTH) has proposed amendments to the Central Motor Vehicles Rules, 1989, to establish requirements for converting in-use BS VI diesel vehicles with a gross vehicle weight (GVW) of more than 3.5 tonnes to run on compressed natural gas (CNG), Bio-CNG or liquefied natural gas (LNG). The draft notification, G.S.R.",
+            "source": "Autocar Professional Components",
+            "published_at": "2026-12-17T09:49:21+00:00",
+            "published_display": "17 Dec 2026",
+            "importance_score": 5,
+            "segment_tags": [
+              "General"
+            ],
+            "signal_tags": [
+              "Policy / Regulation",
+              "Supply Chain / Components"
+            ]
+          },
           {
             "title": "Autoline Industries Elevates Mayank Sharma to COO as Kailas Thopate Steps Down",
             "url": "https://www.autocarpro.in/news/autoline-industries-elevates-mayank-sharma-to-coo-as-kailas-thopate-steps-down-136621",
@@ -248010,7 +248133,7 @@
         "Autocar Professional EV"
       ],
       "duplicates_removed": 0,
-      "unmapped_articles": 44,
+      "unmapped_articles": 46,
       "filtered_low_signal": 0,
       "kept_articles": 64
     }
@@ -248062,7 +248185,7 @@
   },
   "ev_oem_tracker": {
     "schema_version": 1,
-    "as_of_date": "2026-12-17",
+    "as_of_date": "2026-12-18",
     "source_note": "Per-segment monthly EV OEM leaderboards scraped from named trade-press articles. Refreshed by scripts/refresh_ev_oem_tracker.py on each CI tick; segments that fail to parse fall back to the last successful scrape so the dashboard never renders empty.",
     "datasets": [
       {
