@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:58:07.933235+00:00",
+  "generated_at": "2026-12-20T09:07:33.797618+00:00",
   "as_of_date": "2026-12-07",
   "title": "India Auto Demand Monitor",
   "subtitle": "Official-first dashboard for listed Indian auto and auto-component investors.",
@@ -50311,7 +50311,7 @@
         "default_company": "Tata Motors",
         "source_meta": {
           "name": "World Bank Commodity Markets \u2014 Pink Sheet (Monthly Prices)",
-          "latest_release_date": "2026-12-19",
+          "latest_release_date": "2026-12-20",
           "url": "https://www.worldbank.org/en/research/commodity-markets",
           "note": "Monthly nominal USD commodity prices ingested from the local data/raw_material_pink_sheet.xlsx (World Bank CMO-Historical-Data-Monthly). Aluminum / Copper / Nickel / Lead are LME spot. Iron Ore is the 62% Fe CFR China benchmark. Natural Rubber is TSR20 USD/kg."
         },
@@ -123354,7 +123354,7 @@
   },
   "macro_indicators": {
     "available": true,
-    "as_of_date": "2026-12-19",
+    "as_of_date": "2026-12-20",
     "source_note": "Live updates: USD/INR via Yahoo Finance, fuel prices via Goodreturns. Repo rate manually updated on RBI MPC announcements.",
     "indicators": [
       {
@@ -133888,7 +133888,7 @@
             "close": 92.2951
           },
           {
-            "date": "2026-12-19",
+            "date": "2026-12-20",
             "close": 92.31
           }
         ]
@@ -133897,7 +133897,7 @@
   },
   "oem_stocks": {
     "available": true,
-    "as_of_date": "2026-12-19",
+    "as_of_date": "2026-12-20",
     "currency": "INR",
     "exchange": "NSE",
     "source_note": "Live closing prices from Yahoo Finance NSE feeds. 1D / 1W / 1M deltas computed from the daily candles (5 / 21 trading-day lookback).",
@@ -246454,7 +246454,7 @@
   },
   "earnings_calendar": {
     "available": true,
-    "as_of_date": "2026-12-19",
+    "as_of_date": "2026-12-20",
     "source_note": "Auto-extended by the NSE corporate-filings scraper (scripts/refresh_earnings_calendar.py). Hand-seeded fallbacks remain when NSE is unreachable.",
     "next_14_days": [],
     "upcoming_all": [],
@@ -247620,32 +247620,15 @@
   ],
   "news": {
     "available": true,
-    "generated_at": "2026-12-19T14:57:33.424077+00:00",
+    "generated_at": "2026-12-20T09:06:50.616068+00:00",
     "window_days": 45,
     "group_count": 6,
-    "item_count": 29,
+    "item_count": 30,
     "groups": [
       {
         "id": "pv",
         "label": "Passenger Vehicles",
         "items": [
-          {
-            "title": "US, EU, Canada FTAs Offer Auto Component Gains and Premium Car Access: Crisil",
-            "url": "https://www.autocarpro.in/news/us-eu-canada-ftas-offer-auto-component-gains-and-premium-car-access-crisil-136648",
-            "summary": "India's trade engagements with the United States, the European Union and Canada are at different stages and carry distinct implications for Indian manufacturing, including auto components and imported automobiles, according to a report by Crisil Intelligence. Together, the three markets account for about 44% of global merchandise imports and about 38% of India's merchandise exports, while India's share in their im...",
-            "source": "Autocar Professional Components",
-            "published_at": "2026-12-17T10:23:21+00:00",
-            "published_display": "17 Dec 2026",
-            "importance_score": 7,
-            "segment_tags": [
-              "Passenger Vehicles",
-              "Components"
-            ],
-            "signal_tags": [
-              "Capacity / Capex",
-              "Supply Chain / Components"
-            ]
-          },
           {
             "title": "JSW Motors Launches Combat Plug-in Hybrid Electric SUV in India, Prices Start at \u20b940.99 Lakh",
             "url": "https://evreporter.com/jsw-motors-launches-combat-plug-in-hybrid-electric-suv-in-india-prices-start-at-%e2%82%b940-99-lakh",
@@ -247707,6 +247690,23 @@
             ],
             "signal_tags": [
               "Supply Chain / Components"
+            ]
+          },
+          {
+            "title": "New Hyundai Bayon midsize SUV sells 3,449 units in first month",
+            "url": "https://www.autocarpro.in/analysis-sales/new-hyundai-bayon-midsize-suv-sells-3449-units-in-first-month-135958",
+            "summary": "Hyundai Motor India\u2019s recently launched Bayon midsize SUV opened its domestic market sales account with factory dispatches (wholesales) of 3,449 units in October. In the process, the newest Hyundai SUV in town contributed 5% to the company\u2019s highest-ever passenger vehicle wholesales of 62,799 units, up 17% YoY, and 8% to dispatches of 43,689 utility vehicles, up 16% YoY.",
+            "source": "Autocar Professional Sales",
+            "published_at": "2026-11-17T03:51:22+00:00",
+            "published_display": "17 Nov 2026",
+            "importance_score": 6,
+            "segment_tags": [
+              "Passenger Vehicles"
+            ],
+            "signal_tags": [
+              "Capacity / Capex",
+              "Product / Launch",
+              "Monthly Sales / Demand"
             ]
           }
         ]
@@ -247997,23 +247997,6 @@
             ]
           },
           {
-            "title": "Strong H1 Puts Auto Component Industry on Track to Top 10% FY27 Growth Target",
-            "url": "https://www.autocarpro.in/news/strong-h1-puts-auto-component-industry-on-track-to-top-10-percent-fy27-growth-target-136618",
-            "summary": "India\u2019s automotive component industry is likely to exceed its initial growth forecast of 10% for FY27, supported by strong domestic vehicle demand and capacity expansion across conventional and electric vehicle (EV) programmes, according to the Automotive Component Manufacturers Association of India (ACMA). The industry's turnover rose 24.4% year-on-year to \u20b94,43,097 crore ($46.6 billion) in the first half of FY27...",
-            "source": "Autocar Professional Components",
-            "published_at": "2026-12-16T11:17:29+00:00",
-            "published_display": "16 Dec 2026",
-            "importance_score": 8,
-            "segment_tags": [
-              "EV",
-              "Components"
-            ],
-            "signal_tags": [
-              "Capacity / Capex",
-              "Supply Chain / Components"
-            ]
-          },
-          {
             "title": "Dynolt Raises $5 Million in Pre-Series A Funding Round",
             "url": "https://evreporter.com/dynolt-raises-5-million-in-pre-series-a-funding-round",
             "summary": "The post Dynolt Raises $5 Million in Pre-Series A Funding Round appeared first at EVreporter on EVreporter . Dynolt, a Bengaluru-based power electronics design and manufacturing company, has raised $5 million in a Pre-Series A funding round led The post Dynolt Raises $5 Million in Pre-Series A Funding Round appeared first at EVreporter on EVreporter .",
@@ -248062,6 +248045,23 @@
             "signal_tags": [
               "Supply Chain / Components"
             ]
+          },
+          {
+            "title": "US, EU, Canada FTAs Offer Auto Component Gains and Premium Car Access: Crisil",
+            "url": "https://www.autocarpro.in/news/us-eu-canada-ftas-offer-auto-component-gains-and-premium-car-access-crisil-136648",
+            "summary": "India's trade engagements with the United States, the European Union and Canada are at different stages and carry distinct implications for Indian manufacturing, including auto components and imported automobiles, according to a report by Crisil Intelligence. Together, the three markets account for about 44% of global merchandise imports and about 38% of India's merchandise exports, while India's share in their im...",
+            "source": "Autocar Professional Components",
+            "published_at": "2026-12-17T10:23:21+00:00",
+            "published_display": "17 Dec 2026",
+            "importance_score": 7,
+            "segment_tags": [
+              "Passenger Vehicles",
+              "Components"
+            ],
+            "signal_tags": [
+              "Capacity / Capex",
+              "Supply Chain / Components"
+            ]
           }
         ]
       },
@@ -248083,6 +248083,22 @@
             "signal_tags": [
               "Policy / Regulation",
               "Funding / M&A",
+              "Supply Chain / Components"
+            ]
+          },
+          {
+            "title": "Government, Jindal Naveen Avsar Sign \u20b9320 Crore Agreement for Haryana ITI Cluster",
+            "url": "https://www.autocarpro.in/news/government-jindal-naveen-avsar-sign-rs-320-crore-agreement-for-haryana-iti-cluster-136697",
+            "summary": "The Ministry of Skill Development and Entrepreneurship (MSDE), the Government of Haryana and Jindal Naveen Avsar Limited have signed a Shareholders\u2019 Agreement for the \u20b9320 crore Kurukshetra Industrial Training Institute (ITI) Cluster under the Pradhan Mantri Skilling and Employability Transformation through Upgraded ITIs (PM-SETU) scheme. The agreement was signed at Kaushal Bhawan, New Delhi, on December 18, estab...",
+            "source": "Autocar Professional Components",
+            "published_at": "2026-12-19T16:14:50+00:00",
+            "published_display": "19 Dec 2026",
+            "importance_score": 5,
+            "segment_tags": [
+              "General"
+            ],
+            "signal_tags": [
+              "Policy / Regulation",
               "Supply Chain / Components"
             ]
           },
@@ -248207,7 +248223,7 @@
   },
   "ev_oem_tracker": {
     "schema_version": 1,
-    "as_of_date": "2026-12-19",
+    "as_of_date": "2026-12-20",
     "source_note": "Per-segment monthly EV OEM leaderboards scraped from named trade-press articles. Refreshed by scripts/refresh_ev_oem_tracker.py on each CI tick; segments that fail to parse fall back to the last successful scrape so the dashboard never renders empty.",
     "datasets": [
       {
