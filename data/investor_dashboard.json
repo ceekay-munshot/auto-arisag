@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:57:11.572396+00:00",
+  "generated_at": "2026-12-22T20:46:13.503612+00:00",
   "as_of_date": "2026-12-07",
   "title": "India Auto Demand Monitor",
   "subtitle": "Official-first dashboard for listed Indian auto and auto-component investors.",
@@ -123318,25 +123318,37 @@
     "recent_launches": {
       "available": true,
       "title": "Recent Launches",
-      "generated_at": "2026-12-21T10:12:53.031948+00:00",
+      "generated_at": "2026-12-22T20:45:55.001779+00:00",
       "window_days": 30,
-      "item_count": 2,
+      "item_count": 3,
       "items": [
         {
-          "title": "Maruti Y2V Electric SUV Launch In H2 2027 \u2013 First Arena EV, Tour Version Likely",
-          "summary": "Maruti\u2019s upcoming sub 4m electric SUV will cater to private buyers as well as fleet operators, potentially becoming the company\u2019s first EV under the Tour brand. The post Maruti Y2V Electric SUV Launch In H2 2027 \u2013 First Arena EV, Tour Version Likely appeared first on RushLane .",
-          "url": "https://www.rushlane.com/maruti-y2v-electric-suv-launch-in-h2-2027-first-arena-ev-tour-version-likely-12563709.html",
+          "title": "Toyota Innova HyCross Limo Launch Price Rs 19.99 L \u2013 For Taxi Segment",
+          "summary": "After launching Innova Crysta Limo for Rs 19.95 lakh, Toyota has just launched Innova Hycross Limo for Rs 19.99 lakh with Flex Hybrid engine The post Toyota Innova HyCross Limo Launch Price Rs 19.99 L \u2013 For Taxi Segment appeared first on RushLane .",
+          "url": "https://www.rushlane.com/toyota-innova-hycross-limo-launch-price-rs-19-99-l-for-taxi-segment-12563798.html",
           "source": "RushLane",
-          "published_at": "2026-12-21T06:48:56+00:00",
-          "published_display": "21 Dec 2026",
-          "company": "Maruti Suzuki",
+          "published_at": "2026-12-22T11:00:47+00:00",
+          "published_display": "22 Dec 2026",
+          "company": "Toyota Kirloskar",
+          "tone": "pv",
+          "scope": "tracked",
+          "segment_tags": [],
+          "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/new-toyota-innova-hycross-limo-launch.jpg"
+        },
+        {
+          "title": "New Midsize SUV Launches In 2027 \u2013 Hyundai, Maruti, JSW, Kia, Jeep-Tata",
+          "summary": "The mid-size segment will see some action in 2027, as manufacturers like Hyundai, Maruti, Kia and Jaecoo plan new launches The post New Midsize SUV Launches In 2027 \u2013 Hyundai, Maruti, JSW, Kia, Jeep-Tata appeared first on RushLane .",
+          "url": "https://www.rushlane.com/new-midsize-suv-launches-in-2027-hyundai-maruti-jsw-kia-jeep-tata-12563451.html",
+          "source": "RushLane",
+          "published_at": "2026-12-22T10:03:47+00:00",
+          "published_display": "22 Dec 2026",
+          "company": "Hyundai Motor India",
           "tone": "pv",
           "scope": "listed",
           "segment_tags": [
-            "Passenger Vehicles",
-            "EV"
+            "Passenger Vehicles"
           ],
-          "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/maruti-y2v-electric-suv-spied-new.jpeg"
+          "image_url": "https://www.rushlane.com/wp-content/uploads/2026/05/new-gen-hyundai-creta-2027-colours-renders-spy-shots-6.jpeg"
         },
         {
           "title": "Kia To Unveil PBV, AI And Robotics Strategy At CES 2027",
@@ -123356,12 +123368,20 @@
       ],
       "companies": [
         {
-          "company": "Maruti Suzuki",
+          "company": "Toyota Kirloskar",
+          "tone": "pv",
+          "scope": "tracked",
+          "count": 1,
+          "latest_published_at": "2026-12-22T11:00:47+00:00",
+          "latest_title": "Toyota Innova HyCross Limo Launch Price Rs 19.99 L \u2013 For Taxi Segment"
+        },
+        {
+          "company": "Hyundai Motor India",
           "tone": "pv",
           "scope": "listed",
           "count": 1,
-          "latest_published_at": "2026-12-21T06:48:56+00:00",
-          "latest_title": "Maruti Y2V Electric SUV Launch In H2 2027 \u2013 First Arena EV, Tour Version Likely"
+          "latest_published_at": "2026-12-22T10:03:47+00:00",
+          "latest_title": "New Midsize SUV Launches In 2027 \u2013 Hyundai, Maruti, JSW, Kia, Jeep-Tata"
         },
         {
           "company": "Kia India",
@@ -123374,7 +123394,7 @@
       ],
       "source_meta": {
         "name": "RushLane / ET Auto / Autocar Pro / EVReporter",
-        "latest_release_date": "2026-12-21"
+        "latest_release_date": "2026-12-22"
       }
     }
   },
@@ -123496,10 +123516,10 @@
       {
         "id": "usd_inr",
         "label": "USD / INR",
-        "value": 92.77,
+        "value": 92.78,
         "unit": "\u20b9",
-        "delta_value": 0.467,
-        "delta_label": "+0.64% in last week (Yahoo Finance)",
+        "delta_value": 0.477,
+        "delta_label": "+0.65% in last week (Yahoo Finance)",
         "delta_tone": "negative",
         "context": "INR weakening = imported components (lithium cells, semiconductors, ECUs) get more expensive. Pressure on EV BOM and premium-PV margins.",
         "source_name": "Yahoo Finance \u2014 USDINR=X",
@@ -133907,7 +133927,7 @@
           },
           {
             "date": "2026-12-22",
-            "close": 92.77
+            "close": 92.78
           }
         ]
       }
@@ -133922,12 +133942,13 @@
     "stocks": {
       "Maruti Suzuki": {
         "ticker": "MARUTI",
-        "price": 13578.0,
-        "change_1d_pct": -0.45,
-        "change_1w_pct": -0.55,
-        "change_1m_pct": -3.09,
+        "price": 13639.0,
+        "change_1d_pct": 0.46,
+        "change_1w_pct": -0.12,
+        "change_1m_pct": 0.37,
         "yahoo_url": "https://finance.yahoo.com/quote/MARUTI.NS/",
         "closes_30d": [
+          12750.0,
           12928.0,
           13185.0,
           13024.0,
@@ -133956,8 +133977,7 @@
           13600.0,
           13507.0,
           13576.0,
-          13639.0,
-          13578.0
+          13639.0
         ],
         "daily_closes": [
           {
@@ -143839,21 +143859,18 @@
           {
             "date": "2026-12-21",
             "close": 13639.0
-          },
-          {
-            "date": "2026-12-22",
-            "close": 13578.0
           }
         ]
       },
       "Mahindra & Mahindra": {
         "ticker": "M&M",
-        "price": 3469.0,
-        "change_1d_pct": -0.45,
-        "change_1w_pct": -1.54,
-        "change_1m_pct": -2.14,
+        "price": 3484.6,
+        "change_1d_pct": 0.65,
+        "change_1w_pct": -1.15,
+        "change_1m_pct": -0.7,
         "yahoo_url": "https://finance.yahoo.com/quote/M&M.NS/",
         "closes_30d": [
+          3287.2,
           3290.6,
           3465.0,
           3399.0,
@@ -143882,8 +143899,7 @@
           3489.2,
           3492.4,
           3462.0,
-          3484.6,
-          3469.0
+          3484.6
         ],
         "daily_closes": [
           {
@@ -153765,21 +153781,18 @@
           {
             "date": "2026-12-21",
             "close": 3484.6
-          },
-          {
-            "date": "2026-12-22",
-            "close": 3469.0
           }
         ]
       },
       "Hero MotoCorp": {
         "ticker": "HEROMOTOCO",
-        "price": 5262.0,
-        "change_1d_pct": -0.98,
-        "change_1w_pct": -1.68,
-        "change_1m_pct": -4.95,
+        "price": 5314.0,
+        "change_1d_pct": -0.45,
+        "change_1w_pct": 1.07,
+        "change_1m_pct": -4.36,
         "yahoo_url": "https://finance.yahoo.com/quote/HEROMOTOCO.NS/",
         "closes_30d": [
+          5513.0,
           5410.5,
           5345.0,
           5342.0,
@@ -153808,8 +153821,7 @@
           5273.5,
           5253.0,
           5338.0,
-          5314.0,
-          5262.0
+          5314.0
         ],
         "daily_closes": [
           {
@@ -163691,21 +163703,18 @@
           {
             "date": "2026-12-21",
             "close": 5314.0
-          },
-          {
-            "date": "2026-12-22",
-            "close": 5262.0
           }
         ]
       },
       "TVS Motor": {
         "ticker": "TVSMOTOR",
-        "price": 4263.7,
-        "change_1d_pct": 0.13,
-        "change_1w_pct": -4.73,
-        "change_1m_pct": -7.11,
+        "price": 4258.0,
+        "change_1d_pct": -2.12,
+        "change_1w_pct": -3.01,
+        "change_1m_pct": -7.46,
         "yahoo_url": "https://finance.yahoo.com/quote/TVSMOTOR.NS/",
         "closes_30d": [
+          4491.7,
           4505.9,
           4560.0,
           4500.0,
@@ -163734,8 +163743,7 @@
           4340.0,
           4345.0,
           4350.3,
-          4258.0,
-          4263.7
+          4258.0
         ],
         "daily_closes": [
           {
@@ -173617,21 +173625,18 @@
           {
             "date": "2026-12-21",
             "close": 4258.0
-          },
-          {
-            "date": "2026-12-22",
-            "close": 4263.7
           }
         ]
       },
       "Bajaj Auto": {
         "ticker": "BAJAJ-AUTO",
-        "price": 10315.0,
-        "change_1d_pct": -0.63,
-        "change_1w_pct": -4.16,
-        "change_1m_pct": -4.18,
+        "price": 10380.0,
+        "change_1d_pct": 0.28,
+        "change_1w_pct": -2.38,
+        "change_1m_pct": -4.04,
         "yahoo_url": "https://finance.yahoo.com/quote/BAJAJ-AUTO.NS/",
         "closes_30d": [
+          10900.0,
           10979.0,
           11040.0,
           10945.0,
@@ -173660,8 +173665,7 @@
           10480.0,
           10311.0,
           10351.0,
-          10380.0,
-          10315.0
+          10380.0
         ],
         "daily_closes": [
           {
@@ -183543,21 +183547,18 @@
           {
             "date": "2026-12-21",
             "close": 10380.0
-          },
-          {
-            "date": "2026-12-22",
-            "close": 10315.0
           }
         ]
       },
       "Hyundai Motor India": {
         "ticker": "HYUNDAI",
-        "price": 1833.3,
-        "change_1d_pct": -1.82,
-        "change_1w_pct": -6.85,
-        "change_1m_pct": -17.23,
+        "price": 1867.2,
+        "change_1d_pct": -0.47,
+        "change_1w_pct": -4.94,
+        "change_1m_pct": -15.86,
         "yahoo_url": "https://finance.yahoo.com/quote/HYUNDAI.NS/",
         "closes_30d": [
+          2130.0,
           2110.0,
           2156.7,
           2103.0,
@@ -183586,8 +183587,7 @@
           1931.0,
           1900.0,
           1876.0,
-          1867.2,
-          1833.3
+          1867.2
         ],
         "daily_closes": [
           {
@@ -185733,21 +185733,18 @@
           {
             "date": "2026-12-21",
             "close": 1867.2
-          },
-          {
-            "date": "2026-12-22",
-            "close": 1833.3
           }
         ]
       },
       "Eicher Motors": {
         "ticker": "EICHERMOT",
-        "price": 8389.0,
-        "change_1d_pct": 0.31,
-        "change_1w_pct": -0.84,
-        "change_1m_pct": 3.4,
+        "price": 8363.0,
+        "change_1d_pct": -0.57,
+        "change_1w_pct": 0.42,
+        "change_1m_pct": 3.78,
         "yahoo_url": "https://finance.yahoo.com/quote/EICHERMOT.NS/",
         "closes_30d": [
+          7669.5,
           7629.0,
           7592.0,
           7549.0,
@@ -185776,8 +185773,7 @@
           8430.0,
           8356.0,
           8411.0,
-          8363.0,
-          8389.0
+          8363.0
         ],
         "daily_closes": [
           {
@@ -195659,22 +195655,19 @@
           {
             "date": "2026-12-21",
             "close": 8363.0
-          },
-          {
-            "date": "2026-12-22",
-            "close": 8389.0
           }
         ]
       },
       "Tata Motors": {
         "ticker": "TMPV",
-        "price": 249.65,
-        "change_1d_pct": -0.6,
-        "change_1w_pct": -4.57,
-        "change_1m_pct": -6.27,
+        "price": 251.15,
+        "change_1d_pct": -2.31,
+        "change_1w_pct": -4.43,
+        "change_1m_pct": -4.69,
         "yahoo_url": "https://finance.yahoo.com/quote/TMPV.NS/",
         "note": "Renamed from TATAMOTORS to TMPV after the Oct 2025 demerger (passenger vehicles + JLR + EV).",
         "closes_30d": [
+          292.0,
           295.0,
           299.25,
           297.25,
@@ -195703,8 +195696,7 @@
           257.45,
           254.0,
           257.1,
-          251.15,
-          249.65
+          251.15
         ],
         "daily_closes": [
           {
@@ -205586,22 +205578,19 @@
           {
             "date": "2026-12-21",
             "close": 251.15
-          },
-          {
-            "date": "2026-12-22",
-            "close": 249.65
           }
         ]
       },
       "Tata Motors CV": {
         "ticker": "TMCV",
-        "price": 402.1,
-        "change_1d_pct": -2.6,
-        "change_1w_pct": -2.0,
-        "change_1m_pct": -11.96,
+        "price": 412.85,
+        "change_1d_pct": -3.08,
+        "change_1w_pct": -0.04,
+        "change_1m_pct": -7.4,
         "yahoo_url": "https://finance.yahoo.com/quote/TMCV.NS/",
         "note": "Tata Motors Commercial Vehicles \u2014 listed Nov 2025 as a separate entity post-demerger.",
         "closes_30d": [
+          425.5,
           436.65,
           446.05,
           453.4,
@@ -205630,8 +205619,7 @@
           413.8,
           419.65,
           425.95,
-          412.85,
-          402.1
+          412.85
         ],
         "daily_closes": [
           {
@@ -206729,21 +206717,18 @@
           {
             "date": "2026-12-21",
             "close": 412.85
-          },
-          {
-            "date": "2026-12-22",
-            "close": 402.1
           }
         ]
       },
       "Ashok Leyland": {
         "ticker": "ASHOKLEY",
-        "price": 142.04,
-        "change_1d_pct": -1.4,
-        "change_1w_pct": -6.44,
-        "change_1m_pct": -13.05,
+        "price": 144.05,
+        "change_1d_pct": -1.72,
+        "change_1w_pct": -4.56,
+        "change_1m_pct": -13.3,
         "yahoo_url": "https://finance.yahoo.com/quote/ASHOKLEY.NS/",
         "closes_30d": [
+          172.09,
           174.86,
           173.9,
           173.95,
@@ -206772,8 +206757,7 @@
           149.35,
           147.68,
           146.57,
-          144.05,
-          142.04
+          144.05
         ],
         "daily_closes": [
           {
@@ -216655,21 +216639,18 @@
           {
             "date": "2026-12-21",
             "close": 144.05
-          },
-          {
-            "date": "2026-12-22",
-            "close": 142.04
           }
         ]
       },
       "Escorts Kubota": {
         "ticker": "ESCORTS",
-        "price": 2350.0,
-        "change_1d_pct": -2.16,
-        "change_1w_pct": -4.87,
-        "change_1m_pct": -4.91,
+        "price": 2402.0,
+        "change_1d_pct": 0.56,
+        "change_1w_pct": -4.55,
+        "change_1m_pct": -1.96,
         "yahoo_url": "https://finance.yahoo.com/quote/ESCORTS.NS/",
         "closes_30d": [
+          2443.4,
           2433.3,
           2421.7,
           2429.5,
@@ -216698,8 +216679,7 @@
           2470.0,
           2445.0,
           2388.6,
-          2402.0,
-          2350.0
+          2402.0
         ],
         "daily_closes": [
           {
@@ -226581,21 +226561,18 @@
           {
             "date": "2026-12-21",
             "close": 2402.0
-          },
-          {
-            "date": "2026-12-22",
-            "close": 2350.0
           }
         ]
       },
       "Action Construction Equipment": {
         "ticker": "ACE",
-        "price": 1319.2,
-        "change_1d_pct": 0.08,
-        "change_1w_pct": -0.75,
-        "change_1m_pct": 12.72,
+        "price": 1318.2,
+        "change_1d_pct": -4.54,
+        "change_1w_pct": -1.36,
+        "change_1m_pct": 11.16,
         "yahoo_url": "https://finance.yahoo.com/quote/ACE.NS/",
         "closes_30d": [
+          1167.7,
           1166.65,
           1165.45,
           1179.65,
@@ -226624,8 +226601,7 @@
           1321.8,
           1342.6,
           1380.9,
-          1318.2,
-          1319.2
+          1318.2
         ],
         "daily_closes": [
           {
@@ -236507,21 +236483,18 @@
           {
             "date": "2026-12-21",
             "close": 1318.2
-          },
-          {
-            "date": "2026-12-22",
-            "close": 1319.2
           }
         ]
       },
       "Atul Auto": {
         "ticker": "ATULAUTO",
-        "price": 350.75,
-        "change_1d_pct": -0.57,
-        "change_1w_pct": -9.14,
-        "change_1m_pct": -11.3,
+        "price": 352.75,
+        "change_1d_pct": -2.38,
+        "change_1w_pct": -8.2,
+        "change_1m_pct": -11.86,
         "yahoo_url": "https://finance.yahoo.com/quote/ATULAUTO.NS/",
         "closes_30d": [
+          399.4,
           399.95,
           406.1,
           407.55,
@@ -236550,8 +236523,7 @@
           378.95,
           373.4,
           361.35,
-          352.75,
-          350.75
+          352.75
         ],
         "daily_closes": [
           {
@@ -246433,10 +246405,6 @@
           {
             "date": "2026-12-21",
             "close": 352.75
-          },
-          {
-            "date": "2026-12-22",
-            "close": 350.75
           }
         ]
       }
@@ -247619,21 +247587,36 @@
   ],
   "news": {
     "available": true,
-    "generated_at": "2026-12-22T09:55:28.466118+00:00",
+    "generated_at": "2026-12-22T20:45:31.219154+00:00",
     "window_days": 45,
     "group_count": 6,
-    "item_count": 28,
+    "item_count": 27,
     "groups": [
       {
         "id": "pv",
         "label": "Passenger Vehicles",
         "items": [
           {
-            "title": "Honda Alpha EV Review \u2013 The Good And The Quirky",
-            "url": "https://www.rushlane.com/honda-alpha-ev-review-the-good-and-the-quirky-12563768.html",
-            "summary": "We experienced the Honda Alpha electric SUV at the national media drive in Dehradun to compile our thoughts and tell you about it The post Honda Alpha EV Review \u2013 The Good And The Quirky appeared first on RushLane .",
+            "title": "New Midsize SUV Launches In 2027 \u2013 Hyundai, Maruti, JSW, Kia, Jeep-Tata",
+            "url": "https://www.rushlane.com/new-midsize-suv-launches-in-2027-hyundai-maruti-jsw-kia-jeep-tata-12563451.html",
+            "summary": "The mid-size segment will see some action in 2027, as manufacturers like Hyundai, Maruti, Kia and Jaecoo plan new launches The post New Midsize SUV Launches In 2027 \u2013 Hyundai, Maruti, JSW, Kia, Jeep-Tata appeared first on RushLane .",
             "source": "RushLane",
-            "published_at": "2026-12-22T09:31:22+00:00",
+            "published_at": "2026-12-22T10:03:47+00:00",
+            "published_display": "22 Dec 2026",
+            "importance_score": 7,
+            "segment_tags": [
+              "Passenger Vehicles"
+            ],
+            "signal_tags": [
+              "Product / Launch"
+            ]
+          },
+          {
+            "title": "Maruti Samurai Name Likely For Upcoming YMC Electric Car \u2013 Spied During TVC Shoot",
+            "url": "https://www.rushlane.com/maruti-samurai-name-likely-for-upcoming-ymc-electric-car-12563822.html",
+            "summary": "Internally codenamed YMC, Maruti's upcoming five-seater electric car will be based on eVitara and will feature larger dimensions. The post Maruti Samurai Name Likely For Upcoming YMC Electric Car \u2013 Spied During TVC Shoot appeared first on RushLane .",
+            "source": "RushLane",
+            "published_at": "2026-12-22T15:47:50+00:00",
             "published_display": "22 Dec 2026",
             "importance_score": 6,
             "segment_tags": [
@@ -247645,12 +247628,28 @@
             ]
           },
           {
-            "title": "Did Foxconn Copy Tata Sierra Design? Madras High Court Grants Tata Motors Interim Relief",
-            "url": "https://www.rushlane.com/did-foxconn-copy-sierra-design-madras-high-court-grants-tata-relief-12563722.html",
-            "summary": "Madras High Court has granted an interim injunction against Foxconn following Tata Motors\u2019 allegations of design infringement involving its Model A+ electric SUV. The post Did Foxconn Copy Tata Sierra Design? Madras High Court Grants Tata Motors Interim Relief appeared first on RushLane .",
+            "title": "Mahindra Beacon Electric SUV New Teaser Reveals Exterior Design",
+            "url": "https://www.rushlane.com/mahindra-beacon-electric-suv-new-teaser-reveals-exterior-design-12563804.html",
+            "summary": "Mahindra\u2019s upcoming flagship electric SUV showcases distinctive LED lighting, pop-out door handles, a massive glass roof and an imposing road presence. The post Mahindra Beacon Electric SUV New Teaser Reveals Exterior Design appeared first on RushLane .",
             "source": "RushLane",
-            "published_at": "2026-12-21T09:53:59+00:00",
-            "published_display": "21 Dec 2026",
+            "published_at": "2026-12-22T13:28:32+00:00",
+            "published_display": "22 Dec 2026",
+            "importance_score": 6,
+            "segment_tags": [
+              "Passenger Vehicles",
+              "EV"
+            ],
+            "signal_tags": [
+              "General"
+            ]
+          },
+          {
+            "title": "Honda Alpha EV Review \u2013 The Good And The Quirky",
+            "url": "https://www.rushlane.com/honda-alpha-ev-review-the-good-and-the-quirky-12563768.html",
+            "summary": "We experienced the Honda Alpha electric SUV at the national media drive in Dehradun to compile our thoughts and tell you about it The post Honda Alpha EV Review \u2013 The Good And The Quirky appeared first on RushLane .",
+            "source": "RushLane",
+            "published_at": "2026-12-22T09:31:22+00:00",
+            "published_display": "22 Dec 2026",
             "importance_score": 6,
             "segment_tags": [
               "Passenger Vehicles",
@@ -247675,39 +247674,6 @@
               "Product / Launch",
               "Monthly Sales / Demand"
             ]
-          },
-          {
-            "title": "From Scooter to Small Car: Can India Write the Standard for Frugal Software-Defined Vehicles?",
-            "url": "https://evreporter.com/from-scooter-to-small-car-can-india-write-the-standard-for-frugal-software-defined-vehicles",
-            "summary": "The post From Scooter to Small Car: Can India Write the Standard for Frugal Software-Defined Vehicles? appeared first at EVreporter on EVreporter .",
-            "source": "EVReporter",
-            "published_at": "2026-12-04T12:01:10+00:00",
-            "published_display": "04 Dec 2026",
-            "importance_score": 6,
-            "segment_tags": [
-              "Passenger Vehicles",
-              "Two-Wheelers"
-            ],
-            "signal_tags": [
-              "Supply Chain / Components"
-            ]
-          },
-          {
-            "title": "New Hyundai Bayon midsize SUV sells 3,449 units in first month",
-            "url": "https://www.autocarpro.in/analysis-sales/new-hyundai-bayon-midsize-suv-sells-3449-units-in-first-month-135958",
-            "summary": "Hyundai Motor India\u2019s recently launched Bayon midsize SUV opened its domestic market sales account with factory dispatches (wholesales) of 3,449 units in October. In the process, the newest Hyundai SUV in town contributed 5% to the company\u2019s highest-ever passenger vehicle wholesales of 62,799 units, up 17% YoY, and 8% to dispatches of 43,689 utility vehicles, up 16% YoY.",
-            "source": "Autocar Professional Sales",
-            "published_at": "2026-11-17T03:51:22+00:00",
-            "published_display": "17 Nov 2026",
-            "importance_score": 6,
-            "segment_tags": [
-              "Passenger Vehicles"
-            ],
-            "signal_tags": [
-              "Capacity / Capex",
-              "Product / Launch",
-              "Monthly Sales / Demand"
-            ]
           }
         ]
       },
@@ -247729,23 +247695,6 @@
             "signal_tags": [
               "Capacity / Capex",
               "Monthly Sales / Demand"
-            ]
-          },
-          {
-            "title": "Hala Mobility Unveils OMIGO and OMAX Electric 2Ws for Commercial Applications",
-            "url": "https://evreporter.com/hala-mobility-unveils-omigo-and-omax-electric-2ws-for-commercial-applications",
-            "summary": "The post Hala Mobility Unveils OMIGO and OMAX Electric 2Ws for Commercial Applications appeared first at EVreporter on EVreporter . Hala Mobility, a Hyderabad-based EV-as-a-Service company focused on commercial and last-mile mobility, has unveiled two electric two-wheelers, OMIGO and OMAX, The post Hala Mobility Unveils OMIGO and OMAX Electric 2Ws for Commercial Applications appeared first at EVreporter on EVrepor...",
-            "source": "EVReporter",
-            "published_at": "2026-12-02T07:50:42+00:00",
-            "published_display": "02 Dec 2026",
-            "importance_score": 7,
-            "segment_tags": [
-              "Two-Wheelers",
-              "EV"
-            ],
-            "signal_tags": [
-              "Product / Launch",
-              "Supply Chain / Components"
             ]
           },
           {
@@ -247781,18 +247730,36 @@
             ]
           },
           {
-            "title": "New Hero Mopeds Patented In India \u2013 Bajaj Yulu, TVS XL Rivals",
-            "url": "https://www.rushlane.com/new-hero-mopeds-patented-in-india-bajaj-yulu-tvs-xl-rivals-12563725.html",
-            "summary": "Hero MotoCorp could soon enter India's moped segment and target TVS XL and Bajaj Yulu in commercial segment and has patented two designs The post New Hero Mopeds Patented In India \u2013 Bajaj Yulu, TVS XL Rivals appeared first on RushLane .",
-            "source": "RushLane",
-            "published_at": "2026-12-21T12:09:48+00:00",
-            "published_display": "21 Dec 2026",
+            "title": "From Scooter to Small Car: Can India Write the Standard for Frugal Software-Defined Vehicles?",
+            "url": "https://evreporter.com/from-scooter-to-small-car-can-india-write-the-standard-for-frugal-software-defined-vehicles",
+            "summary": "The post From Scooter to Small Car: Can India Write the Standard for Frugal Software-Defined Vehicles? appeared first at EVreporter on EVreporter .",
+            "source": "EVReporter",
+            "published_at": "2026-12-04T12:01:10+00:00",
+            "published_display": "04 Dec 2026",
             "importance_score": 6,
             "segment_tags": [
+              "Passenger Vehicles",
               "Two-Wheelers"
             ],
             "signal_tags": [
-              "General"
+              "Supply Chain / Components"
+            ]
+          },
+          {
+            "title": "India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026",
+            "url": "https://evreporter.com/india-ice-vs-ev-sales-for-top-2w-3w-4w-oems-in-november-2026",
+            "summary": "The post India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026 appeared first at EVreporter on EVreporter . In November 2026, EV penetration in the Indian two-wheeler market stood at 6.6%, while electric three-wheelers accounted for 57.5% of The post India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026 appeared first at EVreporter on EVreporter .",
+            "source": "EVReporter",
+            "published_at": "2026-12-03T10:09:35+00:00",
+            "published_display": "03 Dec 2026",
+            "importance_score": 6,
+            "segment_tags": [
+              "Two-Wheelers",
+              "Commercial Vehicles",
+              "EV"
+            ],
+            "signal_tags": [
+              "Supply Chain / Components"
             ]
           }
         ]
@@ -247850,23 +247817,6 @@
             ]
           },
           {
-            "title": "India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026",
-            "url": "https://evreporter.com/india-ice-vs-ev-sales-for-top-2w-3w-4w-oems-in-november-2026",
-            "summary": "The post India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026 appeared first at EVreporter on EVreporter . In November 2026, EV penetration in the Indian two-wheeler market stood at 6.6%, while electric three-wheelers accounted for 57.5% of The post India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026 appeared first at EVreporter on EVreporter .",
-            "source": "EVReporter",
-            "published_at": "2026-12-03T10:09:35+00:00",
-            "published_display": "03 Dec 2026",
-            "importance_score": 6,
-            "segment_tags": [
-              "Two-Wheelers",
-              "Commercial Vehicles",
-              "EV"
-            ],
-            "signal_tags": [
-              "Supply Chain / Components"
-            ]
-          },
-          {
             "title": "HCLTech Expands AI-Led IT Partnership with Swedish CV Maker",
             "url": "https://www.autocarpro.in/news/hcltech-expands-ai-led-it-partnership-with-swedish-cv-maker-136733",
             "summary": "HCLTech announced that it has expanded its long-standing partnership with an unnamed commercial vehicle manufacturer headquartered in Gothenburg, Sweden, which produces trucks, buses and construction equipment. The multi-year agreement covers Application Managed Services anchored by an AI-driven Site Reliability Engineering (SRE) transformation.",
@@ -247902,22 +247852,6 @@
             "signal_tags": [
               "Monthly Sales / Demand",
               "Capacity / Capex"
-            ]
-          },
-          {
-            "title": "Maruti Y2V Electric SUV Launch In H2 2027 \u2013 First Arena EV, Tour Version Likely",
-            "url": "https://www.rushlane.com/maruti-y2v-electric-suv-launch-in-h2-2027-first-arena-ev-tour-version-likely-12563709.html",
-            "summary": "Maruti\u2019s upcoming sub 4m electric SUV will cater to private buyers as well as fleet operators, potentially becoming the company\u2019s first EV under the Tour brand. The post Maruti Y2V Electric SUV Launch In H2 2027 \u2013 First Arena EV, Tour Version Likely appeared first on RushLane .",
-            "source": "RushLane",
-            "published_at": "2026-12-21T06:48:56+00:00",
-            "published_display": "21 Dec 2026",
-            "importance_score": 7,
-            "segment_tags": [
-              "Passenger Vehicles",
-              "EV"
-            ],
-            "signal_tags": [
-              "Product / Launch"
             ]
           },
           {
@@ -247963,6 +247897,23 @@
             "importance_score": 7,
             "segment_tags": [
               "Passenger Vehicles",
+              "EV"
+            ],
+            "signal_tags": [
+              "Product / Launch",
+              "Supply Chain / Components"
+            ]
+          },
+          {
+            "title": "Hala Mobility Unveils OMIGO and OMAX Electric 2Ws for Commercial Applications",
+            "url": "https://evreporter.com/hala-mobility-unveils-omigo-and-omax-electric-2ws-for-commercial-applications",
+            "summary": "The post Hala Mobility Unveils OMIGO and OMAX Electric 2Ws for Commercial Applications appeared first at EVreporter on EVreporter . Hala Mobility, a Hyderabad-based EV-as-a-Service company focused on commercial and last-mile mobility, has unveiled two electric two-wheelers, OMIGO and OMAX, The post Hala Mobility Unveils OMIGO and OMAX Electric 2Ws for Commercial Applications appeared first at EVreporter on EVrepor...",
+            "source": "EVReporter",
+            "published_at": "2026-12-02T07:50:42+00:00",
+            "published_display": "02 Dec 2026",
+            "importance_score": 7,
+            "segment_tags": [
+              "Two-Wheelers",
               "EV"
             ],
             "signal_tags": [
@@ -248137,7 +248088,7 @@
         "Autocar Professional EV"
       ],
       "duplicates_removed": 0,
-      "unmapped_articles": 38,
+      "unmapped_articles": 39,
       "filtered_low_signal": 0,
       "kept_articles": 55
     }
