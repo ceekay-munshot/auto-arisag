@@ -115,10 +115,10 @@
     {
       "id": "usd_inr",
       "label": "USD / INR",
-      "value": 92.92,
+      "value": 92.83,
       "unit": "₹",
-      "delta_value": 0.1717,
-      "delta_label": "+0.90% in last week (Yahoo Finance)",
+      "delta_value": 0.0787,
+      "delta_label": "+0.79% in last week (Yahoo Finance)",
       "delta_tone": "negative",
       "context": "INR weakening = imported components (lithium cells, semiconductors, ECUs) get more expensive. Pressure on EV BOM and premium-PV margins.",
       "source_name": "Yahoo Finance — USDINR=X",
@@ -10526,7 +10526,7 @@
         },
         {
           "date": "2026-12-24",
-          "close": 92.92
+          "close": 92.827
         }
       ]
     }

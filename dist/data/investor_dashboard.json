@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:07:44.162991+00:00",
+  "generated_at": "2026-12-24T20:33:04.793938+00:00",
   "as_of_date": "2026-12-07",
   "title": "India Auto Demand Monitor",
   "subtitle": "Official-first dashboard for listed Indian auto and auto-component investors.",
@@ -123318,10 +123318,39 @@
     "recent_launches": {
       "available": true,
       "title": "Recent Launches",
-      "generated_at": "2026-12-23T20:32:03.497296+00:00",
+      "generated_at": "2026-12-24T20:32:45.936915+00:00",
       "window_days": 30,
-      "item_count": 1,
+      "item_count": 3,
       "items": [
+        {
+          "title": "Mercedes GLE, GLS Facelifts India Launch On Jan 7th, 2027 \u2013 Details",
+          "summary": "Updated GLE and GLS SUVs are being introduced in India, around nine months after their global debut The post Mercedes GLE, GLS Facelifts India Launch On Jan 7th, 2027 \u2013 Details appeared first on RushLane .",
+          "url": "https://www.rushlane.com/mercedes-gle-gls-facelifts-india-launch-on-jan-7th-2027-details-12563882.html",
+          "source": "RushLane",
+          "published_at": "2026-12-24T03:24:13+00:00",
+          "published_display": "24 Dec 2026",
+          "company": "Mercedes-Benz India",
+          "tone": "pv",
+          "scope": "tracked",
+          "segment_tags": [
+            "Passenger Vehicles",
+            "Luxury"
+          ],
+          "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/2027-mercedes-benz-gle-gls-india-launch-1.jpg"
+        },
+        {
+          "title": "New Bajaj Pulsar NS125 Launch Price Rs 1 Lakh \u2013 TFT, Google Maps, Ride Modes",
+          "summary": "Bajaj continues its Pulsar range upgrade programme with the updated NS125, offered in three variants with prices starting from Rs 1,00,271. The post New Bajaj Pulsar NS125 Launch Price Rs 1 Lakh \u2013 TFT, Google Maps, Ride Modes appeared first on RushLane .",
+          "url": "https://www.rushlane.com/new-bajaj-pulsar-ns125-launch-price-rs-1-lakh-tft-google-maps-ride-modes-12563856.html",
+          "source": "RushLane",
+          "published_at": "2026-12-23T09:27:00+00:00",
+          "published_display": "23 Dec 2026",
+          "company": "Bajaj Auto",
+          "tone": "tw",
+          "scope": "listed",
+          "segment_tags": [],
+          "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/New-Bajaj-Pulsar-NS125-launch-price-1.jpg"
+        },
         {
           "title": "Kia To Unveil PBV, AI And Robotics Strategy At CES 2027",
           "summary": "Kia Corporation will present its future mobility strategy at the Consumer Electronics Show (CES) 2027 in Las Vegas, bringing together its Platform Beyond Vehicle (PBV) business, artificial intelligence (AI) and robotics initiatives. The company will outline how these technologies will be integrated across vehicle applications, logistics operations and urban environments.",
@@ -123340,6 +123369,22 @@
       ],
       "companies": [
         {
+          "company": "Mercedes-Benz India",
+          "tone": "pv",
+          "scope": "tracked",
+          "count": 1,
+          "latest_published_at": "2026-12-24T03:24:13+00:00",
+          "latest_title": "Mercedes GLE, GLS Facelifts India Launch On Jan 7th, 2027 \u2013 Details"
+        },
+        {
+          "company": "Bajaj Auto",
+          "tone": "tw",
+          "scope": "listed",
+          "count": 1,
+          "latest_published_at": "2026-12-23T09:27:00+00:00",
+          "latest_title": "New Bajaj Pulsar NS125 Launch Price Rs 1 Lakh \u2013 TFT, Google Maps, Ride Modes"
+        },
+        {
           "company": "Kia India",
           "tone": "pv",
           "scope": "tracked",
@@ -123350,7 +123395,7 @@
       ],
       "source_meta": {
         "name": "RushLane / ET Auto / Autocar Pro / EVReporter",
-        "latest_release_date": "2026-12-21"
+        "latest_release_date": "2026-12-24"
       }
     }
   },
@@ -123472,10 +123517,10 @@
       {
         "id": "usd_inr",
         "label": "USD / INR",
-        "value": 92.92,
+        "value": 92.83,
         "unit": "\u20b9",
-        "delta_value": 0.1717,
-        "delta_label": "+0.90% in last week (Yahoo Finance)",
+        "delta_value": 0.0787,
+        "delta_label": "+0.79% in last week (Yahoo Finance)",
         "delta_tone": "negative",
         "context": "INR weakening = imported components (lithium cells, semiconductors, ECUs) get more expensive. Pressure on EV BOM and premium-PV margins.",
         "source_name": "Yahoo Finance \u2014 USDINR=X",
@@ -133883,7 +133928,7 @@
           },
           {
             "date": "2026-12-24",
-            "close": 92.92
+            "close": 92.827
           }
         ]
       }
@@ -133898,12 +133943,13 @@
     "stocks": {
       "Maruti Suzuki": {
         "ticker": "MARUTI",
-        "price": 13208.0,
-        "change_1d_pct": -1.8,
-        "change_1w_pct": -2.21,
-        "change_1m_pct": -6.99,
+        "price": 13450.0,
+        "change_1d_pct": -1.28,
+        "change_1w_pct": -1.1,
+        "change_1m_pct": -4.0,
         "yahoo_url": "https://finance.yahoo.com/quote/MARUTI.NS/",
         "closes_30d": [
+          13185.0,
           13024.0,
           12854.0,
           12571.0,
@@ -133932,8 +133978,7 @@
           13576.0,
           13639.0,
           13625.0,
-          13450.0,
-          13208.0
+          13450.0
         ],
         "daily_closes": [
           {
@@ -143815,21 +143860,18 @@
           {
             "date": "2026-12-23",
             "close": 13450.0
-          },
-          {
-            "date": "2026-12-24",
-            "close": 13208.0
           }
         ]
       },
       "Mahindra & Mahindra": {
         "ticker": "M&M",
-        "price": 3457.0,
-        "change_1d_pct": -1.36,
-        "change_1w_pct": -1.01,
-        "change_1m_pct": -1.5,
+        "price": 3504.6,
+        "change_1d_pct": 0.76,
+        "change_1w_pct": 0.44,
+        "change_1m_pct": 0.49,
         "yahoo_url": "https://finance.yahoo.com/quote/M&M.NS/",
         "closes_30d": [
+          3465.0,
           3399.0,
           3333.0,
           3339.0,
@@ -143858,8 +143900,7 @@
           3462.0,
           3484.6,
           3478.2,
-          3504.6,
-          3457.0
+          3504.6
         ],
         "daily_closes": [
           {
@@ -153741,21 +153782,18 @@
           {
             "date": "2026-12-23",
             "close": 3504.6
-          },
-          {
-            "date": "2026-12-24",
-            "close": 3457.0
           }
         ]
       },
       "Hero MotoCorp": {
         "ticker": "HEROMOTOCO",
-        "price": 5210.0,
-        "change_1d_pct": -0.76,
-        "change_1w_pct": -0.82,
-        "change_1m_pct": -9.41,
+        "price": 5250.0,
+        "change_1d_pct": -0.5,
+        "change_1w_pct": -0.45,
+        "change_1m_pct": -5.15,
         "yahoo_url": "https://finance.yahoo.com/quote/HEROMOTOCO.NS/",
         "closes_30d": [
+          5345.0,
           5342.0,
           5385.0,
           5359.5,
@@ -153784,8 +153822,7 @@
           5338.0,
           5314.0,
           5276.5,
-          5250.0,
-          5210.0
+          5250.0
         ],
         "daily_closes": [
           {
@@ -163667,21 +163704,18 @@
           {
             "date": "2026-12-23",
             "close": 5250.0
-          },
-          {
-            "date": "2026-12-24",
-            "close": 5210.0
           }
         ]
       },
       "TVS Motor": {
         "ticker": "TVSMOTOR",
-        "price": 4238.0,
-        "change_1d_pct": -1.04,
-        "change_1w_pct": -2.46,
-        "change_1m_pct": -8.07,
+        "price": 4282.5,
+        "change_1d_pct": 0.65,
+        "change_1w_pct": -1.32,
+        "change_1m_pct": -5.43,
         "yahoo_url": "https://finance.yahoo.com/quote/TVSMOTOR.NS/",
         "closes_30d": [
+          4560.0,
           4500.0,
           4495.0,
           4453.0,
@@ -163710,8 +163744,7 @@
           4350.3,
           4258.0,
           4255.0,
-          4282.5,
-          4238.0
+          4282.5
         ],
         "daily_closes": [
           {
@@ -173593,21 +173626,18 @@
           {
             "date": "2026-12-23",
             "close": 4282.5
-          },
-          {
-            "date": "2026-12-24",
-            "close": 4238.0
           }
         ]
       },
       "Bajaj Auto": {
         "ticker": "BAJAJ-AUTO",
-        "price": 10385.0,
-        "change_1d_pct": 0.34,
-        "change_1w_pct": 0.72,
-        "change_1m_pct": -4.44,
+        "price": 10350.0,
+        "change_1d_pct": -0.09,
+        "change_1w_pct": -1.24,
+        "change_1m_pct": -2.75,
         "yahoo_url": "https://finance.yahoo.com/quote/BAJAJ-AUTO.NS/",
         "closes_30d": [
+          11040.0,
           10945.0,
           10850.0,
           10734.0,
@@ -173636,8 +173666,7 @@
           10351.0,
           10380.0,
           10359.0,
-          10350.0,
-          10385.0
+          10350.0
         ],
         "daily_closes": [
           {
@@ -183519,21 +183548,18 @@
           {
             "date": "2026-12-23",
             "close": 10350.0
-          },
-          {
-            "date": "2026-12-24",
-            "close": 10385.0
           }
         ]
       },
       "Hyundai Motor India": {
         "ticker": "HYUNDAI",
-        "price": 1826.0,
-        "change_1d_pct": -0.73,
-        "change_1w_pct": -3.89,
-        "change_1m_pct": -13.54,
+        "price": 1839.4,
+        "change_1d_pct": 0.33,
+        "change_1w_pct": -4.74,
+        "change_1m_pct": -14.65,
         "yahoo_url": "https://finance.yahoo.com/quote/HYUNDAI.NS/",
         "closes_30d": [
+          2156.7,
           2103.0,
           2076.0,
           2084.0,
@@ -183562,8 +183588,7 @@
           1876.0,
           1867.2,
           1833.3,
-          1839.4,
-          1826.0
+          1839.4
         ],
         "daily_closes": [
           {
@@ -185717,21 +185742,18 @@
           {
             "date": "2026-12-23",
             "close": 1839.4
-          },
-          {
-            "date": "2026-12-24",
-            "close": 1826.0
           }
         ]
       },
       "Eicher Motors": {
         "ticker": "EICHERMOT",
-        "price": 8358.0,
-        "change_1d_pct": -0.55,
-        "change_1w_pct": 0.02,
-        "change_1m_pct": 0.26,
+        "price": 8404.0,
+        "change_1d_pct": 0.5,
+        "change_1w_pct": -0.31,
+        "change_1m_pct": 2.83,
         "yahoo_url": "https://finance.yahoo.com/quote/EICHERMOT.NS/",
         "closes_30d": [
+          7592.0,
           7549.0,
           7650.0,
           7599.0,
@@ -185760,8 +185782,7 @@
           8411.0,
           8363.0,
           8362.5,
-          8404.0,
-          8358.0
+          8404.0
         ],
         "daily_closes": [
           {
@@ -195643,22 +195664,19 @@
           {
             "date": "2026-12-23",
             "close": 8404.0
-          },
-          {
-            "date": "2026-12-24",
-            "close": 8358.0
           }
         ]
       },
       "Tata Motors": {
         "ticker": "TMPV",
-        "price": 248.8,
-        "change_1d_pct": -1.66,
-        "change_1w_pct": -2.05,
-        "change_1m_pct": -5.07,
+        "price": 253.0,
+        "change_1d_pct": 0.94,
+        "change_1w_pct": -1.73,
+        "change_1m_pct": -2.32,
         "yahoo_url": "https://finance.yahoo.com/quote/TMPV.NS/",
         "note": "Renamed from TATAMOTORS to TMPV after the Oct 2025 demerger (passenger vehicles + JLR + EV).",
         "closes_30d": [
+          299.25,
           297.25,
           287.4,
           262.4,
@@ -195687,8 +195705,7 @@
           257.1,
           251.15,
           250.65,
-          253.0,
-          248.8
+          253.0
         ],
         "daily_closes": [
           {
@@ -205570,22 +205587,19 @@
           {
             "date": "2026-12-23",
             "close": 253.0
-          },
-          {
-            "date": "2026-12-24",
-            "close": 248.8
           }
         ]
       },
       "Tata Motors CV": {
         "ticker": "TMCV",
-        "price": 400.35,
-        "change_1d_pct": -1.79,
-        "change_1w_pct": -4.6,
-        "change_1m_pct": -9.42,
+        "price": 407.65,
+        "change_1d_pct": 1.23,
+        "change_1w_pct": -1.49,
+        "change_1m_pct": -10.17,
         "yahoo_url": "https://finance.yahoo.com/quote/TMCV.NS/",
         "note": "Tata Motors Commercial Vehicles \u2014 listed Nov 2025 as a separate entity post-demerger.",
         "closes_30d": [
+          446.05,
           453.4,
           433.55,
           428.25,
@@ -205614,8 +205628,7 @@
           425.95,
           412.85,
           402.7,
-          407.65,
-          400.35
+          407.65
         ],
         "daily_closes": [
           {
@@ -206721,21 +206734,18 @@
           {
             "date": "2026-12-23",
             "close": 407.65
-          },
-          {
-            "date": "2026-12-24",
-            "close": 400.35
           }
         ]
       },
       "Ashok Leyland": {
         "ticker": "ASHOKLEY",
-        "price": 140.97,
-        "change_1d_pct": -0.73,
-        "change_1w_pct": -4.54,
-        "change_1m_pct": -10.78,
+        "price": 142.0,
+        "change_1d_pct": 0.0,
+        "change_1w_pct": -4.92,
+        "change_1m_pct": -10.52,
         "yahoo_url": "https://finance.yahoo.com/quote/ASHOKLEY.NS/",
         "closes_30d": [
+          173.9,
           173.95,
           169.2,
           167.49,
@@ -206764,8 +206774,7 @@
           146.57,
           144.05,
           142.0,
-          142.0,
-          140.97
+          142.0
         ],
         "daily_closes": [
           {
@@ -216647,21 +216656,18 @@
           {
             "date": "2026-12-23",
             "close": 142.0
-          },
-          {
-            "date": "2026-12-24",
-            "close": 140.97
           }
         ]
       },
       "Escorts Kubota": {
         "ticker": "ESCORTS",
-        "price": 2414.9,
-        "change_1d_pct": -1.93,
-        "change_1w_pct": -1.23,
-        "change_1m_pct": -0.91,
+        "price": 2462.4,
+        "change_1d_pct": 4.83,
+        "change_1w_pct": -0.31,
+        "change_1m_pct": 0.51,
         "yahoo_url": "https://finance.yahoo.com/quote/ESCORTS.NS/",
         "closes_30d": [
+          2421.7,
           2429.5,
           2401.8,
           2404.0,
@@ -216690,8 +216696,7 @@
           2388.6,
           2402.0,
           2348.9,
-          2462.4,
-          2414.9
+          2462.4
         ],
         "daily_closes": [
           {
@@ -226573,21 +226578,18 @@
           {
             "date": "2026-12-23",
             "close": 2462.4
-          },
-          {
-            "date": "2026-12-24",
-            "close": 2414.9
           }
         ]
       },
       "Action Construction Equipment": {
         "ticker": "ACE",
-        "price": 1324.7,
-        "change_1d_pct": -0.2,
-        "change_1w_pct": -1.33,
-        "change_1m_pct": 11.29,
+        "price": 1327.3,
+        "change_1d_pct": 0.56,
+        "change_1w_pct": 0.42,
+        "change_1m_pct": 11.78,
         "yahoo_url": "https://finance.yahoo.com/quote/ACE.NS/",
         "closes_30d": [
+          1165.45,
           1179.65,
           1180.0,
           1176.3,
@@ -226616,8 +226618,7 @@
           1380.9,
           1318.2,
           1319.9,
-          1327.3,
-          1324.7
+          1327.3
         ],
         "daily_closes": [
           {
@@ -236499,21 +236500,18 @@
           {
             "date": "2026-12-23",
             "close": 1327.3
-          },
-          {
-            "date": "2026-12-24",
-            "close": 1324.7
           }
         ]
       },
       "Atul Auto": {
         "ticker": "ATULAUTO",
-        "price": 378.7,
-        "change_1d_pct": -7.18,
-        "change_1w_pct": 1.42,
-        "change_1m_pct": -2.85,
+        "price": 408.0,
+        "change_1d_pct": 16.49,
+        "change_1w_pct": 7.67,
+        "change_1m_pct": 4.19,
         "yahoo_url": "https://finance.yahoo.com/quote/ATULAUTO.NS/",
         "closes_30d": [
+          406.1,
           407.55,
           398.7,
           393.8,
@@ -236542,8 +236540,7 @@
           361.35,
           352.75,
           350.25,
-          408.0,
-          378.7
+          408.0
         ],
         "daily_closes": [
           {
@@ -246425,10 +246422,6 @@
           {
             "date": "2026-12-23",
             "close": 408.0
-          },
-          {
-            "date": "2026-12-24",
-            "close": 378.7
           }
         ]
       }
@@ -247611,7 +247604,7 @@
   ],
   "news": {
     "available": true,
-    "generated_at": "2026-12-23T09:40:42.115419+00:00",
+    "generated_at": "2026-12-24T20:32:24.690327+00:00",
     "window_days": 45,
     "group_count": 6,
     "item_count": 25,
@@ -247620,6 +247613,22 @@
         "id": "pv",
         "label": "Passenger Vehicles",
         "items": [
+          {
+            "title": "Mercedes GLE, GLS Facelifts India Launch On Jan 7th, 2027 \u2013 Details",
+            "url": "https://www.rushlane.com/mercedes-gle-gls-facelifts-india-launch-on-jan-7th-2027-details-12563882.html",
+            "summary": "Updated GLE and GLS SUVs are being introduced in India, around nine months after their global debut The post Mercedes GLE, GLS Facelifts India Launch On Jan 7th, 2027 \u2013 Details appeared first on RushLane .",
+            "source": "RushLane",
+            "published_at": "2026-12-24T03:24:13+00:00",
+            "published_display": "24 Dec 2026",
+            "importance_score": 8,
+            "segment_tags": [
+              "Passenger Vehicles",
+              "Luxury"
+            ],
+            "signal_tags": [
+              "Product / Launch"
+            ]
+          },
           {
             "title": "AISIN ASK India Enters Passenger Vehicle Engine Oil Market",
             "url": "https://www.autocarpro.in/news/aisin-ask-india-enters-passenger-vehicle-engine-oil-market-136722",
@@ -247653,38 +247662,6 @@
             ]
           },
           {
-            "title": "Maruti Samurai Name Likely For Upcoming YMC Electric Car \u2013 Spied During TVC Shoot",
-            "url": "https://www.rushlane.com/maruti-samurai-name-likely-for-upcoming-ymc-electric-car-12563822.html",
-            "summary": "Internally codenamed YMC, Maruti's upcoming five-seater electric car will be based on eVitara and will feature larger dimensions. The post Maruti Samurai Name Likely For Upcoming YMC Electric Car \u2013 Spied During TVC Shoot appeared first on RushLane .",
-            "source": "RushLane",
-            "published_at": "2026-12-22T15:47:50+00:00",
-            "published_display": "22 Dec 2026",
-            "importance_score": 6,
-            "segment_tags": [
-              "Passenger Vehicles",
-              "EV"
-            ],
-            "signal_tags": [
-              "General"
-            ]
-          },
-          {
-            "title": "Mahindra Beacon Electric SUV New Teaser Reveals Exterior Design",
-            "url": "https://www.rushlane.com/mahindra-beacon-electric-suv-new-teaser-reveals-exterior-design-12563804.html",
-            "summary": "Mahindra\u2019s upcoming flagship electric SUV showcases distinctive LED lighting, pop-out door handles, a massive glass roof and an imposing road presence. The post Mahindra Beacon Electric SUV New Teaser Reveals Exterior Design appeared first on RushLane .",
-            "source": "RushLane",
-            "published_at": "2026-12-22T13:28:32+00:00",
-            "published_display": "22 Dec 2026",
-            "importance_score": 6,
-            "segment_tags": [
-              "Passenger Vehicles",
-              "EV"
-            ],
-            "signal_tags": [
-              "General"
-            ]
-          },
-          {
             "title": "Tata Punch sells 100,000 units in 5 months, races past 900,000 milestone",
             "url": "https://www.autocarpro.in/analysis-sales/tata-punch-sells-100000-units-in-5-months-races-past-900000-milestone-136710",
             "summary": "The Tata Punch compact SUV has crossed cumulative domestic market sales of 900,000 units in early December 2026. From launch in October 2021 till end-November 2026, the Punch sold 897,834 units, with the remaining 2,166 units needed to surpass the 900,000-units milestone achieved in the first few days of this month (December).",
@@ -247698,6 +247675,22 @@
             "signal_tags": [
               "Product / Launch",
               "Monthly Sales / Demand"
+            ]
+          },
+          {
+            "title": "From Scooter to Small Car: Can India Write the Standard for Frugal Software-Defined Vehicles?",
+            "url": "https://evreporter.com/from-scooter-to-small-car-can-india-write-the-standard-for-frugal-software-defined-vehicles",
+            "summary": "The post From Scooter to Small Car: Can India Write the Standard for Frugal Software-Defined Vehicles? appeared first at EVreporter on EVreporter .",
+            "source": "EVReporter",
+            "published_at": "2026-12-04T12:01:10+00:00",
+            "published_display": "04 Dec 2026",
+            "importance_score": 6,
+            "segment_tags": [
+              "Passenger Vehicles",
+              "Two-Wheelers"
+            ],
+            "signal_tags": [
+              "Supply Chain / Components"
             ]
           }
         ]
@@ -247723,20 +247716,19 @@
             ]
           },
           {
-            "title": "Motovolt Mobility Launches URBN X Electric Two-Wheeler at \u20b957,999",
-            "url": "https://evreporter.com/motovolt-mobility-launches-urbn-x-electric-two-wheeler-at-%e2%82%b957999",
-            "summary": "The post Motovolt Mobility Launches URBN X Electric Two-Wheeler at \u20b957,999 appeared first at EVreporter on EVreporter . A Kolkata-based electric mobility company, Motovolt Mobility has launched URBN X, a low-speed electric two-wheeler priced at \u20b959,999 (ex-showroom, Delhi). The post Motovolt Mobility Launches URBN X Electric Two-Wheeler at \u20b957,999 appeared first at EVreporter on EVreporter .",
-            "source": "EVReporter",
-            "published_at": "2026-12-01T08:35:29+00:00",
-            "published_display": "01 Dec 2026",
-            "importance_score": 7,
+            "title": "Scooters Eat Into Motorcycle Market Share, EVs to Help Sales Cross 10 Million Units in FY2027",
+            "url": "https://www.autocarpro.in/analysis-sales/scooters-eat-into-motorcycle-market-share-evs-to-help-sales-cross-10-million-units-in-fy2027-136790",
+            "summary": "The Indian scooter industry is on a roll. Between April-November 2026, this segment has witnessed wholesales of 6.81 million units, up 28% YoY (April-November 2025: 5.39 million units) and averaged monthly sales of 851,665 units.",
+            "source": "Autocar Professional Sales",
+            "published_at": "2026-12-24T04:51:46+00:00",
+            "published_display": "24 Dec 2026",
+            "importance_score": 6,
             "segment_tags": [
               "Two-Wheelers",
               "EV"
             ],
             "signal_tags": [
-              "Product / Launch",
-              "Supply Chain / Components"
+              "Monthly Sales / Demand"
             ]
           },
           {
@@ -247755,22 +247747,6 @@
             ]
           },
           {
-            "title": "From Scooter to Small Car: Can India Write the Standard for Frugal Software-Defined Vehicles?",
-            "url": "https://evreporter.com/from-scooter-to-small-car-can-india-write-the-standard-for-frugal-software-defined-vehicles",
-            "summary": "The post From Scooter to Small Car: Can India Write the Standard for Frugal Software-Defined Vehicles? appeared first at EVreporter on EVreporter .",
-            "source": "EVReporter",
-            "published_at": "2026-12-04T12:01:10+00:00",
-            "published_display": "04 Dec 2026",
-            "importance_score": 6,
-            "segment_tags": [
-              "Passenger Vehicles",
-              "Two-Wheelers"
-            ],
-            "signal_tags": [
-              "Supply Chain / Components"
-            ]
-          },
-          {
             "title": "India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026",
             "url": "https://evreporter.com/india-ice-vs-ev-sales-for-top-2w-3w-4w-oems-in-november-2026",
             "summary": "The post India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026 appeared first at EVreporter on EVreporter . In November 2026, EV penetration in the Indian two-wheeler market stood at 6.6%, while electric three-wheelers accounted for 57.5% of The post India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026 appeared first at EVreporter on EVreporter .",
@@ -247785,6 +247761,21 @@
             ],
             "signal_tags": [
               "Supply Chain / Components"
+            ]
+          },
+          {
+            "title": "TVS Apache RTE Race Bike Sets Two New Performance Records \u2013 Details",
+            "url": "https://www.rushlane.com/tvs-apache-rte-race-bike-sets-two-new-performance-records-details-12563909.html",
+            "summary": "At the TAAL track in Hosur, on December 19th and 23rd, TVS Racing clocked two new performance records with their Apache RTE race bike The post TVS Apache RTE Race Bike Sets Two New Performance Records \u2013 Details appeared first on RushLane .",
+            "source": "RushLane",
+            "published_at": "2026-12-24T10:50:11+00:00",
+            "published_display": "24 Dec 2026",
+            "importance_score": 5,
+            "segment_tags": [
+              "Two-Wheelers"
+            ],
+            "signal_tags": [
+              "General"
             ]
           }
         ]
@@ -247864,6 +247855,23 @@
             ]
           },
           {
+            "title": "Goodyear Brings SightLine Aquaplaning Detection Tech to NIO ET5T",
+            "url": "https://www.autocarpro.in/news/goodyear-brings-sightline-aquaplaning-detection-tech-to-nio-et5t-136748",
+            "summary": "Goodyear announced that it has collaborated with Chinese electric vehicle manufacturer NIO to deploy its Goodyear SightLine tyre intelligence technology on the NIO ET5T. Unveiled at NIO Day 2026, the system uses proprietary software paired with data from the vehicle's existing sensors to provide real-time insights on tyre health, available grip and road conditions.",
+            "source": "Autocar Professional Components",
+            "published_at": "2026-12-22T12:04:17+00:00",
+            "published_display": "22 Dec 2026",
+            "importance_score": 7,
+            "segment_tags": [
+              "EV",
+              "Components"
+            ],
+            "signal_tags": [
+              "Product / Launch",
+              "Supply Chain / Components"
+            ]
+          },
+          {
             "title": "Baaz Unveils Baaz 2.0 Mobility Infrastructure Stack for Gig Delivery Riders",
             "url": "https://evreporter.com/baaz-unveils-baaz-2-0-mobility-infrastructure-stack-for-gig-delivery-riders",
             "summary": "The post Baaz Unveils Baaz 2.0 Mobility Infrastructure Stack for Gig Delivery Riders appeared first at EVreporter on EVreporter . Baaz, a Gurugram-based electric mobility infrastructure company, has unveiled Baaz 2.0, an integrated mobility platform for India\u2019s gig delivery sector. The post Baaz Unveils Baaz 2.0 Mobility Infrastructure Stack for Gig Delivery Riders appeared first at EVreporter on EVreporter .",
@@ -247912,23 +247920,6 @@
               "Product / Launch",
               "Supply Chain / Components"
             ]
-          },
-          {
-            "title": "Hala Mobility Unveils OMIGO and OMAX Electric 2Ws for Commercial Applications",
-            "url": "https://evreporter.com/hala-mobility-unveils-omigo-and-omax-electric-2ws-for-commercial-applications",
-            "summary": "The post Hala Mobility Unveils OMIGO and OMAX Electric 2Ws for Commercial Applications appeared first at EVreporter on EVreporter . Hala Mobility, a Hyderabad-based EV-as-a-Service company focused on commercial and last-mile mobility, has unveiled two electric two-wheelers, OMIGO and OMAX, The post Hala Mobility Unveils OMIGO and OMAX Electric 2Ws for Commercial Applications appeared first at EVreporter on EVrepor...",
-            "source": "EVReporter",
-            "published_at": "2026-12-02T07:50:42+00:00",
-            "published_display": "02 Dec 2026",
-            "importance_score": 7,
-            "segment_tags": [
-              "Two-Wheelers",
-              "EV"
-            ],
-            "signal_tags": [
-              "Product / Launch",
-              "Supply Chain / Components"
-            ]
           }
         ]
       },
@@ -247936,6 +247927,23 @@
         "id": "components",
         "label": "Components",
         "items": [
+          {
+            "title": "Bounce Raises $27 Million in Funding Round Led by Sofina",
+            "url": "https://evreporter.com/bounce-raises-27-million-in-funding-round-led-by-sofina",
+            "summary": "The post Bounce Raises $27 Million in Funding Round Led by Sofina appeared first at EVreporter on EVreporter . Bengaluru-based electric two-wheeler startup company Bounce has raised $27 million (approximately \u20b9245 crore) in an equity funding round led by The post Bounce Raises $27 Million in Funding Round Led by Sofina appeared first at EVreporter on EVreporter .",
+            "source": "EVReporter",
+            "published_at": "2026-12-24T06:31:35+00:00",
+            "published_display": "24 Dec 2026",
+            "importance_score": 8,
+            "segment_tags": [
+              "Two-Wheelers",
+              "EV"
+            ],
+            "signal_tags": [
+              "Funding / M&A",
+              "Supply Chain / Components"
+            ]
+          },
           {
             "title": "Continental to Supply EcoContact 7 Tyres for Skoda Epiq EV",
             "url": "https://www.autocarpro.in/news/continental-to-supply-ecocontact-7-tyres-for-skoda-epiq-ev-136727",
@@ -247955,13 +247963,13 @@
             ]
           },
           {
-            "title": "Dynolt Raises $5 Million in Pre-Series A Funding Round",
-            "url": "https://evreporter.com/dynolt-raises-5-million-in-pre-series-a-funding-round",
-            "summary": "The post Dynolt Raises $5 Million in Pre-Series A Funding Round appeared first at EVreporter on EVreporter . Dynolt, a Bengaluru-based power electronics design and manufacturing company, has raised $5 million in a Pre-Series A funding round led The post Dynolt Raises $5 Million in Pre-Series A Funding Round appeared first at EVreporter on EVreporter .",
-            "source": "EVReporter",
-            "published_at": "2026-12-16T09:56:37+00:00",
-            "published_display": "16 Dec 2026",
-            "importance_score": 8,
+            "title": "Exclusive: ASK AISIN Expects Most Aftermarket Parts to Be Made in India Within 3 Years",
+            "url": "https://www.autocarpro.in/news/exclusive-ask-aisin-expects-most-aftermarket-parts-to-be-made-in-india-within-3-years-136766",
+            "summary": "AISIN ASK India Private Limited, the joint venture between ASK Automotive and Japan\u2019s AISIN Group companies, expects most of its aftermarket parts to be manufactured in India within the next three years. AISIN is exploring potential manufacturing locations in the country and working on the local development of components currently sourced from overseas.",
+            "source": "Autocar Professional Components",
+            "published_at": "2026-12-23T09:28:22+00:00",
+            "published_display": "23 Dec 2026",
+            "importance_score": 7,
             "segment_tags": [
               "Components"
             ],
@@ -248002,23 +248010,6 @@
               "Capacity / Capex",
               "Supply Chain / Components",
               "Input Costs / Commodities"
-            ]
-          },
-          {
-            "title": "Goodyear Brings SightLine Aquaplaning Detection Tech to NIO ET5T",
-            "url": "https://www.autocarpro.in/news/goodyear-brings-sightline-aquaplaning-detection-tech-to-nio-et5t-136748",
-            "summary": "Goodyear announced that it has collaborated with Chinese electric vehicle manufacturer NIO to deploy its Goodyear SightLine tyre intelligence technology on the NIO ET5T. Unveiled at NIO Day 2026, the system uses proprietary software paired with data from the vehicle's existing sensors to provide real-time insights on tyre health, available grip and road conditions.",
-            "source": "Autocar Professional Components",
-            "published_at": "2026-12-22T12:04:17+00:00",
-            "published_display": "22 Dec 2026",
-            "importance_score": 7,
-            "segment_tags": [
-              "EV",
-              "Components"
-            ],
-            "signal_tags": [
-              "Product / Launch",
-              "Supply Chain / Components"
             ]
           }
         ]
@@ -248080,9 +248071,9 @@
         "Autocar Professional EV"
       ],
       "duplicates_removed": 0,
-      "unmapped_articles": 41,
+      "unmapped_articles": 42,
       "filtered_low_signal": 0,
-      "kept_articles": 56
+      "kept_articles": 57
     }
   },
   "qa": [
