@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:01:24.701027+00:00",
+  "generated_at": "2026-12-25T20:29:53.696482+00:00",
   "as_of_date": "2026-12-07",
   "title": "India Auto Demand Monitor",
   "subtitle": "Official-first dashboard for listed Indian auto and auto-component investors.",
@@ -123318,10 +123318,23 @@
     "recent_launches": {
       "available": true,
       "title": "Recent Launches",
-      "generated_at": "2026-12-25T10:01:08.689041+00:00",
+      "generated_at": "2026-12-25T20:29:33.161223+00:00",
       "window_days": 30,
-      "item_count": 1,
+      "item_count": 2,
       "items": [
+        {
+          "title": "Next Gen Bajaj Pulsar 220F Launch In Early 2027 \u2013 TFT, Maps, USD",
+          "summary": "Bajaj Auto is set to update its flagship Classic Pulsar, the Pulsar 220F, with a new generation treatment and is likely to launch early 2027 The post Next Gen Bajaj Pulsar 220F Launch In Early 2027 \u2013 TFT, Maps, USD appeared first on RushLane .",
+          "url": "https://www.rushlane.com/next-gen-bajaj-pulsar-220f-launch-in-early-2027-tft-maps-usd-12563976.html",
+          "source": "RushLane",
+          "published_at": "2026-12-25T12:56:03+00:00",
+          "published_display": "25 Dec 2026",
+          "company": "Bajaj Auto",
+          "tone": "tw",
+          "scope": "listed",
+          "segment_tags": [],
+          "image_url": "https://www.rushlane.com/wp-content/uploads/2025/12/2026-bajaj-pulsar-220-reach-showrooms-9.jpg"
+        },
         {
           "title": "Kia To Unveil PBV, AI And Robotics Strategy At CES 2027",
           "summary": "Kia Corporation will present its future mobility strategy at the Consumer Electronics Show (CES) 2027 in Las Vegas, bringing together its Platform Beyond Vehicle (PBV) business, artificial intelligence (AI) and robotics initiatives. The company will outline how these technologies will be integrated across vehicle applications, logistics operations and urban environments.",
@@ -123340,6 +123353,14 @@
       ],
       "companies": [
         {
+          "company": "Bajaj Auto",
+          "tone": "tw",
+          "scope": "listed",
+          "count": 1,
+          "latest_published_at": "2026-12-25T12:56:03+00:00",
+          "latest_title": "Next Gen Bajaj Pulsar 220F Launch In Early 2027 \u2013 TFT, Maps, USD"
+        },
+        {
           "company": "Kia India",
           "tone": "pv",
           "scope": "tracked",
@@ -123350,7 +123371,7 @@
       ],
       "source_meta": {
         "name": "RushLane / ET Auto / Autocar Pro / EVReporter",
-        "latest_release_date": "2026-12-21"
+        "latest_release_date": "2026-12-25"
       }
     }
   },
@@ -247615,31 +247636,15 @@
   ],
   "news": {
     "available": true,
-    "generated_at": "2026-12-24T20:32:24.690327+00:00",
+    "generated_at": "2026-12-25T20:29:11.879081+00:00",
     "window_days": 45,
     "group_count": 6,
-    "item_count": 25,
+    "item_count": 24,
     "groups": [
       {
         "id": "pv",
         "label": "Passenger Vehicles",
         "items": [
-          {
-            "title": "Mercedes GLE, GLS Facelifts India Launch On Jan 7th, 2027 \u2013 Details",
-            "url": "https://www.rushlane.com/mercedes-gle-gls-facelifts-india-launch-on-jan-7th-2027-details-12563882.html",
-            "summary": "Updated GLE and GLS SUVs are being introduced in India, around nine months after their global debut The post Mercedes GLE, GLS Facelifts India Launch On Jan 7th, 2027 \u2013 Details appeared first on RushLane .",
-            "source": "RushLane",
-            "published_at": "2026-12-24T03:24:13+00:00",
-            "published_display": "24 Dec 2026",
-            "importance_score": 8,
-            "segment_tags": [
-              "Passenger Vehicles",
-              "Luxury"
-            ],
-            "signal_tags": [
-              "Product / Launch"
-            ]
-          },
           {
             "title": "AISIN ASK India Enters Passenger Vehicle Engine Oil Market",
             "url": "https://www.autocarpro.in/news/aisin-ask-india-enters-passenger-vehicle-engine-oil-market-136722",
@@ -247703,6 +247708,23 @@
             "signal_tags": [
               "Supply Chain / Components"
             ]
+          },
+          {
+            "title": "New Hyundai Bayon midsize SUV sells 3,449 units in first month",
+            "url": "https://www.autocarpro.in/analysis-sales/new-hyundai-bayon-midsize-suv-sells-3449-units-in-first-month-135958",
+            "summary": "Hyundai Motor India\u2019s recently launched Bayon midsize SUV opened its domestic market sales account with factory dispatches (wholesales) of 3,449 units in October. In the process, the newest Hyundai SUV in town contributed 5% to the company\u2019s highest-ever passenger vehicle wholesales of 62,799 units, up 17% YoY, and 8% to dispatches of 43,689 utility vehicles, up 16% YoY.",
+            "source": "Autocar Professional Sales",
+            "published_at": "2026-11-17T03:51:22+00:00",
+            "published_display": "17 Nov 2026",
+            "importance_score": 6,
+            "segment_tags": [
+              "Passenger Vehicles"
+            ],
+            "signal_tags": [
+              "Capacity / Capex",
+              "Product / Launch",
+              "Monthly Sales / Demand"
+            ]
           }
         ]
       },
@@ -247743,21 +247765,6 @@
             ]
           },
           {
-            "title": "200-350cc Motorcycle Sales Nov 2026 \u2013 Ronin, Pulsar, KTM, Apache, Rebel, V Strom, Avenger, Xtreme",
-            "url": "https://www.rushlane.com/200-350cc-motorcycle-sales-nov-2026-ronin-pulsar-ktm-apache-rebel-v-strom-avenger-xtreme-12563851.html",
-            "summary": "TVS Ronin led the 205-340cc motorcycle segment with a commanding 39.89% market share in November 2026 - Honda Rebel 300 joined the list for first time. The post 200-350cc Motorcycle Sales Nov 2026 \u2013 Ronin, Pulsar, KTM, Apache, Rebel, V Strom, Avenger, Xtreme appeared first on RushLane .",
-            "source": "RushLane",
-            "published_at": "2026-12-23T06:06:22+00:00",
-            "published_display": "23 Dec 2026",
-            "importance_score": 6,
-            "segment_tags": [
-              "Two-Wheelers"
-            ],
-            "signal_tags": [
-              "General"
-            ]
-          },
-          {
             "title": "India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026",
             "url": "https://evreporter.com/india-ice-vs-ev-sales-for-top-2w-3w-4w-oems-in-november-2026",
             "summary": "The post India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026 appeared first at EVreporter on EVreporter . In November 2026, EV penetration in the Indian two-wheeler market stood at 6.6%, while electric three-wheelers accounted for 57.5% of The post India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026 appeared first at EVreporter on EVreporter .",
@@ -247772,6 +247779,21 @@
             ],
             "signal_tags": [
               "Supply Chain / Components"
+            ]
+          },
+          {
+            "title": "New Royal Enfield Roadster Spied \u2013 RE\u2019s First 250cc?",
+            "url": "https://www.rushlane.com/new-royal-enfield-roadster-spied-res-first-250cc-12563953.html",
+            "summary": "Ahead of its launch, a new Royal Enfield bike has been spied in full camouflage, suggesting it could be the company's upcoming 250cc offering The post New Royal Enfield Roadster Spied \u2013 RE\u2019s First 250cc? appeared first on RushLane .",
+            "source": "RushLane",
+            "published_at": "2026-12-25T06:14:46+00:00",
+            "published_display": "25 Dec 2026",
+            "importance_score": 5,
+            "segment_tags": [
+              "Two-Wheelers"
+            ],
+            "signal_tags": [
+              "Product / Launch"
             ]
           },
           {
@@ -247866,6 +247888,22 @@
             ]
           },
           {
+            "title": "Mahindra Beacon Spied With 5 Screens, Digital ORVM Before 11th Jan Launch",
+            "url": "https://www.rushlane.com/mahindra-beacon-spied-with-5-screens-digital-orvm-before-11th-jan-launch-12563967.html",
+            "summary": "Latest spy shots of upcoming Mahindra Beacon flagship electric SUV confirm the presence of 5 screens inside, two dedicated for Digital ORVMs The post Mahindra Beacon Spied With 5 Screens, Digital ORVM Before 11th Jan Launch appeared first on RushLane .",
+            "source": "RushLane",
+            "published_at": "2026-12-25T07:44:46+00:00",
+            "published_display": "25 Dec 2026",
+            "importance_score": 7,
+            "segment_tags": [
+              "Passenger Vehicles",
+              "EV"
+            ],
+            "signal_tags": [
+              "Product / Launch"
+            ]
+          },
+          {
             "title": "Goodyear Brings SightLine Aquaplaning Detection Tech to NIO ET5T",
             "url": "https://www.autocarpro.in/news/goodyear-brings-sightline-aquaplaning-detection-tech-to-nio-et5t-136748",
             "summary": "Goodyear announced that it has collaborated with Chinese electric vehicle manufacturer NIO to deploy its Goodyear SightLine tyre intelligence technology on the NIO ET5T. Unveiled at NIO Day 2026, the system uses proprietary software paired with data from the vehicle's existing sensors to provide real-time insights on tyre health, available grip and road conditions.",
@@ -247876,22 +247914,6 @@
             "segment_tags": [
               "EV",
               "Components"
-            ],
-            "signal_tags": [
-              "Product / Launch",
-              "Supply Chain / Components"
-            ]
-          },
-          {
-            "title": "Baaz Unveils Baaz 2.0 Mobility Infrastructure Stack for Gig Delivery Riders",
-            "url": "https://evreporter.com/baaz-unveils-baaz-2-0-mobility-infrastructure-stack-for-gig-delivery-riders",
-            "summary": "The post Baaz Unveils Baaz 2.0 Mobility Infrastructure Stack for Gig Delivery Riders appeared first at EVreporter on EVreporter . Baaz, a Gurugram-based electric mobility infrastructure company, has unveiled Baaz 2.0, an integrated mobility platform for India\u2019s gig delivery sector. The post Baaz Unveils Baaz 2.0 Mobility Infrastructure Stack for Gig Delivery Riders appeared first at EVreporter on EVreporter .",
-            "source": "EVReporter",
-            "published_at": "2026-12-17T09:34:24+00:00",
-            "published_display": "17 Dec 2026",
-            "importance_score": 7,
-            "segment_tags": [
-              "EV"
             ],
             "signal_tags": [
               "Product / Launch",
@@ -248044,22 +248066,6 @@
               "Policy / Regulation",
               "Supply Chain / Components"
             ]
-          },
-          {
-            "title": "Government, Jindal Naveen Avsar Sign \u20b9320 Crore Agreement for Haryana ITI Cluster",
-            "url": "https://www.autocarpro.in/news/government-jindal-naveen-avsar-sign-rs-320-crore-agreement-for-haryana-iti-cluster-136697",
-            "summary": "The Ministry of Skill Development and Entrepreneurship (MSDE), the Government of Haryana and Jindal Naveen Avsar Limited have signed a Shareholders\u2019 Agreement for the \u20b9320 crore Kurukshetra Industrial Training Institute (ITI) Cluster under the Pradhan Mantri Skilling and Employability Transformation through Upgraded ITIs (PM-SETU) scheme. The agreement was signed at Kaushal Bhawan, New Delhi, on December 18, estab...",
-            "source": "Autocar Professional Components",
-            "published_at": "2026-12-19T16:14:50+00:00",
-            "published_display": "19 Dec 2026",
-            "importance_score": 5,
-            "segment_tags": [
-              "General"
-            ],
-            "signal_tags": [
-              "Policy / Regulation",
-              "Supply Chain / Components"
-            ]
           }
         ]
       }
@@ -248082,7 +248088,7 @@
         "Autocar Professional EV"
       ],
       "duplicates_removed": 0,
-      "unmapped_articles": 42,
+      "unmapped_articles": 43,
       "filtered_low_signal": 0,
       "kept_articles": 57
     }
