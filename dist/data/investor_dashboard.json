@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:29:53.696482+00:00",
+  "generated_at": "2026-12-26T09:31:54.700048+00:00",
   "as_of_date": "2026-12-07",
   "title": "India Auto Demand Monitor",
   "subtitle": "Official-first dashboard for listed Indian auto and auto-component investors.",
@@ -50311,7 +50311,7 @@
         "default_company": "Tata Motors",
         "source_meta": {
           "name": "World Bank Commodity Markets \u2014 Pink Sheet (Monthly Prices)",
-          "latest_release_date": "2026-12-25",
+          "latest_release_date": "2026-12-26",
           "url": "https://www.worldbank.org/en/research/commodity-markets",
           "note": "Monthly nominal USD commodity prices ingested from the local data/raw_material_pink_sheet.xlsx (World Bank CMO-Historical-Data-Monthly). Aluminum / Copper / Nickel / Lead are LME spot. Iron Ore is the 62% Fe CFR China benchmark. Natural Rubber is TSR20 USD/kg."
         },
@@ -123318,10 +123318,25 @@
     "recent_launches": {
       "available": true,
       "title": "Recent Launches",
-      "generated_at": "2026-12-25T20:29:33.161223+00:00",
+      "generated_at": "2026-12-26T09:31:39.621013+00:00",
       "window_days": 30,
-      "item_count": 2,
+      "item_count": 3,
       "items": [
+        {
+          "title": "2027 Maruti Car Launches \u2013 Fronx, WagonR, YMC, Y43, G Vitara, Jimny",
+          "summary": "Maruti Suzuki is set to further strengthen its SUV portfolio with the Fronx facelift, Grand Vitara facelift and new Y43 compact SUV planned for launch The post 2027 Maruti Car Launches \u2013 Fronx, WagonR, YMC, Y43, G Vitara, Jimny appeared first on RushLane .",
+          "url": "https://www.rushlane.com/2027-maruti-car-launches-fronx-wagonr-ymc-y43-g-vitara-jimny-12563582.html",
+          "source": "RushLane",
+          "published_at": "2026-12-26T06:06:20+00:00",
+          "published_display": "26 Dec 2026",
+          "company": "Maruti Suzuki",
+          "tone": "pv",
+          "scope": "listed",
+          "segment_tags": [
+            "Passenger Vehicles"
+          ],
+          "image_url": "https://www.rushlane.com/wp-content/uploads/2026/12/maruti-samurai-electric-car-spied-7.jpg"
+        },
         {
           "title": "Next Gen Bajaj Pulsar 220F Launch In Early 2027 \u2013 TFT, Maps, USD",
           "summary": "Bajaj Auto is set to update its flagship Classic Pulsar, the Pulsar 220F, with a new generation treatment and is likely to launch early 2027 The post Next Gen Bajaj Pulsar 220F Launch In Early 2027 \u2013 TFT, Maps, USD appeared first on RushLane .",
@@ -123353,6 +123368,14 @@
       ],
       "companies": [
         {
+          "company": "Maruti Suzuki",
+          "tone": "pv",
+          "scope": "listed",
+          "count": 1,
+          "latest_published_at": "2026-12-26T06:06:20+00:00",
+          "latest_title": "2027 Maruti Car Launches \u2013 Fronx, WagonR, YMC, Y43, G Vitara, Jimny"
+        },
+        {
           "company": "Bajaj Auto",
           "tone": "tw",
           "scope": "listed",
@@ -123371,13 +123394,13 @@
       ],
       "source_meta": {
         "name": "RushLane / ET Auto / Autocar Pro / EVReporter",
-        "latest_release_date": "2026-12-25"
+        "latest_release_date": "2026-12-26"
       }
     }
   },
   "macro_indicators": {
     "available": true,
-    "as_of_date": "2026-12-25",
+    "as_of_date": "2026-12-26",
     "source_note": "Live updates: USD/INR via Yahoo Finance, fuel prices via Goodreturns. Repo rate manually updated on RBI MPC announcements.",
     "indicators": [
       {
@@ -133907,7 +133930,7 @@
             "close": 92.849
           },
           {
-            "date": "2026-12-25",
+            "date": "2026-12-26",
             "close": 92.93
           }
         ]
@@ -133916,7 +133939,7 @@
   },
   "oem_stocks": {
     "available": true,
-    "as_of_date": "2026-12-25",
+    "as_of_date": "2026-12-26",
     "currency": "INR",
     "exchange": "NSE",
     "source_note": "Live closing prices from Yahoo Finance NSE feeds. 1D / 1W / 1M deltas computed from the daily candles (5 / 21 trading-day lookback).",
@@ -246461,7 +246484,7 @@
   },
   "earnings_calendar": {
     "available": true,
-    "as_of_date": "2026-12-25",
+    "as_of_date": "2026-12-26",
     "source_note": "Auto-extended by the NSE corporate-filings scraper (scripts/refresh_earnings_calendar.py). Hand-seeded fallbacks remain when NSE is unreachable.",
     "next_14_days": [],
     "upcoming_all": [
@@ -247636,10 +247659,10 @@
   ],
   "news": {
     "available": true,
-    "generated_at": "2026-12-25T20:29:11.879081+00:00",
+    "generated_at": "2026-12-26T09:31:21.810586+00:00",
     "window_days": 45,
-    "group_count": 6,
-    "item_count": 24,
+    "group_count": 5,
+    "item_count": 23,
     "groups": [
       {
         "id": "pv",
@@ -247663,6 +247686,53 @@
             ]
           },
           {
+            "title": "JSW Motors Launches Combat Plug-in Hybrid Electric SUV in India, Prices Start at \u20b940.99 Lakh",
+            "url": "https://evreporter.com/jsw-motors-launches-combat-plug-in-hybrid-electric-suv-in-india-prices-start-at-%e2%82%b940-99-lakh",
+            "summary": "The post JSW Motors Launches Combat Plug-in Hybrid Electric SUV in India, Prices Start at \u20b940.99 Lakh appeared first at EVreporter on EVreporter . JSW Motors, part of the JSW Group, has entered the Indian passenger vehicle market with the launch of its first The post JSW Motors Launches Combat Plug-in Hybrid Electric SUV in India, Prices Start at \u20b940.99 Lakh appeared first at EVreporter on EVreporter .",
+            "source": "EVReporter",
+            "published_at": "2026-12-04T05:33:27+00:00",
+            "published_display": "04 Dec 2026",
+            "importance_score": 7,
+            "segment_tags": [
+              "Passenger Vehicles",
+              "EV"
+            ],
+            "signal_tags": [
+              "Product / Launch",
+              "Supply Chain / Components"
+            ]
+          },
+          {
+            "title": "Top 20 CNG Cars Nov 2026 \u2013 Ertiga, Brezza, Nexon, Aura, Exter, Clavis, Vitara, Aeris, XUV 3XO",
+            "url": "https://www.rushlane.com/top-20-cng-cars-nov-2026-ertiga-brezza-nexon-aura-exter-12564002.html",
+            "summary": "Maruti Suzuki swept the top five positions in November 2026, while Hyundai Aura recorded the highest CNG share The post Top 20 CNG Cars Nov 2026 \u2013 Ertiga, Brezza, Nexon, Aura, Exter, Clavis, Vitara, Aeris, XUV 3XO appeared first on RushLane .",
+            "source": "RushLane",
+            "published_at": "2026-12-26T06:09:57+00:00",
+            "published_display": "26 Dec 2026",
+            "importance_score": 6,
+            "segment_tags": [
+              "Passenger Vehicles"
+            ],
+            "signal_tags": [
+              "General"
+            ]
+          },
+          {
+            "title": "2027 Maruti Car Launches \u2013 Fronx, WagonR, YMC, Y43, G Vitara, Jimny",
+            "url": "https://www.rushlane.com/2027-maruti-car-launches-fronx-wagonr-ymc-y43-g-vitara-jimny-12563582.html",
+            "summary": "Maruti Suzuki is set to further strengthen its SUV portfolio with the Fronx facelift, Grand Vitara facelift and new Y43 compact SUV planned for launch The post 2027 Maruti Car Launches \u2013 Fronx, WagonR, YMC, Y43, G Vitara, Jimny appeared first on RushLane .",
+            "source": "RushLane",
+            "published_at": "2026-12-26T06:06:20+00:00",
+            "published_display": "26 Dec 2026",
+            "importance_score": 6,
+            "segment_tags": [
+              "Passenger Vehicles"
+            ],
+            "signal_tags": [
+              "Product / Launch"
+            ]
+          },
+          {
             "title": "Kia India annual sales cross 300,000 for the first time since market entry in 2019",
             "url": "https://www.autocarpro.in/analysis-sales/kia-india-annual-sales-cross-300000-for-the-first-time-since-market-entry-in-2019-136755",
             "summary": "Having registered its highest-ever November wholesales of 27,402 passenger vehicles, Kia India also notched another milestone last month. The Indian arm of the Korean auto major has surpassed annual sales of 300,000 units for the first time in a calendar year since its market entry in August 2019.",
@@ -247674,55 +247744,6 @@
               "Passenger Vehicles"
             ],
             "signal_tags": [
-              "Monthly Sales / Demand"
-            ]
-          },
-          {
-            "title": "Tata Punch sells 100,000 units in 5 months, races past 900,000 milestone",
-            "url": "https://www.autocarpro.in/analysis-sales/tata-punch-sells-100000-units-in-5-months-races-past-900000-milestone-136710",
-            "summary": "The Tata Punch compact SUV has crossed cumulative domestic market sales of 900,000 units in early December 2026. From launch in October 2021 till end-November 2026, the Punch sold 897,834 units, with the remaining 2,166 units needed to surpass the 900,000-units milestone achieved in the first few days of this month (December).",
-            "source": "Autocar Professional Sales",
-            "published_at": "2026-12-21T03:19:01+00:00",
-            "published_display": "21 Dec 2026",
-            "importance_score": 6,
-            "segment_tags": [
-              "Passenger Vehicles"
-            ],
-            "signal_tags": [
-              "Product / Launch",
-              "Monthly Sales / Demand"
-            ]
-          },
-          {
-            "title": "From Scooter to Small Car: Can India Write the Standard for Frugal Software-Defined Vehicles?",
-            "url": "https://evreporter.com/from-scooter-to-small-car-can-india-write-the-standard-for-frugal-software-defined-vehicles",
-            "summary": "The post From Scooter to Small Car: Can India Write the Standard for Frugal Software-Defined Vehicles? appeared first at EVreporter on EVreporter .",
-            "source": "EVReporter",
-            "published_at": "2026-12-04T12:01:10+00:00",
-            "published_display": "04 Dec 2026",
-            "importance_score": 6,
-            "segment_tags": [
-              "Passenger Vehicles",
-              "Two-Wheelers"
-            ],
-            "signal_tags": [
-              "Supply Chain / Components"
-            ]
-          },
-          {
-            "title": "New Hyundai Bayon midsize SUV sells 3,449 units in first month",
-            "url": "https://www.autocarpro.in/analysis-sales/new-hyundai-bayon-midsize-suv-sells-3449-units-in-first-month-135958",
-            "summary": "Hyundai Motor India\u2019s recently launched Bayon midsize SUV opened its domestic market sales account with factory dispatches (wholesales) of 3,449 units in October. In the process, the newest Hyundai SUV in town contributed 5% to the company\u2019s highest-ever passenger vehicle wholesales of 62,799 units, up 17% YoY, and 8% to dispatches of 43,689 utility vehicles, up 16% YoY.",
-            "source": "Autocar Professional Sales",
-            "published_at": "2026-11-17T03:51:22+00:00",
-            "published_display": "17 Nov 2026",
-            "importance_score": 6,
-            "segment_tags": [
-              "Passenger Vehicles"
-            ],
-            "signal_tags": [
-              "Capacity / Capex",
-              "Product / Launch",
               "Monthly Sales / Demand"
             ]
           }
@@ -247765,6 +247786,22 @@
             ]
           },
           {
+            "title": "From Scooter to Small Car: Can India Write the Standard for Frugal Software-Defined Vehicles?",
+            "url": "https://evreporter.com/from-scooter-to-small-car-can-india-write-the-standard-for-frugal-software-defined-vehicles",
+            "summary": "The post From Scooter to Small Car: Can India Write the Standard for Frugal Software-Defined Vehicles? appeared first at EVreporter on EVreporter .",
+            "source": "EVReporter",
+            "published_at": "2026-12-04T12:01:10+00:00",
+            "published_display": "04 Dec 2026",
+            "importance_score": 6,
+            "segment_tags": [
+              "Passenger Vehicles",
+              "Two-Wheelers"
+            ],
+            "signal_tags": [
+              "Supply Chain / Components"
+            ]
+          },
+          {
             "title": "India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026",
             "url": "https://evreporter.com/india-ice-vs-ev-sales-for-top-2w-3w-4w-oems-in-november-2026",
             "summary": "The post India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026 appeared first at EVreporter on EVreporter . In November 2026, EV penetration in the Indian two-wheeler market stood at 6.6%, while electric three-wheelers accounted for 57.5% of The post India ICE vs EV sales | For top 2W, 3W, 4W OEMs in November 2026 appeared first at EVreporter on EVreporter .",
@@ -247794,21 +247831,6 @@
             ],
             "signal_tags": [
               "Product / Launch"
-            ]
-          },
-          {
-            "title": "TVS Apache RTE Race Bike Sets Two New Performance Records \u2013 Details",
-            "url": "https://www.rushlane.com/tvs-apache-rte-race-bike-sets-two-new-performance-records-details-12563909.html",
-            "summary": "At the TAAL track in Hosur, on December 19th and 23rd, TVS Racing clocked two new performance records with their Apache RTE race bike The post TVS Apache RTE Race Bike Sets Two New Performance Records \u2013 Details appeared first on RushLane .",
-            "source": "RushLane",
-            "published_at": "2026-12-24T10:50:11+00:00",
-            "published_display": "24 Dec 2026",
-            "importance_score": 5,
-            "segment_tags": [
-              "Two-Wheelers"
-            ],
-            "signal_tags": [
-              "General"
             ]
           }
         ]
@@ -247888,6 +247910,38 @@
             ]
           },
           {
+            "title": "TVS iQube and Orbiter power made-in-India e-scooter exports in April-November 2026",
+            "url": "https://www.autocarpro.in/analysis-sales/tvs-iqube-and-orbiter-power-made-in-india-e-scooter-exports-in-april-november-2026-136814",
+            "summary": "India\u2019s scooter industry has a lot going for it in FY2027. Between April-November 2026, it has registered domestic sales of 6.81 million units (up 28%) including a record 1.4 million electric scooters (up 94%) and also exported 590,552 units (up 36%).",
+            "source": "Autocar Professional Sales",
+            "published_at": "2026-12-26T06:46:35+00:00",
+            "published_display": "26 Dec 2026",
+            "importance_score": 8,
+            "segment_tags": [
+              "Two-Wheelers",
+              "EV"
+            ],
+            "signal_tags": [
+              "Monthly Sales / Demand"
+            ]
+          },
+          {
+            "title": "Mahindra sells 74,578 Electric Origin SUVs this year, XEV 9S captures 54% share with 40,267 units",
+            "url": "https://www.autocarpro.in/analysis-sales/mahindra-sells-74578-electric-origin-suvs-this-year-xev-9s-captures-54-percent-share-with-40267-units-136813",
+            "summary": "Cumulative wholesales of Mahindra & Mahindra\u2019s three Electric Origin SUVs have scaled a new high this year. In the first 11 months of this year, combined sales of the BE 6, XEV 9E and XEV 9S are 74,578 units, which constitutes 92% YoY growth (January-November 2025: 38,841 units.",
+            "source": "Autocar Professional Sales",
+            "published_at": "2026-12-26T06:43:32+00:00",
+            "published_display": "26 Dec 2026",
+            "importance_score": 7,
+            "segment_tags": [
+              "Passenger Vehicles",
+              "EV"
+            ],
+            "signal_tags": [
+              "Monthly Sales / Demand"
+            ]
+          },
+          {
             "title": "Mahindra Beacon Spied With 5 Screens, Digital ORVM Before 11th Jan Launch",
             "url": "https://www.rushlane.com/mahindra-beacon-spied-with-5-screens-digital-orvm-before-11th-jan-launch-12563967.html",
             "summary": "Latest spy shots of upcoming Mahindra Beacon flagship electric SUV confirm the presence of 5 screens inside, two dedicated for Digital ORVMs The post Mahindra Beacon Spied With 5 Screens, Digital ORVM Before 11th Jan Launch appeared first on RushLane .",
@@ -247914,40 +247968,6 @@
             "segment_tags": [
               "EV",
               "Components"
-            ],
-            "signal_tags": [
-              "Product / Launch",
-              "Supply Chain / Components"
-            ]
-          },
-          {
-            "title": "What Battery Voltage Reveals After Charging Stops",
-            "url": "https://evreporter.com/what-battery-voltage-reveals-after-charging-stops",
-            "summary": "The post What Battery Voltage Reveals After Charging Stops appeared first at EVreporter on EVreporter . Stefan Louis helped establish lithium-ion battery pack manufacturing in India through Nexcharge and went on to work on domestic cell The post What Battery Voltage Reveals After Charging Stops appeared first at EVreporter on EVreporter .",
-            "source": "EVReporter",
-            "published_at": "2026-12-10T06:20:00+00:00",
-            "published_display": "10 Dec 2026",
-            "importance_score": 7,
-            "segment_tags": [
-              "EV"
-            ],
-            "signal_tags": [
-              "Capacity / Capex",
-              "Supply Chain / Components",
-              "Input Costs / Commodities"
-            ]
-          },
-          {
-            "title": "JSW Motors Launches Combat Plug-in Hybrid Electric SUV in India, Prices Start at \u20b940.99 Lakh",
-            "url": "https://evreporter.com/jsw-motors-launches-combat-plug-in-hybrid-electric-suv-in-india-prices-start-at-%e2%82%b940-99-lakh",
-            "summary": "The post JSW Motors Launches Combat Plug-in Hybrid Electric SUV in India, Prices Start at \u20b940.99 Lakh appeared first at EVreporter on EVreporter . JSW Motors, part of the JSW Group, has entered the Indian passenger vehicle market with the launch of its first The post JSW Motors Launches Combat Plug-in Hybrid Electric SUV in India, Prices Start at \u20b940.99 Lakh appeared first at EVreporter on EVreporter .",
-            "source": "EVReporter",
-            "published_at": "2026-12-04T05:33:27+00:00",
-            "published_display": "04 Dec 2026",
-            "importance_score": 7,
-            "segment_tags": [
-              "Passenger Vehicles",
-              "EV"
             ],
             "signal_tags": [
               "Product / Launch",
@@ -248046,28 +248066,6 @@
             ]
           }
         ]
-      },
-      {
-        "id": "policy",
-        "label": "Policy / Regulation",
-        "items": [
-          {
-            "title": "SKF to Acquire Brazil's Dynamox in $110 Million Deal",
-            "url": "https://www.autocarpro.in/news/skf-to-acquire-brazils-dynamox-in-$110-million-deal-136702",
-            "summary": "SKF announced that it has signed an agreement to acquire Dynamox, a supplier of wireless condition monitoring and predictive maintenance software, for $110 million. Subject to regulatory approvals, the transaction is expected to close in the first half of 2027.",
-            "source": "Autocar Professional Components",
-            "published_at": "2026-12-20T11:55:55+00:00",
-            "published_display": "20 Dec 2026",
-            "importance_score": 6,
-            "segment_tags": [
-              "Components"
-            ],
-            "signal_tags": [
-              "Policy / Regulation",
-              "Supply Chain / Components"
-            ]
-          }
-        ]
       }
     ],
     "sources_live": [
@@ -248088,9 +248086,9 @@
         "Autocar Professional EV"
       ],
       "duplicates_removed": 0,
-      "unmapped_articles": 43,
+      "unmapped_articles": 44,
       "filtered_low_signal": 0,
-      "kept_articles": 57
+      "kept_articles": 59
     }
   },
   "qa": [
@@ -248140,7 +248138,7 @@
   },
   "ev_oem_tracker": {
     "schema_version": 1,
-    "as_of_date": "2026-12-25",
+    "as_of_date": "2026-12-26",
     "source_note": "Per-segment monthly EV OEM leaderboards scraped from named trade-press articles. Refreshed by scripts/refresh_ev_oem_tracker.py on each CI tick; segments that fail to parse fall back to the last successful scrape so the dashboard never renders empty.",
     "datasets": [
       {
