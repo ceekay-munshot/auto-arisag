@@ -1,5 +1,5 @@
 {
-  "as_of_date": "2026-12-30",
+  "as_of_date": "2026-12-31",
   "source_note": "Live updates: USD/INR via Yahoo Finance, fuel prices via Goodreturns. Repo rate manually updated on RBI MPC announcements.",
   "indicators": [
     {
@@ -115,19 +115,15 @@
     {
       "id": "usd_inr",
       "label": "USD / INR",
-      "value": 93.67,
+      "value": 93.46,
       "unit": "₹",
-      "delta_value": 0.1751,
-      "delta_label": "+1.41% in last week (Yahoo Finance)",
+      "delta_value": -0.1125,
+      "delta_label": "+0.77% in last week (Yahoo Finance)",
       "delta_tone": "negative",
       "context": "INR weakening = imported components (lithium cells, semiconductors, ECUs) get more expensive. Pressure on EV BOM and premium-PV margins.",
       "source_name": "Yahoo Finance — USDINR=X",
       "source_url": "https://finance.yahoo.com/quote/USDINR%3DX/",
       "daily_closes": [
-        {
-          "date": "2016-12-30",
-          "close": 67.933
-        },
         {
           "date": "2017-01-02",
           "close": 67.9448
@@ -10522,7 +10518,11 @@
         },
         {
           "date": "2026-12-30",
-          "close": 93.675
+          "close": 93.5725
+        },
+        {
+          "date": "2026-12-31",
+          "close": 93.46
         }
       ]
     }

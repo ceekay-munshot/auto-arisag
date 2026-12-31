@@ -1,19 +1,17 @@
 {
-  "as_of_date": "2026-12-30",
+  "as_of_date": "2026-12-31",
   "currency": "INR",
   "exchange": "NSE",
   "source_note": "Live closing prices from Yahoo Finance NSE feeds. 1D / 1W / 1M deltas computed from the daily candles (5 / 21 trading-day lookback).",
   "stocks": {
     "Maruti Suzuki": {
       "ticker": "MARUTI",
-      "price": 12963.0,
-      "change_1d_pct": -1.42,
-      "change_1w_pct": -4.96,
-      "change_1m_pct": -5.83,
+      "price": 12878.0,
+      "change_1d_pct": 0.59,
+      "change_1w_pct": -4.25,
+      "change_1m_pct": -5.31,
       "yahoo_url": "https://finance.yahoo.com/quote/MARUTI.NS/",
       "closes_30d": [
-        12571.0,
-        12625.0,
         12632.0,
         13589.0,
         14011.0,
@@ -41,13 +39,11 @@
         13450.0,
         13231.0,
         13150.0,
-        12963.0
+        12963.0,
+        12802.0,
+        12878.0
       ],
       "daily_closes": [
-        {
-          "date": "2016-12-30",
-          "close": 5319.55
-        },
         {
           "date": "2017-01-02",
           "close": 5466.0
@@ -9919,19 +9915,25 @@
         {
           "date": "2026-12-29",
           "close": 12963.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 12802.0
+        },
+        {
+          "date": "2026-12-31",
+          "close": 12878.0
         }
       ]
     },
     "Mahindra & Mahindra": {
       "ticker": "M&M",
-      "price": 3457.2,
-      "change_1d_pct": 0.15,
-      "change_1w_pct": -0.79,
-      "change_1m_pct": 0.21,
+      "price": 3480.3,
+      "change_1d_pct": 2.27,
+      "change_1w_pct": -0.69,
+      "change_1m_pct": 1.7,
       "yahoo_url": "https://finance.yahoo.com/quote/M&M.NS/",
       "closes_30d": [
-        3339.0,
-        3399.0,
         3359.1,
         3509.0,
         3545.0,
@@ -9959,13 +9961,11 @@
         3504.6,
         3442.0,
         3452.0,
-        3457.2
+        3457.2,
+        3402.9,
+        3480.3
       ],
       "daily_closes": [
-        {
-          "date": "2016-12-30",
-          "close": 592.35
-        },
         {
           "date": "2017-01-02",
           "close": 614.9
@@ -19837,19 +19837,25 @@
         {
           "date": "2026-12-29",
           "close": 3457.2
+        },
+        {
+          "date": "2026-12-30",
+          "close": 3402.9
+        },
+        {
+          "date": "2026-12-31",
+          "close": 3480.3
         }
       ]
     },
     "Hero MotoCorp": {
       "ticker": "HEROMOTOCO",
-      "price": 5261.0,
-      "change_1d_pct": 0.21,
-      "change_1w_pct": -1.0,
-      "change_1m_pct": -7.72,
+      "price": 5330.0,
+      "change_1d_pct": 2.34,
+      "change_1w_pct": 1.52,
+      "change_1m_pct": -2.2,
       "yahoo_url": "https://finance.yahoo.com/quote/HEROMOTOCO.NS/",
       "closes_30d": [
-        5359.5,
-        5329.0,
         5253.0,
         5556.0,
         5536.0,
@@ -19877,13 +19883,11 @@
         5250.0,
         5230.0,
         5250.0,
-        5261.0
+        5261.0,
+        5208.0,
+        5330.0
       ],
       "daily_closes": [
-        {
-          "date": "2016-12-30",
-          "close": 3043.65
-        },
         {
           "date": "2017-01-02",
           "close": 3030.55
@@ -29755,19 +29759,25 @@
         {
           "date": "2026-12-29",
           "close": 5261.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 5208.0
+        },
+        {
+          "date": "2026-12-31",
+          "close": 5330.0
         }
       ]
     },
     "TVS Motor": {
       "ticker": "TVSMOTOR",
-      "price": 4307.6,
-      "change_1d_pct": 1.36,
-      "change_1w_pct": 1.16,
-      "change_1m_pct": -4.84,
+      "price": 4328.1,
+      "change_1d_pct": -0.48,
+      "change_1w_pct": 1.06,
+      "change_1m_pct": -0.98,
       "yahoo_url": "https://finance.yahoo.com/quote/TVSMOTOR.NS/",
       "closes_30d": [
-        4453.0,
-        4466.2,
         4369.0,
         4601.4,
         4590.0,
@@ -29795,13 +29805,11 @@
         4282.5,
         4240.0,
         4250.0,
-        4307.6
+        4307.6,
+        4349.0,
+        4328.1
       ],
       "daily_closes": [
-        {
-          "date": "2016-12-30",
-          "close": 360.5
-        },
         {
           "date": "2017-01-02",
           "close": 367.65
@@ -39673,19 +39681,25 @@
         {
           "date": "2026-12-29",
           "close": 4307.6
+        },
+        {
+          "date": "2026-12-30",
+          "close": 4349.0
+        },
+        {
+          "date": "2026-12-31",
+          "close": 4328.1
         }
       ]
     },
     "Bajaj Auto": {
       "ticker": "BAJAJ-AUTO",
-      "price": 10437.0,
-      "change_1d_pct": 0.94,
-      "change_1w_pct": 0.55,
-      "change_1m_pct": -0.46,
+      "price": 10840.0,
+      "change_1d_pct": 4.23,
+      "change_1w_pct": 4.73,
+      "change_1m_pct": 5.92,
       "yahoo_url": "https://finance.yahoo.com/quote/BAJAJ-AUTO.NS/",
       "closes_30d": [
-        10734.0,
-        10770.0,
         10570.0,
         10817.0,
         10765.0,
@@ -39713,13 +39727,11 @@
         10350.0,
         10385.0,
         10340.0,
-        10437.0
+        10437.0,
+        10400.0,
+        10840.0
       ],
       "daily_closes": [
-        {
-          "date": "2016-12-30",
-          "close": 2632.2
-        },
         {
           "date": "2017-01-02",
           "close": 2598.5
@@ -49591,19 +49603,25 @@
         {
           "date": "2026-12-29",
           "close": 10437.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 10400.0
+        },
+        {
+          "date": "2026-12-31",
+          "close": 10840.0
         }
       ]
     },
     "Hyundai Motor India": {
       "ticker": "HYUNDAI",
-      "price": 1810.0,
-      "change_1d_pct": -0.71,
-      "change_1w_pct": -3.06,
-      "change_1m_pct": -9.77,
+      "price": 1818.0,
+      "change_1d_pct": 0.44,
+      "change_1w_pct": -1.16,
+      "change_1m_pct": -8.18,
       "yahoo_url": "https://finance.yahoo.com/quote/HYUNDAI.NS/",
       "closes_30d": [
-        2084.0,
-        2121.3,
         2097.5,
         2219.2,
         2215.0,
@@ -49631,7 +49649,9 @@
         1839.4,
         1825.9,
         1823.0,
-        1810.0
+        1810.0,
+        1810.0,
+        1818.0
       ],
       "daily_closes": [
         {
@@ -51797,19 +51817,25 @@
         {
           "date": "2026-12-29",
           "close": 1810.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 1810.0
+        },
+        {
+          "date": "2026-12-31",
+          "close": 1818.0
         }
       ]
     },
     "Eicher Motors": {
       "ticker": "EICHERMOT",
-      "price": 8400.0,
-      "change_1d_pct": -0.47,
-      "change_1w_pct": 0.44,
-      "change_1m_pct": 4.95,
+      "price": 8485.5,
+      "change_1d_pct": 1.47,
+      "change_1w_pct": 0.97,
+      "change_1m_pct": 5.15,
       "yahoo_url": "https://finance.yahoo.com/quote/EICHERMOT.NS/",
       "closes_30d": [
-        7599.0,
-        7828.0,
         7700.0,
         8058.5,
         8113.0,
@@ -51837,13 +51863,11 @@
         8404.0,
         8335.0,
         8439.5,
-        8400.0
+        8400.0,
+        8362.5,
+        8485.5
       ],
       "daily_closes": [
-        {
-          "date": "2016-12-30",
-          "close": 2180.3
-        },
         {
           "date": "2017-01-02",
           "close": 2252.4
@@ -61715,20 +61739,26 @@
         {
           "date": "2026-12-29",
           "close": 8400.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 8362.5
+        },
+        {
+          "date": "2026-12-31",
+          "close": 8485.5
         }
       ]
     },
     "Tata Motors": {
       "ticker": "TMPV",
-      "price": 247.3,
-      "change_1d_pct": -0.92,
-      "change_1w_pct": -1.53,
-      "change_1m_pct": -4.15,
+      "price": 246.4,
+      "change_1d_pct": -1.22,
+      "change_1w_pct": -2.61,
+      "change_1m_pct": -8.69,
       "yahoo_url": "https://finance.yahoo.com/quote/TMPV.NS/",
       "note": "Renamed from TATAMOTORS to TMPV after the Oct 2025 demerger (passenger vehicles + JLR + EV).",
       "closes_30d": [
-        262.4,
-        259.2,
         252.55,
         263.5,
         266.35,
@@ -61756,13 +61786,11 @@
         253.0,
         249.75,
         249.6,
-        247.3
+        247.3,
+        249.45,
+        246.4
       ],
       "daily_closes": [
-        {
-          "date": "2016-12-30",
-          "close": 472.0
-        },
         {
           "date": "2017-01-02",
           "close": 487.05
@@ -71634,20 +71662,26 @@
         {
           "date": "2026-12-29",
           "close": 247.3
+        },
+        {
+          "date": "2026-12-30",
+          "close": 249.45
+        },
+        {
+          "date": "2026-12-31",
+          "close": 246.4
         }
       ]
     },
     "Tata Motors CV": {
       "ticker": "TMCV",
-      "price": 392.65,
-      "change_1d_pct": -0.58,
-      "change_1w_pct": -4.89,
-      "change_1m_pct": -7.6,
+      "price": 388.5,
+      "change_1d_pct": 1.65,
+      "change_1w_pct": -4.7,
+      "change_1m_pct": -9.5,
       "yahoo_url": "https://finance.yahoo.com/quote/TMCV.NS/",
       "note": "Tata Motors Commercial Vehicles — listed Nov 2025 as a separate entity post-demerger.",
       "closes_30d": [
-        428.25,
-        445.65,
         443.8,
         445.85,
         456.75,
@@ -71675,7 +71709,9 @@
         407.65,
         401.1,
         394.95,
-        392.65
+        392.65,
+        382.2,
+        388.5
       ],
       "daily_closes": [
         {
@@ -72793,19 +72829,25 @@
         {
           "date": "2026-12-29",
           "close": 392.65
+        },
+        {
+          "date": "2026-12-30",
+          "close": 382.2
+        },
+        {
+          "date": "2026-12-31",
+          "close": 388.5
         }
       ]
     },
     "Ashok Leyland": {
       "ticker": "ASHOKLEY",
-      "price": 134.25,
-      "change_1d_pct": -3.35,
-      "change_1w_pct": -6.8,
-      "change_1m_pct": -11.34,
+      "price": 133.44,
+      "change_1d_pct": 1.94,
+      "change_1w_pct": -6.03,
+      "change_1m_pct": -9.9,
       "yahoo_url": "https://finance.yahoo.com/quote/ASHOKLEY.NS/",
       "closes_30d": [
-        167.49,
-        160.5,
         162.45,
         166.15,
         163.35,
@@ -72833,13 +72875,11 @@
         142.0,
         140.51,
         138.9,
-        134.25
+        134.25,
+        130.9,
+        133.44
       ],
       "daily_closes": [
-        {
-          "date": "2016-12-30",
-          "close": 40.05
-        },
         {
           "date": "2017-01-02",
           "close": 40.5
@@ -82711,19 +82751,25 @@
         {
           "date": "2026-12-29",
           "close": 134.25
+        },
+        {
+          "date": "2026-12-30",
+          "close": 130.9
+        },
+        {
+          "date": "2026-12-31",
+          "close": 133.44
         }
       ]
     },
     "Escorts Kubota": {
       "ticker": "ESCORTS",
-      "price": 2460.7,
-      "change_1d_pct": 1.14,
-      "change_1w_pct": 2.44,
-      "change_1m_pct": -4.49,
+      "price": 2481.0,
+      "change_1d_pct": 1.66,
+      "change_1w_pct": 0.76,
+      "change_1m_pct": -10.49,
       "yahoo_url": "https://finance.yahoo.com/quote/ESCORTS.NS/",
       "closes_30d": [
-        2404.0,
-        2401.5,
         2400.7,
         2450.1,
         2471.4,
@@ -82751,13 +82797,11 @@
         2462.4,
         2409.3,
         2432.9,
-        2460.7
+        2460.7,
+        2440.6,
+        2481.0
       ],
       "daily_closes": [
-        {
-          "date": "2016-12-30",
-          "close": 296.7
-        },
         {
           "date": "2017-01-02",
           "close": 320.75
@@ -92629,19 +92673,25 @@
         {
           "date": "2026-12-29",
           "close": 2460.7
+        },
+        {
+          "date": "2026-12-30",
+          "close": 2440.6
+        },
+        {
+          "date": "2026-12-31",
+          "close": 2481.0
         }
       ]
     },
     "Action Construction Equipment": {
       "ticker": "ACE",
-      "price": 1329.1,
-      "change_1d_pct": 0.35,
-      "change_1w_pct": 0.83,
-      "change_1m_pct": 0.26,
+      "price": 1359.0,
+      "change_1d_pct": 3.1,
+      "change_1w_pct": 2.39,
+      "change_1m_pct": 0.16,
       "yahoo_url": "https://finance.yahoo.com/quote/ACE.NS/",
       "closes_30d": [
-        1176.3,
-        1173.75,
         1189.2,
         1185.9,
         1170.35,
@@ -92669,13 +92719,11 @@
         1327.3,
         1323.2,
         1324.5,
-        1329.1
+        1329.1,
+        1318.1,
+        1359.0
       ],
       "daily_closes": [
-        {
-          "date": "2016-12-30",
-          "close": 45.15
-        },
         {
           "date": "2017-01-02",
           "close": 46.0
@@ -102547,19 +102595,25 @@
         {
           "date": "2026-12-29",
           "close": 1329.1
+        },
+        {
+          "date": "2026-12-30",
+          "close": 1318.1
+        },
+        {
+          "date": "2026-12-31",
+          "close": 1359.0
         }
       ]
     },
     "Atul Auto": {
       "ticker": "ATULAUTO",
-      "price": 386.0,
-      "change_1d_pct": 3.07,
-      "change_1w_pct": 9.43,
-      "change_1m_pct": -3.22,
+      "price": 369.7,
+      "change_1d_pct": 0.83,
+      "change_1w_pct": -9.39,
+      "change_1m_pct": -6.94,
       "yahoo_url": "https://finance.yahoo.com/quote/ATULAUTO.NS/",
       "closes_30d": [
-        393.8,
-        395.3,
         391.6,
         400.2,
         395.45,
@@ -102587,13 +102641,11 @@
         408.0,
         381.35,
         374.5,
-        386.0
+        386.0,
+        366.65,
+        369.7
       ],
       "daily_closes": [
-        {
-          "date": "2016-12-30",
-          "close": 407.9
-        },
         {
           "date": "2017-01-02",
           "close": 420.5
@@ -112465,6 +112517,14 @@
         {
           "date": "2026-12-29",
           "close": 386.0
+        },
+        {
+          "date": "2026-12-30",
+          "close": 366.65
+        },
+        {
+          "date": "2026-12-31",
+          "close": 369.7
         }
       ]
     }
