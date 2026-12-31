@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:20:44.100577+00:00",
+  "generated_at": "2026-12-31T21:17:41.317634+00:00",
   "as_of_date": "2026-12-07",
   "title": "India Auto Demand Monitor",
   "subtitle": "Official-first dashboard for listed Indian auto and auto-component investors.",
@@ -123473,10 +123473,10 @@
       {
         "id": "usd_inr",
         "label": "USD / INR",
-        "value": 93.46,
+        "value": 93.58,
         "unit": "\u20b9",
-        "delta_value": -0.1125,
-        "delta_label": "+0.77% in last week (Yahoo Finance)",
+        "delta_value": 0.0075,
+        "delta_label": "+0.90% in last week (Yahoo Finance)",
         "delta_tone": "negative",
         "context": "INR weakening = imported components (lithium cells, semiconductors, ECUs) get more expensive. Pressure on EV BOM and premium-PV margins.",
         "source_name": "Yahoo Finance \u2014 USDINR=X",
@@ -133880,7 +133880,7 @@
           },
           {
             "date": "2026-12-31",
-            "close": 93.46
+            "close": 93.58
           }
         ]
       }
@@ -133895,12 +133895,13 @@
     "stocks": {
       "Maruti Suzuki": {
         "ticker": "MARUTI",
-        "price": 12878.0,
-        "change_1d_pct": 0.59,
-        "change_1w_pct": -4.25,
-        "change_1m_pct": -5.31,
+        "price": 12802.0,
+        "change_1d_pct": -1.24,
+        "change_1w_pct": -6.04,
+        "change_1m_pct": -7.77,
         "yahoo_url": "https://finance.yahoo.com/quote/MARUTI.NS/",
         "closes_30d": [
+          12625.0,
           12632.0,
           13589.0,
           14011.0,
@@ -133929,8 +133930,7 @@
           13231.0,
           13150.0,
           12963.0,
-          12802.0,
-          12878.0
+          12802.0
         ],
         "daily_closes": [
           {
@@ -143808,21 +143808,18 @@
           {
             "date": "2026-12-30",
             "close": 12802.0
-          },
-          {
-            "date": "2026-12-31",
-            "close": 12878.0
           }
         ]
       },
       "Mahindra & Mahindra": {
         "ticker": "M&M",
-        "price": 3480.3,
-        "change_1d_pct": 2.27,
-        "change_1w_pct": -0.69,
-        "change_1m_pct": 1.7,
+        "price": 3402.9,
+        "change_1d_pct": -1.57,
+        "change_1w_pct": -2.16,
+        "change_1m_pct": -2.77,
         "yahoo_url": "https://finance.yahoo.com/quote/M&M.NS/",
         "closes_30d": [
+          3399.0,
           3359.1,
           3509.0,
           3545.0,
@@ -143851,8 +143848,7 @@
           3442.0,
           3452.0,
           3457.2,
-          3402.9,
-          3480.3
+          3402.9
         ],
         "daily_closes": [
           {
@@ -153730,21 +153726,18 @@
           {
             "date": "2026-12-30",
             "close": 3402.9
-          },
-          {
-            "date": "2026-12-31",
-            "close": 3480.3
           }
         ]
       },
       "Hero MotoCorp": {
         "ticker": "HEROMOTOCO",
-        "price": 5330.0,
-        "change_1d_pct": 2.34,
-        "change_1w_pct": 1.52,
-        "change_1m_pct": -2.2,
+        "price": 5208.0,
+        "change_1d_pct": -1.01,
+        "change_1w_pct": -1.3,
+        "change_1m_pct": -9.14,
         "yahoo_url": "https://finance.yahoo.com/quote/HEROMOTOCO.NS/",
         "closes_30d": [
+          5329.0,
           5253.0,
           5556.0,
           5536.0,
@@ -153773,8 +153766,7 @@
           5230.0,
           5250.0,
           5261.0,
-          5208.0,
-          5330.0
+          5208.0
         ],
         "daily_closes": [
           {
@@ -163652,21 +163644,18 @@
           {
             "date": "2026-12-30",
             "close": 5208.0
-          },
-          {
-            "date": "2026-12-31",
-            "close": 5330.0
           }
         ]
       },
       "TVS Motor": {
         "ticker": "TVSMOTOR",
-        "price": 4328.1,
-        "change_1d_pct": -0.48,
-        "change_1w_pct": 1.06,
-        "change_1m_pct": -0.98,
+        "price": 4349.0,
+        "change_1d_pct": 0.96,
+        "change_1w_pct": 2.21,
+        "change_1m_pct": -5.74,
         "yahoo_url": "https://finance.yahoo.com/quote/TVSMOTOR.NS/",
         "closes_30d": [
+          4466.2,
           4369.0,
           4601.4,
           4590.0,
@@ -163695,8 +163684,7 @@
           4240.0,
           4250.0,
           4307.6,
-          4349.0,
-          4328.1
+          4349.0
         ],
         "daily_closes": [
           {
@@ -173574,21 +173562,18 @@
           {
             "date": "2026-12-30",
             "close": 4349.0
-          },
-          {
-            "date": "2026-12-31",
-            "close": 4328.1
           }
         ]
       },
       "Bajaj Auto": {
         "ticker": "BAJAJ-AUTO",
-        "price": 10840.0,
-        "change_1d_pct": 4.23,
-        "change_1w_pct": 4.73,
-        "change_1m_pct": 5.92,
+        "price": 10400.0,
+        "change_1d_pct": -0.35,
+        "change_1w_pct": 0.4,
+        "change_1m_pct": -1.42,
         "yahoo_url": "https://finance.yahoo.com/quote/BAJAJ-AUTO.NS/",
         "closes_30d": [
+          10770.0,
           10570.0,
           10817.0,
           10765.0,
@@ -173617,8 +173602,7 @@
           10385.0,
           10340.0,
           10437.0,
-          10400.0,
-          10840.0
+          10400.0
         ],
         "daily_closes": [
           {
@@ -183496,21 +183480,18 @@
           {
             "date": "2026-12-30",
             "close": 10400.0
-          },
-          {
-            "date": "2026-12-31",
-            "close": 10840.0
           }
         ]
       },
       "Hyundai Motor India": {
         "ticker": "HYUNDAI",
-        "price": 1818.0,
-        "change_1d_pct": 0.44,
-        "change_1w_pct": -1.16,
-        "change_1m_pct": -8.18,
+        "price": 1810.0,
+        "change_1d_pct": 0.0,
+        "change_1w_pct": -1.27,
+        "change_1m_pct": -8.86,
         "yahoo_url": "https://finance.yahoo.com/quote/HYUNDAI.NS/",
         "closes_30d": [
+          2121.3,
           2097.5,
           2219.2,
           2215.0,
@@ -183539,8 +183520,7 @@
           1825.9,
           1823.0,
           1810.0,
-          1810.0,
-          1818.0
+          1810.0
         ],
         "daily_closes": [
           {
@@ -185710,21 +185690,18 @@
           {
             "date": "2026-12-30",
             "close": 1810.0
-          },
-          {
-            "date": "2026-12-31",
-            "close": 1818.0
           }
         ]
       },
       "Eicher Motors": {
         "ticker": "EICHERMOT",
-        "price": 8485.5,
-        "change_1d_pct": 1.47,
-        "change_1w_pct": 0.97,
-        "change_1m_pct": 5.15,
+        "price": 8362.5,
+        "change_1d_pct": -0.45,
+        "change_1w_pct": 0.0,
+        "change_1m_pct": 3.62,
         "yahoo_url": "https://finance.yahoo.com/quote/EICHERMOT.NS/",
         "closes_30d": [
+          7828.0,
           7700.0,
           8058.5,
           8113.0,
@@ -185753,8 +185730,7 @@
           8335.0,
           8439.5,
           8400.0,
-          8362.5,
-          8485.5
+          8362.5
         ],
         "daily_closes": [
           {
@@ -195632,22 +195608,19 @@
           {
             "date": "2026-12-30",
             "close": 8362.5
-          },
-          {
-            "date": "2026-12-31",
-            "close": 8485.5
           }
         ]
       },
       "Tata Motors": {
         "ticker": "TMPV",
-        "price": 246.4,
-        "change_1d_pct": -1.22,
-        "change_1w_pct": -2.61,
-        "change_1m_pct": -8.69,
+        "price": 249.45,
+        "change_1d_pct": 0.87,
+        "change_1w_pct": -0.48,
+        "change_1m_pct": -4.37,
         "yahoo_url": "https://finance.yahoo.com/quote/TMPV.NS/",
         "note": "Renamed from TATAMOTORS to TMPV after the Oct 2025 demerger (passenger vehicles + JLR + EV).",
         "closes_30d": [
+          259.2,
           252.55,
           263.5,
           266.35,
@@ -195676,8 +195649,7 @@
           249.75,
           249.6,
           247.3,
-          249.45,
-          246.4
+          249.45
         ],
         "daily_closes": [
           {
@@ -205555,22 +205527,19 @@
           {
             "date": "2026-12-30",
             "close": 249.45
-          },
-          {
-            "date": "2026-12-31",
-            "close": 246.4
           }
         ]
       },
       "Tata Motors CV": {
         "ticker": "TMCV",
-        "price": 388.5,
-        "change_1d_pct": 1.65,
-        "change_1w_pct": -4.7,
-        "change_1m_pct": -9.5,
+        "price": 382.2,
+        "change_1d_pct": -2.66,
+        "change_1w_pct": -5.09,
+        "change_1m_pct": -10.91,
         "yahoo_url": "https://finance.yahoo.com/quote/TMCV.NS/",
         "note": "Tata Motors Commercial Vehicles \u2014 listed Nov 2025 as a separate entity post-demerger.",
         "closes_30d": [
+          445.65,
           443.8,
           445.85,
           456.75,
@@ -205599,8 +205568,7 @@
           401.1,
           394.95,
           392.65,
-          382.2,
-          388.5
+          382.2
         ],
         "daily_closes": [
           {
@@ -206722,21 +206690,18 @@
           {
             "date": "2026-12-30",
             "close": 382.2
-          },
-          {
-            "date": "2026-12-31",
-            "close": 388.5
           }
         ]
       },
       "Ashok Leyland": {
         "ticker": "ASHOKLEY",
-        "price": 133.44,
-        "change_1d_pct": 1.94,
-        "change_1w_pct": -6.03,
-        "change_1m_pct": -9.9,
+        "price": 130.9,
+        "change_1d_pct": -2.5,
+        "change_1w_pct": -7.82,
+        "change_1m_pct": -14.01,
         "yahoo_url": "https://finance.yahoo.com/quote/ASHOKLEY.NS/",
         "closes_30d": [
+          160.5,
           162.45,
           166.15,
           163.35,
@@ -206765,8 +206730,7 @@
           140.51,
           138.9,
           134.25,
-          130.9,
-          133.44
+          130.9
         ],
         "daily_closes": [
           {
@@ -216644,21 +216608,18 @@
           {
             "date": "2026-12-30",
             "close": 130.9
-          },
-          {
-            "date": "2026-12-31",
-            "close": 133.44
           }
         ]
       },
       "Escorts Kubota": {
         "ticker": "ESCORTS",
-        "price": 2481.0,
-        "change_1d_pct": 1.66,
-        "change_1w_pct": 0.76,
-        "change_1m_pct": -10.49,
+        "price": 2440.6,
+        "change_1d_pct": -0.82,
+        "change_1w_pct": 3.9,
+        "change_1m_pct": -6.21,
         "yahoo_url": "https://finance.yahoo.com/quote/ESCORTS.NS/",
         "closes_30d": [
+          2401.5,
           2400.7,
           2450.1,
           2471.4,
@@ -216687,8 +216648,7 @@
           2409.3,
           2432.9,
           2460.7,
-          2440.6,
-          2481.0
+          2440.6
         ],
         "daily_closes": [
           {
@@ -226566,21 +226526,18 @@
           {
             "date": "2026-12-30",
             "close": 2440.6
-          },
-          {
-            "date": "2026-12-31",
-            "close": 2481.0
           }
         ]
       },
       "Action Construction Equipment": {
         "ticker": "ACE",
-        "price": 1359.0,
-        "change_1d_pct": 3.1,
-        "change_1w_pct": 2.39,
-        "change_1m_pct": 0.16,
+        "price": 1318.1,
+        "change_1d_pct": -0.83,
+        "change_1w_pct": -0.14,
+        "change_1m_pct": -1.88,
         "yahoo_url": "https://finance.yahoo.com/quote/ACE.NS/",
         "closes_30d": [
+          1173.75,
           1189.2,
           1185.9,
           1170.35,
@@ -226609,8 +226566,7 @@
           1323.2,
           1324.5,
           1329.1,
-          1318.1,
-          1359.0
+          1318.1
         ],
         "daily_closes": [
           {
@@ -236488,21 +236444,18 @@
           {
             "date": "2026-12-30",
             "close": 1318.1
-          },
-          {
-            "date": "2026-12-31",
-            "close": 1359.0
           }
         ]
       },
       "Atul Auto": {
         "ticker": "ATULAUTO",
-        "price": 369.7,
-        "change_1d_pct": 0.83,
-        "change_1w_pct": -9.39,
-        "change_1m_pct": -6.94,
+        "price": 366.65,
+        "change_1d_pct": -5.01,
+        "change_1w_pct": 4.68,
+        "change_1m_pct": -8.69,
         "yahoo_url": "https://finance.yahoo.com/quote/ATULAUTO.NS/",
         "closes_30d": [
+          395.3,
           391.6,
           400.2,
           395.45,
@@ -236531,8 +236484,7 @@
           381.35,
           374.5,
           386.0,
-          366.65,
-          369.7
+          366.65
         ],
         "daily_closes": [
           {
@@ -246410,10 +246362,6 @@
           {
             "date": "2026-12-30",
             "close": 366.65
-          },
-          {
-            "date": "2026-12-31",
-            "close": 369.7
           }
         ]
       }
@@ -247596,7 +247544,7 @@
   ],
   "news": {
     "available": true,
-    "generated_at": "2026-12-31T10:19:59.410363+00:00",
+    "generated_at": "2026-12-31T21:16:57.681300+00:00",
     "window_days": 45,
     "group_count": 6,
     "item_count": 25,
@@ -247605,6 +247553,40 @@
         "id": "pv",
         "label": "Passenger Vehicles",
         "items": [
+          {
+            "title": "Yokohama India Tyre Capacity to Hit 6.2M Units After Expansion",
+            "url": "https://www.autocarpro.in/news/yokohama-india-vizag-tyre-expansion-rs-1000-cr-plan-by-2028-136869",
+            "summary": "The Yokohama Rubber Co., Ltd. has announced an investment of approximately \u20b91,000 crore (US$105 million) to expand passenger car tyre manufacturing at its Visakhapatnam facility in Andhra Pradesh.",
+            "source": "Autocar Professional Components",
+            "published_at": "2026-12-29T08:53:53+00:00",
+            "published_display": "29 Dec 2026",
+            "importance_score": 8,
+            "segment_tags": [
+              "Passenger Vehicles",
+              "Components"
+            ],
+            "signal_tags": [
+              "Capacity / Capex",
+              "Input Costs / Commodities",
+              "Supply Chain / Components"
+            ]
+          },
+          {
+            "title": "Mahindra sells 74,578 Electric Origin SUVs this year, XEV 9S captures 54% share with 40,267 units",
+            "url": "https://www.autocarpro.in/analysis-sales/mahindra-sells-74578-electric-origin-suvs-this-year-xev-9s-captures-54-percent-share-with-40267-units-136813",
+            "summary": "Cumulative wholesales of Mahindra & Mahindra\u2019s three Electric Origin SUVs have scaled a new high this year. In the first 11 months of this year, combined sales of the BE 6, XEV 9E and XEV 9S are 74,578 units, which constitutes 92% YoY growth (January-November 2025: 38,841 units.",
+            "source": "Autocar Professional Sales",
+            "published_at": "2026-12-26T06:43:32+00:00",
+            "published_display": "26 Dec 2026",
+            "importance_score": 7,
+            "segment_tags": [
+              "Passenger Vehicles",
+              "EV"
+            ],
+            "signal_tags": [
+              "Monthly Sales / Demand"
+            ]
+          },
           {
             "title": "JSW Motors Launches Combat Plug-in Hybrid Electric SUV in India, Prices Start at \u20b940.99 Lakh",
             "url": "https://evreporter.com/jsw-motors-launches-combat-plug-in-hybrid-electric-suv-in-india-prices-start-at-%e2%82%b940-99-lakh",
@@ -247650,37 +247632,6 @@
             ],
             "signal_tags": [
               "General"
-            ]
-          },
-          {
-            "title": "Tata Motors Car and SUV Sales Cross 700,000 for the First Time in CY2026, Sierra Grabs 11% Share",
-            "url": "https://www.autocarpro.in/analysis-sales/tata-motors-car-and-suv-sales-cross-700000-for-the-first-time-in-cy2026-sierra-grabs-11-percent-share-136856",
-            "summary": "Even as December comes to a close in a couple of days, among the highlights of the Indian passenger vehicle industry\u2019s record performance this year is that a good number of car and SUV manufacturers have already achieved their highest-ever calendar year sales. Tata Motors, one of the standout performers in CY2026, is one of them.",
-            "source": "Autocar Professional Sales",
-            "published_at": "2026-12-29T05:20:14+00:00",
-            "published_display": "29 Dec 2026",
-            "importance_score": 6,
-            "segment_tags": [
-              "Passenger Vehicles"
-            ],
-            "signal_tags": [
-              "Monthly Sales / Demand"
-            ]
-          },
-          {
-            "title": "EV transition for government fleets | Why financing is critical",
-            "url": "https://evreporter.com/ev-transition-for-government-fleets-why-financing-is-critical",
-            "summary": "The post EV transition for government fleets | Why financing is critical appeared first at EVreporter on EVreporter . Discussions about electric cars for government fleets often focus on vehicle price, range, and battery life. However, this study found The post EV transition for government fleets | Why financing is critical appeared first at EVreporter on EVreporter .",
-            "source": "EVReporter",
-            "published_at": "2026-12-23T06:51:03+00:00",
-            "published_display": "23 Dec 2026",
-            "importance_score": 6,
-            "segment_tags": [
-              "Passenger Vehicles",
-              "EV"
-            ],
-            "signal_tags": [
-              "Supply Chain / Components"
             ]
           }
         ]
@@ -247813,6 +247764,24 @@
             ]
           },
           {
+            "title": "Rs 25,938 Crore PLI-Auto Scheme Backs Domestic EV and Component Push",
+            "url": "https://www.autocarpro.in/news/rs-25938-crore-pli-auto-scheme-backs-domestic-ev-and-component-push-136876",
+            "summary": "The Production-Linked Incentive (PLI) Scheme for the Automobile and Auto Component Industry in India (PLI-Auto), notified in 2021 with a budgetary outlay of Rs 25,938 crore, anchors the Centre's effort to expand domestic manufacturing for Advanced Automotive Technology (AAT) products, including battery technologies and power electronics, according to a Press Information Bureau release on Tuesday. Direct employment...",
+            "source": "Autocar Professional Components",
+            "published_at": "2026-12-29T12:29:01+00:00",
+            "published_display": "29 Dec 2026",
+            "importance_score": 8,
+            "segment_tags": [
+              "EV",
+              "Components"
+            ],
+            "signal_tags": [
+              "Capacity / Capex",
+              "Policy / Regulation",
+              "Supply Chain / Components"
+            ]
+          },
+          {
             "title": "TVS iQube and Orbiter power made-in-India e-scooter exports in April-November 2026",
             "url": "https://www.autocarpro.in/analysis-sales/tvs-iqube-and-orbiter-power-made-in-india-e-scooter-exports-in-april-november-2026-136814",
             "summary": "India\u2019s scooter industry has a lot going for it in FY2027. Between April-November 2026, it has registered domestic sales of 6.81 million units (up 28%) including a record 1.4 million electric scooters (up 94%) and also exported 590,552 units (up 36%).",
@@ -247861,22 +247830,6 @@
               "Monthly Sales / Demand",
               "Capacity / Capex"
             ]
-          },
-          {
-            "title": "Mahindra sells 74,578 Electric Origin SUVs this year, XEV 9S captures 54% share with 40,267 units",
-            "url": "https://www.autocarpro.in/analysis-sales/mahindra-sells-74578-electric-origin-suvs-this-year-xev-9s-captures-54-percent-share-with-40267-units-136813",
-            "summary": "Cumulative wholesales of Mahindra & Mahindra\u2019s three Electric Origin SUVs have scaled a new high this year. In the first 11 months of this year, combined sales of the BE 6, XEV 9E and XEV 9S are 74,578 units, which constitutes 92% YoY growth (January-November 2025: 38,841 units.",
-            "source": "Autocar Professional Sales",
-            "published_at": "2026-12-26T06:43:32+00:00",
-            "published_display": "26 Dec 2026",
-            "importance_score": 7,
-            "segment_tags": [
-              "Passenger Vehicles",
-              "EV"
-            ],
-            "signal_tags": [
-              "Monthly Sales / Demand"
-            ]
           }
         ]
       },
@@ -247884,6 +247837,41 @@
         "id": "components",
         "label": "Components",
         "items": [
+          {
+            "title": "Matangi Rubber Eyes Full MP Tyre Plant Ramp-Up, Adds Birla Tyres",
+            "url": "https://www.autocarpro.in/news/matangi-rubber-eyes-full-mp-tyre-plant-ramp-up-adds-birla-tyres-136921",
+            "summary": "Matangi Rubber Limited plans to ramp up its Madhya Pradesh two- and three-wheeler tyre facility toward full capacity by early FY28, while its subsidiary MG Industries has begun supplying truck tyre tubes to Birla Tyres as the company looks to broaden its client base among larger tyre makers. Speaking during the company\u2019s Q2 and H1 FY27 earnings call on December 29, 2026\u2014its first analyst interaction since listing...",
+            "source": "Autocar Professional Components",
+            "published_at": "2026-12-31T08:55:52+00:00",
+            "published_display": "31 Dec 2026",
+            "importance_score": 9,
+            "segment_tags": [
+              "Commercial Vehicles",
+              "Components"
+            ],
+            "signal_tags": [
+              "Capacity / Capex",
+              "Input Costs / Commodities",
+              "Supply Chain / Components"
+            ]
+          },
+          {
+            "title": "Replus Engitech Secures \u20b925.76-Crore BESS Contract for NHPC Project in Karnataka",
+            "url": "https://www.autocarpro.in/news/replus-engitech-secures-rs-2576-crore-bess-contract-for-nhpc-project-in-karnataka-136913",
+            "summary": "Replus Engitech Private Limited, a subsidiary of HEG Advanced Materials Limited (formerly HEG Limited), has secured a Rs 25.76-crore contract from Solarcraft Power India 20 Private Limited for a battery energy storage system (BESS) project in Karnataka. The contract covers balance of plant (BoP) and warranty management for a 60 MWh BESS project being developed as part of the NHPC Firm and Dispatchable Renewable En...",
+            "source": "Autocar Professional Components",
+            "published_at": "2026-12-30T15:26:13+00:00",
+            "published_display": "30 Dec 2026",
+            "importance_score": 8,
+            "segment_tags": [
+              "EV"
+            ],
+            "signal_tags": [
+              "Capacity / Capex",
+              "Supply Chain / Components",
+              "Monthly Sales / Demand"
+            ]
+          },
           {
             "title": "Kairus Energies Raises \u20b92.41 Crore from Campus Angels Network",
             "url": "https://evreporter.com/kairus-energies-raises-%e2%82%b92-41-crore-from-campus-angels-network",
@@ -247935,42 +247923,6 @@
               "Capacity / Capex",
               "Supply Chain / Components",
               "Input Costs / Commodities"
-            ]
-          },
-          {
-            "title": "Rs 25,938 Crore PLI-Auto Scheme Backs Domestic EV and Component Push",
-            "url": "https://www.autocarpro.in/news/rs-25938-crore-pli-auto-scheme-backs-domestic-ev-and-component-push-136876",
-            "summary": "The Production-Linked Incentive (PLI) Scheme for the Automobile and Auto Component Industry in India (PLI-Auto), notified in 2021 with a budgetary outlay of Rs 25,938 crore, anchors the Centre's effort to expand domestic manufacturing for Advanced Automotive Technology (AAT) products, including battery technologies and power electronics, according to a Press Information Bureau release on Tuesday. Direct employment...",
-            "source": "Autocar Professional Components",
-            "published_at": "2026-12-29T12:29:01+00:00",
-            "published_display": "29 Dec 2026",
-            "importance_score": 8,
-            "segment_tags": [
-              "EV",
-              "Components"
-            ],
-            "signal_tags": [
-              "Capacity / Capex",
-              "Policy / Regulation",
-              "Supply Chain / Components"
-            ]
-          },
-          {
-            "title": "Yokohama India Tyre Capacity to Hit 6.2M Units After Expansion",
-            "url": "https://www.autocarpro.in/news/yokohama-india-vizag-tyre-expansion-rs-1000-cr-plan-by-2028-136869",
-            "summary": "The Yokohama Rubber Co., Ltd. has announced an investment of approximately \u20b91,000 crore (US$105 million) to expand passenger car tyre manufacturing at its Visakhapatnam facility in Andhra Pradesh.",
-            "source": "Autocar Professional Components",
-            "published_at": "2026-12-29T08:53:53+00:00",
-            "published_display": "29 Dec 2026",
-            "importance_score": 8,
-            "segment_tags": [
-              "Passenger Vehicles",
-              "Components"
-            ],
-            "signal_tags": [
-              "Capacity / Capex",
-              "Input Costs / Commodities",
-              "Supply Chain / Components"
             ]
           }
         ]
@@ -248065,7 +248017,7 @@
         "Autocar Professional EV"
       ],
       "duplicates_removed": 0,
-      "unmapped_articles": 40,
+      "unmapped_articles": 41,
       "filtered_low_signal": 0,
       "kept_articles": 58
     }
